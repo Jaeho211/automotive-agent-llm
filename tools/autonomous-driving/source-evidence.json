@@ -1,0 +1,178 @@
+{
+  "catalog": {
+    "repository": "Jaeho211/automotive-api-catalog",
+    "commit": "839f9d408b8c2f35c64ade566089c516289f0001",
+    "status": "v0.2.0-draft",
+    "artifacts": [
+      {
+        "path": "reports/autonomous-driving/apollo-catalog.json",
+        "git_blob_sha": "2f8882d4538b758c1f1513ce1d4bebbe66c4673e"
+      },
+      {
+        "path": "reports/autonomous-driving/speed-evidence.json",
+        "git_blob_sha": "5793588aaa437e0453f05c170b9f7615dcb769ad"
+      }
+    ]
+  },
+  "action_members": [
+    {
+      "symbol": "FOLLOW",
+      "value": 1
+    },
+    {
+      "symbol": "CHANGE_LEFT",
+      "value": 2
+    },
+    {
+      "symbol": "CHANGE_RIGHT",
+      "value": 3
+    },
+    {
+      "symbol": "PULL_OVER",
+      "value": 4
+    },
+    {
+      "symbol": "STOP",
+      "value": 5
+    },
+    {
+      "symbol": "START",
+      "value": 6
+    },
+    {
+      "symbol": "CLEAR_PLANNING",
+      "value": 7
+    },
+    {
+      "symbol": "SWITCH_TO_MANUAL",
+      "value": 50
+    },
+    {
+      "symbol": "SWITCH_TO_AUTO",
+      "value": 51
+    },
+    {
+      "symbol": "VIN_REQ",
+      "value": 52
+    },
+    {
+      "symbol": "ENTER_MISSION",
+      "value": 53
+    },
+    {
+      "symbol": "EXIT_MISSION",
+      "value": 54
+    }
+  ],
+  "speed_fields": [
+    {
+      "name": "target_speed",
+      "type": "double",
+      "number": 3,
+      "label": "oneof",
+      "oneof": "linear_speed",
+      "options": null,
+      "line": 14,
+      "description": "Replace the target speed of current motion command with this new target speed."
+    },
+    {
+      "name": "target_speed_factor",
+      "type": "double",
+      "number": 4,
+      "label": "oneof",
+      "oneof": "linear_speed",
+      "options": null,
+      "line": 17,
+      "description": "Multiple the target speed in current motion command with the factor. The factor should be in range [0, 1.0]."
+    },
+    {
+      "name": "is_restore_target_speed",
+      "type": "bool",
+      "number": 5,
+      "label": "oneof",
+      "oneof": "linear_speed",
+      "options": null,
+      "line": 20,
+      "description": "Restore the target speed with the initial value(The default configured target speed or set in motion command)."
+    }
+  ],
+  "speed_evidence": [
+    {
+      "id": "apollo.speed.declaration",
+      "file": 0,
+      "contains": [
+        "oneof linear_speed",
+        "double target_speed = 3;",
+        "double target_speed_factor = 4;",
+        "bool is_restore_target_speed = 5;"
+      ],
+      "meaning": "Oneof speed request; factor documented 0–1, not relative acceleration.",
+      "lines": [
+        11,
+        14,
+        17,
+        20
+      ]
+    },
+    {
+      "id": "apollo.speed.planner_dispatch",
+      "file": 1,
+      "contains": [
+        "custom_command().Is<external_command::SpeedCommand>",
+        "SetCruiseSpeed(speed_command.target_speed())",
+        "last_cruise_speed_ * speed_command.target_speed_factor()",
+        "has_is_restore_target_speed()"
+      ],
+      "meaning": "Planner traffic rule consumes custom SpeedCommand; this is a different pinned development commit from v10.0.0, not a verified service endpoint.",
+      "lines": [
+        54,
+        84,
+        87,
+        73
+      ]
+    },
+    {
+      "id": "apollo.speed.custom_payload",
+      "file": 2,
+      "contains": [
+        "google.protobuf.Any custom_command"
+      ],
+      "meaning": "PlanningCommand carries custom payload.",
+      "lines": [
+        33
+      ]
+    },
+    {
+      "id": "autoware.speed.limit_contract",
+      "file": 3,
+      "contains": [
+        "lowest velocity limit",
+        "default max velocity [m/s]"
+      ],
+      "meaning": "External API supplies a maximum velocity limit, not a guaranteed target or acceleration.",
+      "lines": [
+        10,
+        56
+      ]
+    },
+    {
+      "id": "autoware.speed.limit_implementation",
+      "file": 4,
+      "contains": [
+        "max_velocity < hardest_max_velocity",
+        "setVelocityLimitFromAPI"
+      ],
+      "meaning": "Implementation selects lowest external cap. No runtime integration tested.",
+      "lines": [
+        54,
+        149
+      ]
+    }
+  ],
+  "limitations": [
+    "Apollo development snapshot is independently pinned and must not be described as v10.0.0 implementation.",
+    "SpeedCommand endpoint availability and explicit target_speed field unit are not established. No raw numeric target-speed binding is approved.",
+    "Autoware external velocity limit is a cap, not a target. Relative faster/slower preference is not an upstream API in the reviewed sources.",
+    "No runtime, actuation, safety or interoperability verification."
+  ]
+}

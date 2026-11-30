@@ -1,0 +1,42 @@
+{
+  "id": "ad_restricted_v1",
+  "parked": false,
+  "actions": [
+    "FOLLOW",
+    "PULL_OVER"
+  ],
+  "raw_speed": false,
+  "derived_speed": true,
+  "maximum": 60,
+  "assumption": "Static synthetic capability snapshots on the PHEV cabin baseline, not actual vehicle support, ODD checks, or road limits. Existing parked-only writes are omitted while active. Absolute preference bounds and factor subset are experimental assumptions.",
+  "unavailable": [
+    {
+      "name": "set_mirror_fold",
+      "reason": "parked_only_cabin_write"
+    },
+    {
+      "name": "set_window_lock",
+      "reason": "parked_only_cabin_write"
+    },
+    {
+      "name": "set_window_pos",
+      "reason": "parked_only_cabin_write"
+    },
+    {
+      "name": "set_mirror_auto_fold_enabled",
+      "reason": "parked_only_cabin_write"
+    },
+    {
+      "name": "set_mirror_auto_tilt_enabled",
+      "reason": "parked_only_cabin_write"
+    },
+    {
+      "name": "set_door_lock",
+      "reason": "parked_only_cabin_write"
+    },
+    {
+      "name": "request_ad_speed_command",
+      "reason": "ad_request_not_supported"
+    }
+  ]
+}

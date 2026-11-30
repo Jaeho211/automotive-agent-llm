@@ -1,0 +1,41 @@
+{
+  "baseline_count": 91,
+  "source_backed_extension_count": 2,
+  "derived_extension_count": 1,
+  "total": 94,
+  "definitions": [
+    {
+      "name": "request_ad_maneuver",
+      "kind": "source_backed_request",
+      "source": "apollo.external_command.ActionCommand",
+      "description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion."
+    },
+    {
+      "name": "request_ad_speed_command",
+      "kind": "source_backed_request",
+      "source": "apollo.external_command.SpeedCommand",
+      "description": "Express exactly one simulated speed-command variant: target_speed_factor (fraction of previous requested target, less than one), or is_restore_target_speed=true (restore original target). Not actual acceleration or a safety override."
+    },
+    {
+      "name": "request_ad_speed_preference",
+      "kind": "derived_simulation_request",
+      "source": null,
+      "description": "Express exactly one occupant speed preference: direction FASTER/SLOWER when no number is given, or explicit absolute preferred speed target_speed_kph in km/h. An abstract simulated preference, not an upstream API payload or guaranteed speed."
+    }
+  ],
+  "source_evidence": {
+    "repository": "Jaeho211/automotive-api-catalog",
+    "commit": "839f9d408b8c2f35c64ade566089c516289f0001",
+    "status": "v0.2.0-draft",
+    "artifacts": [
+      {
+        "path": "reports/autonomous-driving/apollo-catalog.json",
+        "git_blob_sha": "2f8882d4538b758c1f1513ce1d4bebbe66c4673e"
+      },
+      {
+        "path": "reports/autonomous-driving/speed-evidence.json",
+        "git_blob_sha": "5793588aaa437e0453f05c170b9f7615dcb769ad"
+      }
+    ]
+  }
+}

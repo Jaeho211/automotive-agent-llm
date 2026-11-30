@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "scope": "Schema classification only; no actuator, planner or runtime connection",
+  "actions": [
+    "FOLLOW",
+    "CHANGE_LEFT",
+    "CHANGE_RIGHT",
+    "PULL_OVER"
+  ],
+  "factor_values": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "derived_speed": {
+    "directions": [
+      "FASTER",
+      "SLOWER"
+    ],
+    "unit": "km/h",
+    "minimum": 10,
+    "maximum": 100
+  },
+  "profiles": [
+    {
+      "id": "ad_parked_v1",
+      "parked": true,
+      "actions": [],
+      "raw_speed": false,
+      "derived_speed": false,
+      "maximum": 100
+    },
+    {
+      "id": "ad_active_v1",
+      "parked": false,
+      "actions": [
+        "FOLLOW",
+        "CHANGE_LEFT",
+        "CHANGE_RIGHT",
+        "PULL_OVER"
+      ],
+      "raw_speed": true,
+      "derived_speed": true,
+      "maximum": 100
+    },
+    {
+      "id": "ad_restricted_v1",
+      "parked": false,
+      "actions": [
+        "FOLLOW",
+        "PULL_OVER"
+      ],
+      "raw_speed": false,
+      "derived_speed": true,
+      "maximum": 60
+    }
+  ],
+  "assumptions": "Static synthetic capability snapshots on the PHEV cabin baseline, not actual vehicle support, ODD checks, or road limits. Existing parked-only writes are omitted while active. Absolute preference bounds and factor subset are experimental assumptions."
+}

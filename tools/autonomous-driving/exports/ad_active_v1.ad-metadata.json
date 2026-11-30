@@ -1,0 +1,28 @@
+{
+  "request_ad_maneuver": {
+    "kind": "source_backed_request",
+    "source": "apollo.external_command.ActionCommand",
+    "enum_map": {
+      "FOLLOW": 1,
+      "CHANGE_LEFT": 2,
+      "CHANGE_RIGHT": 3,
+      "PULL_OVER": 4
+    },
+    "execution": "schema_only_no_actuation"
+  },
+  "request_ad_speed_command": {
+    "kind": "source_backed_request",
+    "source": "apollo.external_command.SpeedCommand",
+    "oneof": "linear_speed",
+    "execution": "schema_only_no_actuation"
+  },
+  "request_ad_speed_preference": {
+    "kind": "derived_simulation_request",
+    "source": null,
+    "reference_evidence": [
+      "apollo.speed.planner_dispatch",
+      "autoware.speed.limit_contract"
+    ],
+    "execution": "schema_only_no_actuation"
+  }
+}

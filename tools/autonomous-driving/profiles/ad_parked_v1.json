@@ -1,0 +1,23 @@
+{
+  "id": "ad_parked_v1",
+  "parked": true,
+  "actions": [],
+  "raw_speed": false,
+  "derived_speed": false,
+  "maximum": 100,
+  "assumption": "Static synthetic capability snapshots on the PHEV cabin baseline, not actual vehicle support, ODD checks, or road limits. Existing parked-only writes are omitted while active. Absolute preference bounds and factor subset are experimental assumptions.",
+  "unavailable": [
+    {
+      "name": "request_ad_maneuver",
+      "reason": "ad_request_not_supported"
+    },
+    {
+      "name": "request_ad_speed_command",
+      "reason": "ad_request_not_supported"
+    },
+    {
+      "name": "request_ad_speed_preference",
+      "reason": "ad_request_not_supported"
+    }
+  ]
+}

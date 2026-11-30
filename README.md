@@ -89,3 +89,7 @@ The tool schemas are English-language schema-in-prompt (SIP) artifacts suitable 
 ## Target expansion: autonomous driving vehicles
 
 The target is no longer an ADAS-only vehicle. See [research target](docs/research-target.md). The original 91-tool baseline remains unchanged; autonomous-driving requests are a distinct extension before Phase 1.3. The [candidate review](selection/autonomous-driving/candidates.json) pins a draft catalog revision and accounts for all selected source declarations and ActionCommand enum members. It is not an active tool registry. Speed and mission requests still require source binding and semantic review; no actuation or training has begun.
+
+## Initial AD schema extension
+
+94 tools in the registry universe: 91 unchanged AAOS tools, 2 source-backed AD requests and 1 derived speed preference. Source-only universe: 93. [AD contract](tools/autonomous-driving/README.md), [registry](tools/autonomous-driving/registry.json), [summary](tools/autonomous-driving/summary.json). Run `node scripts/build_ad_tools.mjs --verify`. Profile exports filter unavailable tools and parked-only writes. All AD requests are inert schema-classification records. No live execution or planner acceptance; routing, parking, normal stop/resume remain deferred.

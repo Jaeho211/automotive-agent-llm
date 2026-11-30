@@ -1,0 +1,25 @@
+{
+  "baseline": 91,
+  "source_backed_total": 93,
+  "expanded_total": 94,
+  "profiles": {
+    "ad_parked_v1": {
+      "available": 91,
+      "source_only": 91,
+      "ad": 0,
+      "unavailable": 3
+    },
+    "ad_active_v1": {
+      "available": 88,
+      "source_only": 87,
+      "ad": 3,
+      "unavailable": 6
+    },
+    "ad_restricted_v1": {
+      "available": 87,
+      "source_only": 86,
+      "ad": 2,
+      "unavailable": 7
+    }
+  }
+}

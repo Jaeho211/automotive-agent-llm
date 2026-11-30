@@ -1,0 +1,1915 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "get_ev_charge_port_connected",
+      "description": "Read Whether the EV charging connector is connected.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_fuel_level_low",
+      "description": "Read Whether the vehicle reports a low-fuel warning.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_mirror_fold",
+      "description": "Read Global side mirror folding state; true folded, false unfolded.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_engine_oil_level",
+      "description": "Read Engine oil level",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_steering_wheel_heat",
+      "description": "Read Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_steering_wheel_heat",
+      "description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3,
+            "multipleOf": 1,
+            "description": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_temperature_display_units",
+      "description": "Read Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_temperature_display_units",
+      "description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "CELSIUS",
+              "FAHRENHEIT"
+            ],
+            "description": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_distance_display_units",
+      "description": "Read Display distance unit only.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_distance_display_units",
+      "description": "Set Display distance unit only.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "KILOMETER",
+              "MILE"
+            ],
+            "description": "Display distance unit only."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_fuel_volume_display_units",
+      "description": "Read Display fuel volume unit only; GALLON uses the upstream enum alias value 66.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_fuel_volume_display_units",
+      "description": "Set Display fuel volume unit only; GALLON uses the upstream enum alias value 66.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "LITER",
+              "GALLON"
+            ],
+            "description": "Display fuel volume unit only; GALLON uses the upstream enum alias value 66."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_tire_pressure_display_units",
+      "description": "Read Display tire pressure unit only.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_tire_pressure_display_units",
+      "description": "Set Display tire pressure unit only.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "KILOPASCAL",
+              "PSI",
+              "BAR"
+            ],
+            "description": "Display tire pressure unit only."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_ev_battery_display_units",
+      "description": "Read Display EV energy unit only; does not convert battery readings.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_ev_battery_display_units",
+      "description": "Set Display EV energy unit only; does not convert battery readings.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "WATT_HOUR",
+              "KILOWATT_HOUR"
+            ],
+            "description": "Display EV energy unit only; does not convert battery readings."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_headlights_state",
+      "description": "Read Headlights State",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_high_beam_lights_state",
+      "description": "Read High beam lights state",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hazard_lights_state",
+      "description": "Read Hazard light status",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_cabin_lights_state",
+      "description": "Read Actual cabin illumination state, not switch position.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_cabin_lights_switch",
+      "description": "Read Cabin light switch setting, not actual illumination state.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_cabin_lights_switch",
+      "description": "Set Cabin light switch setting, not actual illumination state.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "OFF",
+              "ON",
+              "AUTOMATIC"
+            ],
+            "description": "Cabin light switch setting, not actual illumination state."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_ev_charge_state",
+      "description": "Read Reported EV charging state, not a start/stop charging command.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_ev_charge_time_remaining",
+      "description": "Read Estimated charge time remaining in seconds.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_perf_odometer",
+      "description": "Read Reported odometer distance in kilometers.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_perf_vehicle_speed",
+      "description": "Read Reported vehicle speed in meters per second.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_engine_coolant_temp",
+      "description": "Read Engine coolant temperature in Celsius.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_fuel_level",
+      "description": "Read Remaining fuel volume in milliliters, not percentage.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_range_remaining",
+      "description": "Read Reported remaining driving range in meters across the vehicle's energy sources; not navigation ETA.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_ev_battery_level",
+      "description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_ev_current_battery_capacity",
+      "description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_env_outside_temperature",
+      "description": "Read Outside air temperature in Celsius.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_ev_charge_percent_limit",
+      "description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_ev_charge_percent_limit",
+      "description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "number",
+            "enum": [
+              50,
+              60,
+              70,
+              80,
+              90,
+              100
+            ],
+            "description": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_defroster",
+      "description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "FRONT_WINDSHIELD"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_defroster",
+      "description": "Set Fan-based defrost for the specified windshield; true on, false off.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "FRONT_WINDSHIELD"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Fan-based defrost for the specified windshield; true on, false off."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_electric_defroster_on",
+      "description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "REAR_WINDSHIELD"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_electric_defroster_on",
+      "description": "Set Electric defroster for the specified windshield; true on, false off.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "REAR_WINDSHIELD"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Electric defroster for the specified windshield; true on, false off."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_window_lock",
+      "description": "Read Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_window_pos",
+      "description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_windshield_wipers_state",
+      "description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "FRONT_WINDSHIELD",
+              "REAR_WINDSHIELD"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_mirror_auto_fold_enabled",
+      "description": "Read Automatic side mirror folding feature; true enabled, false disabled; not an immediate fold command.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "DRIVER_LEFT",
+              "DRIVER_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_mirror_auto_tilt_enabled",
+      "description": "Read Automatic side mirror tilting feature; true enabled, false disabled; not an immediate tilt command.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "DRIVER_LEFT",
+              "DRIVER_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_side_mirror_heat",
+      "description": "Read Side mirror heat level: 0 off, positive levels indicate increasing heat.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "DRIVER_LEFT",
+              "DRIVER_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_side_mirror_heat",
+      "description": "Set Side mirror heat level: 0 off, positive levels indicate increasing heat.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "DRIVER_LEFT",
+              "DRIVER_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3,
+            "multipleOf": 1,
+            "description": "Side mirror heat level: 0 off, positive levels indicate increasing heat."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_ac_on",
+      "description": "Read Air conditioning compressor setting; true on, false off.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_ac_on",
+      "description": "Set Air conditioning compressor setting; true on, false off.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Air conditioning compressor setting; true on, false off."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_max_ac_on",
+      "description": "Read Maximum air conditioning mode; true enables rapid cooling mode, false disables it.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_max_ac_on",
+      "description": "Set Maximum air conditioning mode; true enables rapid cooling mode, false disables it.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Maximum air conditioning mode; true enables rapid cooling mode, false disables it."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_max_defrost_on",
+      "description": "Read Maximum defrost mode for the front HVAC controller; true enables rapid defrost mode, false disables it.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_max_defrost_on",
+      "description": "Set Maximum defrost mode for the front HVAC controller; true enables rapid defrost mode, false disables it.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Maximum defrost mode for the front HVAC controller; true enables rapid defrost mode, false disables it."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_recirc_on",
+      "description": "Read Cabin air recirculation setting; true recirculates cabin air, false admits outside air.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_recirc_on",
+      "description": "Set Cabin air recirculation setting; true recirculates cabin air, false admits outside air.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Cabin air recirculation setting; true recirculates cabin air, false admits outside air."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_dual_on",
+      "description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_dual_on",
+      "description": "Set Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_auto_on",
+      "description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_auto_on",
+      "description": "Set Automatic climate control mode; true enabled, false disabled.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Automatic climate control mode; true enabled, false disabled."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_power_on",
+      "description": "Read Power state of the HVAC controller serving both front seats; true on, false off. Does not set temperature.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_power_on",
+      "description": "Set Power state of the HVAC controller serving both front seats; true on, false off. Does not set temperature.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Power state of the HVAC controller serving both front seats; true on, false off. Does not set temperature."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_auto_recirc_on",
+      "description": "Read Automatic air recirculation mode; true enabled, false disabled.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_auto_recirc_on",
+      "description": "Set Automatic air recirculation mode; true enabled, false disabled.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT|ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Automatic air recirculation mode; true enabled, false disabled."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_head_up_display_enabled",
+      "description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_head_up_display_enabled",
+      "description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "boolean",
+            "description": "Head-up display for the specified seat; true enabled, false disabled."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_fan_speed",
+      "description": "Read Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_fan_speed",
+      "description": "Set Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 7,
+            "multipleOf": 1,
+            "description": "Absolute fan speed level; 1 is lowest, maximum is the highest in the available profile, not RPM or a percentage."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_fan_direction",
+      "description": "Read Air vent direction. Use one listed setting, including named combined directions; not fan speed.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_fan_direction",
+      "description": "Set Air vent direction. Use one listed setting, including named combined directions; not fan speed.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "string",
+            "enum": [
+              "FACE",
+              "FLOOR",
+              "FACE_AND_FLOOR",
+              "DEFROST",
+              "DEFROST_AND_FLOOR"
+            ],
+            "description": "Air vent direction. Use one listed setting, including named combined directions; not fan speed."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_seat_temperature",
+      "description": "Read Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_seat_temperature",
+      "description": "Set Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3,
+            "multipleOf": 1,
+            "description": "Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_seat_ventilation",
+      "description": "Read Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_seat_ventilation",
+      "description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3,
+            "multipleOf": 1,
+            "description": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_seat_footwell_lights_state",
+      "description": "Read Actual seat footwell illumination state, not switch position.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_seat_footwell_lights_switch",
+      "description": "Read Seat footwell light switch setting, not actual illumination state.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_seat_footwell_lights_switch",
+      "description": "Set Seat footwell light switch setting, not actual illumination state.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "string",
+            "enum": [
+              "OFF",
+              "ON"
+            ],
+            "description": "Seat footwell light switch setting, not actual illumination state."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_reading_lights_state",
+      "description": "Read Actual reading light illumination state, not switch position.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_reading_lights_switch",
+      "description": "Read Reading light switch setting, not actual illumination state.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_reading_lights_switch",
+      "description": "Set Reading light switch setting, not actual illumination state.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "string",
+            "enum": [
+              "OFF",
+              "ON"
+            ],
+            "description": "Reading light switch setting, not actual illumination state."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_fan_direction_available",
+      "description": "Read List of supported fan-direction settings for the HVAC zone, not the currently selected direction.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_temperature_current",
+      "description": "Read Measured current HVAC temperature in Celsius, not the target temperature.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_hvac_temperature_set",
+      "description": "Read Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_hvac_temperature_set",
+      "description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          },
+          "value": {
+            "type": "number",
+            "minimum": 16,
+            "maximum": 28,
+            "multipleOf": 0.5,
+            "description": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+          }
+        },
+        "required": [
+          "area",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_door_lock",
+      "description": "Read Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_door_child_lock_enabled",
+      "description": "Read Reported door child lock state; distinct from ordinary door lock and window child lock.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_door_pos",
+      "description": "Read Reported raw door position; zero means closed. Not a door-opening command.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "ROW_1_LEFT",
+              "ROW_1_RIGHT",
+              "ROW_2_LEFT",
+              "ROW_2_RIGHT"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_tire_pressure",
+      "description": "Read Reported pressure in kilopascals for the specified wheel.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": {
+            "type": "string",
+            "enum": [
+              "LEFT_FRONT",
+              "RIGHT_FRONT",
+              "LEFT_REAR",
+              "RIGHT_REAR"
+            ],
+            "description": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "required": [
+          "area"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "request_ad_maneuver",
+      "description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "command": {
+            "type": "string",
+            "enum": [
+              "FOLLOW",
+              "PULL_OVER"
+            ]
+          }
+        },
+        "required": [
+          "command"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]
