@@ -1,0 +1,19 @@
+{
+  "operations": 91,
+  "read": 58,
+  "write": 33,
+  "profiles": {
+    "synthetic_phev_v1": {
+      "available_tools": 91,
+      "unavailable_tools": 0,
+      "read": 58,
+      "write": 33
+    },
+    "synthetic_ice_restricted_v1": {
+      "available_tools": 59,
+      "unavailable_tools": 32,
+      "read": 39,
+      "write": 20
+    }
+  }
+}

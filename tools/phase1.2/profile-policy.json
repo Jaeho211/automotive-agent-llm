@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0",
+  "notes": "Synthetic research profiles, not OEM capability or authorization evidence. Only absolute values. All calls simulated. The primary profile is an illustrative plug-in hybrid with four seats, front independent HVAC temperature zones and front coupled control. No relative, multi-step or live control.",
+  "area_defaults": {
+    "GLOBAL": [
+      "GLOBAL"
+    ],
+    "SEAT": [
+      "ROW_1_LEFT",
+      "ROW_1_RIGHT",
+      "ROW_2_LEFT",
+      "ROW_2_RIGHT"
+    ],
+    "DOOR": [
+      "ROW_1_LEFT",
+      "ROW_1_RIGHT",
+      "ROW_2_LEFT",
+      "ROW_2_RIGHT"
+    ],
+    "WINDOW": [
+      "ROW_1_LEFT",
+      "ROW_1_RIGHT",
+      "ROW_2_LEFT",
+      "ROW_2_RIGHT"
+    ],
+    "MIRROR": [
+      "DRIVER_LEFT",
+      "DRIVER_RIGHT"
+    ],
+    "WHEEL": [
+      "LEFT_FRONT",
+      "RIGHT_FRONT",
+      "LEFT_REAR",
+      "RIGHT_REAR"
+    ]
+  },
+  "area_overrides": {
+    "HVAC_TEMPERATURE_SET": [
+      "ROW_1_LEFT",
+      "ROW_1_RIGHT"
+    ],
+    "HVAC_TEMPERATURE_CURRENT": [
+      "ROW_1_LEFT",
+      "ROW_1_RIGHT"
+    ],
+    "HVAC_FAN_SPEED": [
+      "ROW_1_LEFT",
+      "ROW_1_RIGHT"
+    ],
+    "HVAC_FAN_DIRECTION": [
+      "ROW_1_LEFT",
+      "ROW_1_RIGHT"
+    ],
+    "HVAC_FAN_DIRECTION_AVAILABLE": [
+      "ROW_1_LEFT",
+      "ROW_1_RIGHT"
+    ],
+    "HVAC_DUAL_ON": [
+      "ROW_1_LEFT|ROW_1_RIGHT"
+    ],
+    "HVAC_POWER_ON": [
+      "ROW_1_LEFT|ROW_1_RIGHT"
+    ],
+    "HVAC_MAX_AC_ON": [
+      "ROW_1_LEFT|ROW_1_RIGHT"
+    ],
+    "HVAC_MAX_DEFROST_ON": [
+      "ROW_1_LEFT|ROW_1_RIGHT"
+    ],
+    "HVAC_AC_ON": [
+      "ROW_1_LEFT|ROW_1_RIGHT"
+    ],
+    "HVAC_RECIRC_ON": [
+      "ROW_1_LEFT|ROW_1_RIGHT"
+    ],
+    "HVAC_AUTO_RECIRC_ON": [
+      "ROW_1_LEFT|ROW_1_RIGHT"
+    ],
+    "HVAC_AUTO_ON": [
+      "ROW_1_LEFT|ROW_1_RIGHT"
+    ],
+    "HVAC_DEFROSTER": [
+      "FRONT_WINDSHIELD"
+    ],
+    "HVAC_ELECTRIC_DEFROSTER_ON": [
+      "REAR_WINDSHIELD"
+    ],
+    "WINDSHIELD_WIPERS_STATE": [
+      "FRONT_WINDSHIELD",
+      "REAR_WINDSHIELD"
+    ],
+    "HEAD_UP_DISPLAY_ENABLED": [
+      "ROW_1_LEFT"
+    ],
+    "DOOR_CHILD_LOCK_ENABLED": [
+      "ROW_2_LEFT",
+      "ROW_2_RIGHT"
+    ],
+    "WINDOW_LOCK": [
+      "ROW_2_LEFT",
+      "ROW_2_RIGHT"
+    ]
+  },
+  "settings": {
+    "HVAC_TEMPERATURE_SET": {
+      "kind": "range",
+      "min": 16,
+      "max": 28,
+      "step": 0.5,
+      "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+    },
+    "HVAC_FAN_SPEED": {
+      "kind": "range",
+      "min": 1,
+      "max": 7,
+      "step": 1,
+      "meaning": "Absolute fan speed level; 1 is lowest, 7 is highest in this profile, not RPM or a percentage."
+    },
+    "HVAC_SEAT_TEMPERATURE": {
+      "kind": "range",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "meaning": "Seat heating level: 0 off, 1 to 3 increasing heat. This profile does not support negative cooling levels."
+    },
+    "HVAC_SEAT_VENTILATION": {
+      "kind": "range",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "meaning": "Seat ventilation level: 0 off, 1 to 3 increasing airflow; not seat temperature or cooling."
+    },
+    "HVAC_SIDE_MIRROR_HEAT": {
+      "kind": "range",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "meaning": "Side mirror heat level: 0 off, 1 to 3 increasing heat."
+    },
+    "HVAC_STEERING_WHEEL_HEAT": {
+      "kind": "range",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "meaning": "Steering wheel heating level: 0 off, 1 to 3 increasing heat; no cooling in this profile."
+    },
+    "WINDOW_POS": {
+      "kind": "range",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "meaning": "Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage."
+    },
+    "EV_CHARGE_PERCENT_LIMIT": {
+      "kind": "numeric_enum",
+      "values": [
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+    },
+    "HVAC_FAN_DIRECTION": {
+      "kind": "enum",
+      "values": [
+        "FACE",
+        "FLOOR",
+        "FACE_AND_FLOOR",
+        "DEFROST",
+        "DEFROST_AND_FLOOR"
+      ],
+      "meaning": "Air vent direction. Use one listed setting, including named combined directions; not fan speed."
+    },
+    "HVAC_TEMPERATURE_DISPLAY_UNITS": {
+      "kind": "enum",
+      "values": [
+        "CELSIUS",
+        "FAHRENHEIT"
+      ],
+      "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+    },
+    "DISTANCE_DISPLAY_UNITS": {
+      "kind": "enum",
+      "values": [
+        "KILOMETER",
+        "MILE"
+      ],
+      "meaning": "Display distance unit only."
+    },
+    "FUEL_VOLUME_DISPLAY_UNITS": {
+      "kind": "enum",
+      "values": [
+        "LITER",
+        "GALLON"
+      ],
+      "meaning": "Display fuel volume unit only; GALLON uses the upstream enum alias value 66."
+    },
+    "TIRE_PRESSURE_DISPLAY_UNITS": {
+      "kind": "enum",
+      "values": [
+        "KILOPASCAL",
+        "PSI",
+        "BAR"
+      ],
+      "meaning": "Display tire pressure unit only."
+    },
+    "EV_BATTERY_DISPLAY_UNITS": {
+      "kind": "enum",
+      "values": [
+        "WATT_HOUR",
+        "KILOWATT_HOUR"
+      ],
+      "meaning": "Display EV energy unit only; does not convert battery readings."
+    },
+    "CABIN_LIGHTS_SWITCH": {
+      "kind": "enum",
+      "values": [
+        "OFF",
+        "ON",
+        "AUTOMATIC"
+      ],
+      "meaning": "Cabin light switch setting, not actual illumination state."
+    },
+    "READING_LIGHTS_SWITCH": {
+      "kind": "enum",
+      "values": [
+        "OFF",
+        "ON"
+      ],
+      "meaning": "Reading light switch setting, not actual illumination state."
+    },
+    "SEAT_FOOTWELL_LIGHTS_SWITCH": {
+      "kind": "enum",
+      "values": [
+        "OFF",
+        "ON"
+      ],
+      "meaning": "Seat footwell light switch setting, not actual illumination state."
+    }
+  },
+  "descriptions": {
+    "HVAC_DUAL_ON": "Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+    "HVAC_POWER_ON": "Power state of the HVAC controller serving both front seats; true on, false off. Does not set temperature.",
+    "HVAC_MAX_AC_ON": "Maximum air conditioning mode; true enables rapid cooling mode, false disables it.",
+    "HVAC_MAX_DEFROST_ON": "Maximum defrost mode for the front HVAC controller; true enables rapid defrost mode, false disables it.",
+    "HVAC_AC_ON": "Air conditioning compressor setting; true on, false off.",
+    "HVAC_RECIRC_ON": "Cabin air recirculation setting; true recirculates cabin air, false admits outside air.",
+    "HVAC_AUTO_RECIRC_ON": "Automatic air recirculation mode; true enabled, false disabled.",
+    "HVAC_AUTO_ON": "Automatic climate control mode; true enabled, false disabled.",
+    "HVAC_DEFROSTER": "Fan-based defrost for the specified windshield; true on, false off.",
+    "HVAC_ELECTRIC_DEFROSTER_ON": "Electric defroster for the specified windshield; true on, false off.",
+    "HVAC_TEMPERATURE_CURRENT": "Measured current HVAC temperature in Celsius, not the target temperature.",
+    "HVAC_FAN_DIRECTION_AVAILABLE": "List of supported fan-direction settings for the HVAC zone, not the currently selected direction.",
+    "MIRROR_FOLD": "Global side mirror folding state; true folded, false unfolded.",
+    "MIRROR_AUTO_FOLD_ENABLED": "Automatic side mirror folding feature; true enabled, false disabled; not an immediate fold command.",
+    "MIRROR_AUTO_TILT_ENABLED": "Automatic side mirror tilting feature; true enabled, false disabled; not an immediate tilt command.",
+    "WINDOW_LOCK": "Window child lock for the specified window; true locked, false unlocked; not door lock.",
+    "DOOR_LOCK": "Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+    "DOOR_POS": "Reported raw door position; zero means closed. Not a door-opening command.",
+    "DOOR_CHILD_LOCK_ENABLED": "Reported door child lock state; distinct from ordinary door lock and window child lock.",
+    "HEAD_UP_DISPLAY_ENABLED": "Head-up display for the specified seat; true enabled, false disabled.",
+    "EV_BATTERY_LEVEL": "Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+    "EV_CURRENT_BATTERY_CAPACITY": "Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+    "RANGE_REMAINING": "Reported remaining driving range in meters across the vehicle's energy sources; not navigation ETA.",
+    "EV_CHARGE_TIME_REMAINING": "Estimated charge time remaining in seconds.",
+    "FUEL_LEVEL": "Remaining fuel volume in milliliters, not percentage.",
+    "CABIN_LIGHTS_STATE": "Actual cabin illumination state, not switch position.",
+    "READING_LIGHTS_STATE": "Actual reading light illumination state, not switch position.",
+    "SEAT_FOOTWELL_LIGHTS_STATE": "Actual seat footwell illumination state, not switch position.",
+    "PERF_VEHICLE_SPEED": "Reported vehicle speed in meters per second.",
+    "PERF_ODOMETER": "Reported odometer distance in kilometers.",
+    "TIRE_PRESSURE": "Reported pressure in kilopascals for the specified wheel.",
+    "ENV_OUTSIDE_TEMPERATURE": "Outside air temperature in Celsius.",
+    "ENGINE_COOLANT_TEMP": "Engine coolant temperature in Celsius.",
+    "WINDSHIELD_WIPERS_STATE": "Reported windshield wiper state; not the wiper switch or a motion command.",
+    "EV_CHARGE_PORT_CONNECTED": "Whether the EV charging connector is connected.",
+    "EV_CHARGE_STATE": "Reported EV charging state, not a start/stop charging command.",
+    "FUEL_LEVEL_LOW": "Whether the vehicle reports a low-fuel warning."
+  },
+  "profiles": [
+    {
+      "id": "synthetic_phev_v1",
+      "powertrain": "plug_in_hybrid",
+      "driver_seat": "ROW_1_LEFT",
+      "parked": true,
+      "feature_flags": "assume selected flagged APIs enabled in this synthetic profile only",
+      "disabled_properties": [],
+      "disable_flagged": false,
+      "read_only_properties": [],
+      "range_overrides": {},
+      "enum_overrides": {}
+    },
+    {
+      "id": "synthetic_ice_restricted_v1",
+      "powertrain": "internal_combustion",
+      "driver_seat": "ROW_1_LEFT",
+      "parked": true,
+      "feature_flags": "selected flagged APIs disabled",
+      "disabled_properties": [
+        "EV_CHARGE_PERCENT_LIMIT",
+        "EV_CHARGE_STATE",
+        "EV_CHARGE_TIME_REMAINING",
+        "EV_BATTERY_LEVEL",
+        "EV_CURRENT_BATTERY_CAPACITY",
+        "EV_CHARGE_PORT_CONNECTED",
+        "EV_BATTERY_DISPLAY_UNITS",
+        "HVAC_SEAT_VENTILATION",
+        "HVAC_AUTO_RECIRC_ON",
+        "SEAT_FOOTWELL_LIGHTS_STATE",
+        "SEAT_FOOTWELL_LIGHTS_SWITCH"
+      ],
+      "disable_flagged": true,
+      "read_only_properties": [
+        "DOOR_LOCK",
+        "WINDOW_POS",
+        "MIRROR_FOLD",
+        "CABIN_LIGHTS_SWITCH"
+      ],
+      "range_overrides": {
+        "HVAC_FAN_SPEED": {
+          "min": 1,
+          "max": 5,
+          "step": 1
+        },
+        "HVAC_TEMPERATURE_SET": {
+          "min": 18,
+          "max": 26,
+          "step": 1
+        },
+        "HVAC_SEAT_TEMPERATURE": {
+          "min": 0,
+          "max": 2,
+          "step": 1
+        }
+      },
+      "enum_overrides": {
+        "HVAC_FAN_DIRECTION": [
+          "FACE",
+          "FLOOR",
+          "DEFROST"
+        ],
+        "DISTANCE_DISPLAY_UNITS": [
+          "KILOMETER"
+        ]
+      }
+    }
+  ],
+  "hvac_dependencies": {
+    "controller": "HVAC_POWER_ON",
+    "members": [
+      "HVAC_TEMPERATURE_SET",
+      "HVAC_FAN_SPEED",
+      "HVAC_FAN_DIRECTION",
+      "HVAC_AC_ON",
+      "HVAC_RECIRC_ON",
+      "HVAC_AUTO_RECIRC_ON",
+      "HVAC_AUTO_ON",
+      "HVAC_MAX_AC_ON",
+      "HVAC_MAX_DEFROST_ON",
+      "HVAC_DUAL_ON"
+    ],
+    "note": "Profile assumes powered-on HVAC and fixed supported capabilities for isolated single-call tasks. No dynamic ECU state transitions modeled; power/dual/max mode side effects are outside Phase 1."
+  }
+}

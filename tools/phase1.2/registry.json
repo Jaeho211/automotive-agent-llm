@@ -1,0 +1,4163 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "cd10ce47d4b7ec0f1d870fcea20987893901106e",
+  "selection_operation_count": 91,
+  "operations": [
+    {
+      "name": "get_ev_charge_port_connected",
+      "operation_id": "aaos.property.1120030b.read",
+      "property_id": "aaos.property.1120030b",
+      "numeric_id": 287310603,
+      "symbol": "EV_CHARGE_PORT_CONNECTED",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Whether the EV charging connector is connected.",
+      "source_description": "EV charge port connected",
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "EV_CHARGE_PORT_CONNECTED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY_PORTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY_PORTS",
+                  "value": "android.car.permission.CAR_ENERGY_PORTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_fuel_level_low",
+      "operation_id": "aaos.property.11200405.read",
+      "property_id": "aaos.property.11200405",
+      "numeric_id": 287310853,
+      "symbol": "FUEL_LEVEL_LOW",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Whether the vehicle reports a low-fuel warning.",
+      "source_description": "Warning for fuel low level.",
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "FUEL_LEVEL_LOW",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_mirror_fold",
+      "operation_id": "aaos.property.11200b45.read",
+      "property_id": "aaos.property.11200b45",
+      "numeric_id": 287312709,
+      "symbol": "MIRROR_FOLD",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Global side mirror folding state; true folded, false unfolded.",
+      "source_description": "Mirror Fold",
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "MIRROR_FOLD",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_mirror_fold",
+      "operation_id": "aaos.property.11200b45.write",
+      "property_id": "aaos.property.11200b45",
+      "numeric_id": 287312709,
+      "symbol": "MIRROR_FOLD",
+      "operation": "write",
+      "domain": "body",
+      "description": "Set Global side mirror folding state; true folded, false unfolded.",
+      "source_description": "Mirror Fold",
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "MIRROR_FOLD",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only"
+    },
+    {
+      "name": "get_engine_oil_level",
+      "operation_id": "aaos.property.11400303.read",
+      "property_id": "aaos.property.11400303",
+      "numeric_id": 289407747,
+      "symbol": "ENGINE_OIL_LEVEL",
+      "operation": "read",
+      "domain": "vehicle_status",
+      "description": "Read Engine oil level",
+      "source_description": "Engine oil level",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleOilLevel"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "ENGINE_OIL_LEVEL",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_CAR_ENGINE_DETAILED))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CAR_ENGINE_DETAILED",
+                  "value": "android.car.permission.CAR_ENGINE_DETAILED"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_hvac_steering_wheel_heat",
+      "operation_id": "aaos.property.1140050d.read",
+      "property_id": "aaos.property.1140050d",
+      "numeric_id": 289408269,
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Steering wheel heating level: 0 off, 1 to 3 increasing heat; no cooling in this profile.",
+      "source_description": "Steering Wheel Heating/Cooling",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_STEERING_WHEEL_HEAT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_steering_wheel_heat",
+      "operation_id": "aaos.property.1140050d.write",
+      "property_id": "aaos.property.1140050d",
+      "numeric_id": 289408269,
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Steering wheel heating level: 0 off, 1 to 3 increasing heat; no cooling in this profile.",
+      "source_description": "Steering Wheel Heating/Cooling",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "range",
+      "permissions": [
+        {
+          "symbol": "HVAC_STEERING_WHEEL_HEAT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_temperature_display_units",
+      "operation_id": "aaos.property.1140050e.read",
+      "property_id": "aaos.property.1140050e",
+      "numeric_id": 289408270,
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "operation": "read",
+      "domain": "settings",
+      "description": "Read Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "source_description": "Temperature units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_READ_DISPLAY_UNITS, Car.PERMISSION_CONTROL_CAR_CLIMATE}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_temperature_display_units",
+      "operation_id": "aaos.property.1140050e.write",
+      "property_id": "aaos.property.1140050e",
+      "numeric_id": 289408270,
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "operation": "write",
+      "domain": "settings",
+      "description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "source_description": "Temperature units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_READ_DISPLAY_UNITS, Car.PERMISSION_CONTROL_CAR_CLIMATE}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_distance_display_units",
+      "operation_id": "aaos.property.11400600.read",
+      "property_id": "aaos.property.11400600",
+      "numeric_id": 289408512,
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "operation": "read",
+      "domain": "settings",
+      "description": "Read Display distance unit only.",
+      "source_description": "Distance units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "DISTANCE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_distance_display_units",
+      "operation_id": "aaos.property.11400600.write",
+      "property_id": "aaos.property.11400600",
+      "numeric_id": 289408512,
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "operation": "write",
+      "domain": "settings",
+      "description": "Set Display distance unit only.",
+      "source_description": "Distance units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "DISTANCE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_fuel_volume_display_units",
+      "operation_id": "aaos.property.11400601.read",
+      "property_id": "aaos.property.11400601",
+      "numeric_id": 289408513,
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "operation": "read",
+      "domain": "settings",
+      "description": "Read Display fuel volume unit only; GALLON uses the upstream enum alias value 66.",
+      "source_description": "Fuel volume units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_fuel_volume_display_units",
+      "operation_id": "aaos.property.11400601.write",
+      "property_id": "aaos.property.11400601",
+      "numeric_id": 289408513,
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "operation": "write",
+      "domain": "settings",
+      "description": "Set Display fuel volume unit only; GALLON uses the upstream enum alias value 66.",
+      "source_description": "Fuel volume units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_tire_pressure_display_units",
+      "operation_id": "aaos.property.11400602.read",
+      "property_id": "aaos.property.11400602",
+      "numeric_id": 289408514,
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "operation": "read",
+      "domain": "settings",
+      "description": "Read Display tire pressure unit only.",
+      "source_description": "Tire pressure units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_tire_pressure_display_units",
+      "operation_id": "aaos.property.11400602.write",
+      "property_id": "aaos.property.11400602",
+      "numeric_id": 289408514,
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "operation": "write",
+      "domain": "settings",
+      "description": "Set Display tire pressure unit only.",
+      "source_description": "Tire pressure units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_ev_battery_display_units",
+      "operation_id": "aaos.property.11400603.read",
+      "property_id": "aaos.property.11400603",
+      "numeric_id": 289408515,
+      "symbol": "EV_BATTERY_DISPLAY_UNITS",
+      "operation": "read",
+      "domain": "settings",
+      "description": "Read Display EV energy unit only; does not convert battery readings.",
+      "source_description": "EV battery units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "EV_BATTERY_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_ev_battery_display_units",
+      "operation_id": "aaos.property.11400603.write",
+      "property_id": "aaos.property.11400603",
+      "numeric_id": 289408515,
+      "symbol": "EV_BATTERY_DISPLAY_UNITS",
+      "operation": "write",
+      "domain": "settings",
+      "description": "Set Display EV energy unit only; does not convert battery readings.",
+      "source_description": "EV battery units for display",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "EV_BATTERY_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_headlights_state",
+      "operation_id": "aaos.property.11400e00.read",
+      "property_id": "aaos.property.11400e00",
+      "numeric_id": 289410560,
+      "symbol": "HEADLIGHTS_STATE",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read Headlights State",
+      "source_description": "Headlights State",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HEADLIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_EXTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_EXTERIOR_LIGHTS",
+                  "value": "android.car.permission.CAR_EXTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_high_beam_lights_state",
+      "operation_id": "aaos.property.11400e01.read",
+      "property_id": "aaos.property.11400e01",
+      "numeric_id": 289410561,
+      "symbol": "HIGH_BEAM_LIGHTS_STATE",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read High beam lights state",
+      "source_description": "High beam lights state",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HIGH_BEAM_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_EXTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_EXTERIOR_LIGHTS",
+                  "value": "android.car.permission.CAR_EXTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_hazard_lights_state",
+      "operation_id": "aaos.property.11400e03.read",
+      "property_id": "aaos.property.11400e03",
+      "numeric_id": 289410563,
+      "symbol": "HAZARD_LIGHTS_STATE",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read Hazard light status",
+      "source_description": "Hazard light status",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HAZARD_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_EXTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_EXTERIOR_LIGHTS",
+                  "value": "android.car.permission.CAR_EXTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_cabin_lights_state",
+      "operation_id": "aaos.property.11400f01.read",
+      "property_id": "aaos.property.11400f01",
+      "numeric_id": 289410817,
+      "symbol": "CABIN_LIGHTS_STATE",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read Actual cabin illumination state, not switch position.",
+      "source_description": "Cabin lights",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "CABIN_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_READ_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.READ_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_cabin_lights_switch",
+      "operation_id": "aaos.property.11400f02.read",
+      "property_id": "aaos.property.11400f02",
+      "numeric_id": 289410818,
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read Cabin light switch setting, not actual illumination state.",
+      "source_description": "Cabin lights switch",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "CABIN_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_cabin_lights_switch",
+      "operation_id": "aaos.property.11400f02.write",
+      "property_id": "aaos.property.11400f02",
+      "numeric_id": 289410818,
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "operation": "write",
+      "domain": "lighting",
+      "description": "Set Cabin light switch setting, not actual illumination state.",
+      "source_description": "Cabin lights switch",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "CABIN_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_ev_charge_state",
+      "operation_id": "aaos.property.11400f41.read",
+      "property_id": "aaos.property.11400f41",
+      "numeric_id": 289410881,
+      "symbol": "EV_CHARGE_STATE",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Reported EV charging state, not a start/stop charging command.",
+      "source_description": "Charging state of the car",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "EvChargeState"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "EV_CHARGE_STATE",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_ENERGY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_ev_charge_time_remaining",
+      "operation_id": "aaos.property.11400f43.read",
+      "property_id": "aaos.property.11400f43",
+      "numeric_id": 289410883,
+      "symbol": "EV_CHARGE_TIME_REMAINING",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Estimated charge time remaining in seconds.",
+      "source_description": "Estimated charge time remaining in seconds",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.SECS"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "EV_CHARGE_TIME_REMAINING",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_ENERGY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_perf_odometer",
+      "operation_id": "aaos.property.11600204.read",
+      "property_id": "aaos.property.11600204",
+      "numeric_id": 291504644,
+      "symbol": "PERF_ODOMETER",
+      "operation": "read",
+      "domain": "vehicle_status",
+      "description": "Read Reported odometer distance in kilometers.",
+      "source_description": "Current odometer value of the vehicle",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.KILOMETER"
+      ],
+      "flagged_api": true,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "PERF_ODOMETER",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_MILEAGE_3P, Car.PERMISSION_MILEAGE}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_MILEAGE_3P",
+                  "value": "android.car.permission.CAR_MILEAGE_3P"
+                },
+                {
+                  "symbol": "Car.PERMISSION_MILEAGE",
+                  "value": "android.car.permission.CAR_MILEAGE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_perf_vehicle_speed",
+      "operation_id": "aaos.property.11600207.read",
+      "property_id": "aaos.property.11600207",
+      "numeric_id": 291504647,
+      "symbol": "PERF_VEHICLE_SPEED",
+      "operation": "read",
+      "domain": "vehicle_status",
+      "description": "Read Reported vehicle speed in meters per second.",
+      "source_description": "Speed of the vehicle",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.METER_PER_SEC"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "PERF_VEHICLE_SPEED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_SPEED)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_SPEED",
+                  "value": "android.car.permission.CAR_SPEED"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_engine_coolant_temp",
+      "operation_id": "aaos.property.11600301.read",
+      "property_id": "aaos.property.11600301",
+      "numeric_id": 291504897,
+      "symbol": "ENGINE_COOLANT_TEMP",
+      "operation": "read",
+      "domain": "vehicle_status",
+      "description": "Read Engine coolant temperature in Celsius.",
+      "source_description": "Temperature of engine coolant",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "ENGINE_COOLANT_TEMP",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CAR_ENGINE_DETAILED)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CAR_ENGINE_DETAILED",
+                  "value": "android.car.permission.CAR_ENGINE_DETAILED"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_fuel_level",
+      "operation_id": "aaos.property.11600307.read",
+      "property_id": "aaos.property.11600307",
+      "numeric_id": 291504903,
+      "symbol": "FUEL_LEVEL",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Remaining fuel volume in milliliters, not percentage.",
+      "source_description": "Fuel level in milliliters",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.MILLILITER"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "FUEL_LEVEL",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_range_remaining",
+      "operation_id": "aaos.property.11600308.read",
+      "property_id": "aaos.property.11600308",
+      "numeric_id": 291504904,
+      "symbol": "RANGE_REMAINING",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Reported remaining driving range in meters across the vehicle's energy sources; not navigation ETA.",
+      "source_description": "Range remaining",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.METER"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "RANGE_REMAINING",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_ENERGY, Car.PERMISSION_ADJUST_RANGE_REMAINING}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                },
+                {
+                  "symbol": "Car.PERMISSION_ADJUST_RANGE_REMAINING",
+                  "value": "android.car.permission.ADJUST_RANGE_REMAINING"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_ADJUST_RANGE_REMAINING))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ADJUST_RANGE_REMAINING",
+                  "value": "android.car.permission.ADJUST_RANGE_REMAINING"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_ev_battery_level",
+      "operation_id": "aaos.property.11600309.read",
+      "property_id": "aaos.property.11600309",
+      "numeric_id": 291504905,
+      "symbol": "EV_BATTERY_LEVEL",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "source_description": "Battery level for EV or hybrid vehicle",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.WATT_HOUR"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "EV_BATTERY_LEVEL",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_ev_current_battery_capacity",
+      "operation_id": "aaos.property.1160030d.read",
+      "property_id": "aaos.property.1160030d",
+      "numeric_id": 291504909,
+      "symbol": "EV_CURRENT_BATTERY_CAPACITY",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "source_description": "Current usable battery capacity for EV or hybrid vehicle",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.WATT_HOUR"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "EV_CURRENT_BATTERY_CAPACITY",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_env_outside_temperature",
+      "operation_id": "aaos.property.11600703.read",
+      "property_id": "aaos.property.11600703",
+      "numeric_id": 291505923,
+      "symbol": "ENV_OUTSIDE_TEMPERATURE",
+      "operation": "read",
+      "domain": "vehicle_status",
+      "description": "Read Outside air temperature in Celsius.",
+      "source_description": "Outside temperature",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "ENV_OUTSIDE_TEMPERATURE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_EXTERIOR_ENVIRONMENT)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_EXTERIOR_ENVIRONMENT",
+                  "value": "android.car.permission.CAR_EXTERIOR_ENVIRONMENT"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_ev_charge_percent_limit",
+      "operation_id": "aaos.property.11600f40.read",
+      "property_id": "aaos.property.11600f40",
+      "numeric_id": 291508032,
+      "symbol": "EV_CHARGE_PERCENT_LIMIT",
+      "operation": "read",
+      "domain": "energy",
+      "description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "source_description": "Indicates the maximum charge percent threshold set by the user",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "EV_CHARGE_PERCENT_LIMIT",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_ENERGY, Car.PERMISSION_CONTROL_CAR_ENERGY}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_ENERGY",
+                  "value": "android.car.permission.CONTROL_CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_CAR_ENERGY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_ENERGY",
+                  "value": "android.car.permission.CONTROL_CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_ev_charge_percent_limit",
+      "operation_id": "aaos.property.11600f40.write",
+      "property_id": "aaos.property.11600f40",
+      "numeric_id": 291508032,
+      "symbol": "EV_CHARGE_PERCENT_LIMIT",
+      "operation": "write",
+      "domain": "energy",
+      "description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "source_description": "Indicates the maximum charge percent threshold set by the user",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "numeric_enum",
+      "permissions": [
+        {
+          "symbol": "EV_CHARGE_PERCENT_LIMIT",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_ENERGY, Car.PERMISSION_CONTROL_CAR_ENERGY}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_ENERGY",
+                  "value": "android.car.permission.CONTROL_CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_CAR_ENERGY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_ENERGY",
+                  "value": "android.car.permission.CONTROL_CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_defroster",
+      "operation_id": "aaos.property.13200504.read",
+      "property_id": "aaos.property.13200504",
+      "numeric_id": 320865540,
+      "symbol": "HVAC_DEFROSTER",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "source_description": "Fan-based defrost for designated window.",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_DEFROSTER",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_defroster",
+      "operation_id": "aaos.property.13200504.write",
+      "property_id": "aaos.property.13200504",
+      "numeric_id": 320865540,
+      "symbol": "HVAC_DEFROSTER",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Fan-based defrost for the specified windshield; true on, false off.",
+      "source_description": "Fan-based defrost for designated window.",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_DEFROSTER",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_electric_defroster_on",
+      "operation_id": "aaos.property.13200514.read",
+      "property_id": "aaos.property.13200514",
+      "numeric_id": 320865556,
+      "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "source_description": "Electric defrosters' status",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_electric_defroster_on",
+      "operation_id": "aaos.property.13200514.write",
+      "property_id": "aaos.property.13200514",
+      "numeric_id": 320865556,
+      "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Electric defroster for the specified windshield; true on, false off.",
+      "source_description": "Electric defrosters' status",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_window_lock",
+      "operation_id": "aaos.property.13200bc4.read",
+      "property_id": "aaos.property.13200bc4",
+      "numeric_id": 320867268,
+      "symbol": "WINDOW_LOCK",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "source_description": "Window Child Lock",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "WINDOW_LOCK",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_WINDOWS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_WINDOWS",
+                  "value": "android.car.permission.CONTROL_CAR_WINDOWS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_window_lock",
+      "operation_id": "aaos.property.13200bc4.write",
+      "property_id": "aaos.property.13200bc4",
+      "numeric_id": 320867268,
+      "symbol": "WINDOW_LOCK",
+      "operation": "write",
+      "domain": "body",
+      "description": "Set Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "source_description": "Window Child Lock",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "WINDOW_LOCK",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_WINDOWS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_WINDOWS",
+                  "value": "android.car.permission.CONTROL_CAR_WINDOWS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only"
+    },
+    {
+      "name": "get_window_pos",
+      "operation_id": "aaos.property.13400bc0.read",
+      "property_id": "aaos.property.13400bc0",
+      "numeric_id": 322964416,
+      "symbol": "WINDOW_POS",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "source_description": "Window Position",
+      "data_type": "INT32",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "WINDOW_POS",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_WINDOWS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_WINDOWS",
+                  "value": "android.car.permission.CONTROL_CAR_WINDOWS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_window_pos",
+      "operation_id": "aaos.property.13400bc0.write",
+      "property_id": "aaos.property.13400bc0",
+      "numeric_id": 322964416,
+      "symbol": "WINDOW_POS",
+      "operation": "write",
+      "domain": "body",
+      "description": "Set Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "source_description": "Window Position",
+      "data_type": "INT32",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "range",
+      "permissions": [
+        {
+          "symbol": "WINDOW_POS",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_WINDOWS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_WINDOWS",
+                  "value": "android.car.permission.CONTROL_CAR_WINDOWS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only"
+    },
+    {
+      "name": "get_windshield_wipers_state",
+      "operation_id": "aaos.property.13400bc6.read",
+      "property_id": "aaos.property.13400bc6",
+      "numeric_id": 322964422,
+      "symbol": "WINDSHIELD_WIPERS_STATE",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "source_description": "Windshield wipers state.",
+      "data_type": "INT32",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [
+        "WindshieldWipersState"
+      ],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "WINDSHIELD_WIPERS_STATE",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_READ_WINDSHIELD_WIPERS_3P, Car.PERMISSION_READ_WINDSHIELD_WIPERS}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_WINDSHIELD_WIPERS_3P",
+                  "value": "android.car.permission.READ_WINDSHIELD_WIPERS_3P"
+                },
+                {
+                  "symbol": "Car.PERMISSION_READ_WINDSHIELD_WIPERS",
+                  "value": "android.car.permission.READ_WINDSHIELD_WIPERS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_mirror_auto_fold_enabled",
+      "operation_id": "aaos.property.14200b46.read",
+      "property_id": "aaos.property.14200b46",
+      "numeric_id": 337644358,
+      "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Automatic side mirror folding feature; true enabled, false disabled; not an immediate fold command.",
+      "source_description": "Represents property for Mirror Auto Fold feature.",
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_mirror_auto_fold_enabled",
+      "operation_id": "aaos.property.14200b46.write",
+      "property_id": "aaos.property.14200b46",
+      "numeric_id": 337644358,
+      "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+      "operation": "write",
+      "domain": "body",
+      "description": "Set Automatic side mirror folding feature; true enabled, false disabled; not an immediate fold command.",
+      "source_description": "Represents property for Mirror Auto Fold feature.",
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only"
+    },
+    {
+      "name": "get_mirror_auto_tilt_enabled",
+      "operation_id": "aaos.property.14200b47.read",
+      "property_id": "aaos.property.14200b47",
+      "numeric_id": 337644359,
+      "symbol": "MIRROR_AUTO_TILT_ENABLED",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Automatic side mirror tilting feature; true enabled, false disabled; not an immediate tilt command.",
+      "source_description": "Represents property for Mirror Auto Tilt feature.",
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "MIRROR_AUTO_TILT_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_mirror_auto_tilt_enabled",
+      "operation_id": "aaos.property.14200b47.write",
+      "property_id": "aaos.property.14200b47",
+      "numeric_id": 337644359,
+      "symbol": "MIRROR_AUTO_TILT_ENABLED",
+      "operation": "write",
+      "domain": "body",
+      "description": "Set Automatic side mirror tilting feature; true enabled, false disabled; not an immediate tilt command.",
+      "source_description": "Represents property for Mirror Auto Tilt feature.",
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "MIRROR_AUTO_TILT_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only"
+    },
+    {
+      "name": "get_hvac_side_mirror_heat",
+      "operation_id": "aaos.property.1440050c.read",
+      "property_id": "aaos.property.1440050c",
+      "numeric_id": 339739916,
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Side mirror heat level: 0 off, 1 to 3 increasing heat.",
+      "source_description": "Side Mirror Heat",
+      "data_type": "INT32",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_SIDE_MIRROR_HEAT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_side_mirror_heat",
+      "operation_id": "aaos.property.1440050c.write",
+      "property_id": "aaos.property.1440050c",
+      "numeric_id": 339739916,
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Side mirror heat level: 0 off, 1 to 3 increasing heat.",
+      "source_description": "Side Mirror Heat",
+      "data_type": "INT32",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "range",
+      "permissions": [
+        {
+          "symbol": "HVAC_SIDE_MIRROR_HEAT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_ac_on",
+      "operation_id": "aaos.property.15200505.read",
+      "property_id": "aaos.property.15200505",
+      "numeric_id": 354419973,
+      "symbol": "HVAC_AC_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Air conditioning compressor setting; true on, false off.",
+      "source_description": "On/off AC for designated areaId",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_AC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_ac_on",
+      "operation_id": "aaos.property.15200505.write",
+      "property_id": "aaos.property.15200505",
+      "numeric_id": 354419973,
+      "symbol": "HVAC_AC_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Air conditioning compressor setting; true on, false off.",
+      "source_description": "On/off AC for designated areaId",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_AC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_max_ac_on",
+      "operation_id": "aaos.property.15200506.read",
+      "property_id": "aaos.property.15200506",
+      "numeric_id": 354419974,
+      "symbol": "HVAC_MAX_AC_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Maximum air conditioning mode; true enables rapid cooling mode, false disables it.",
+      "source_description": "On/off max AC",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_MAX_AC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_max_ac_on",
+      "operation_id": "aaos.property.15200506.write",
+      "property_id": "aaos.property.15200506",
+      "numeric_id": 354419974,
+      "symbol": "HVAC_MAX_AC_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Maximum air conditioning mode; true enables rapid cooling mode, false disables it.",
+      "source_description": "On/off max AC",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_MAX_AC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_max_defrost_on",
+      "operation_id": "aaos.property.15200507.read",
+      "property_id": "aaos.property.15200507",
+      "numeric_id": 354419975,
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Maximum defrost mode for the front HVAC controller; true enables rapid defrost mode, false disables it.",
+      "source_description": "On/off max defrost",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_MAX_DEFROST_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_max_defrost_on",
+      "operation_id": "aaos.property.15200507.write",
+      "property_id": "aaos.property.15200507",
+      "numeric_id": 354419975,
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Maximum defrost mode for the front HVAC controller; true enables rapid defrost mode, false disables it.",
+      "source_description": "On/off max defrost",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_MAX_DEFROST_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_recirc_on",
+      "operation_id": "aaos.property.15200508.read",
+      "property_id": "aaos.property.15200508",
+      "numeric_id": 354419976,
+      "symbol": "HVAC_RECIRC_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Cabin air recirculation setting; true recirculates cabin air, false admits outside air.",
+      "source_description": "Recirculation on/off",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_RECIRC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_recirc_on",
+      "operation_id": "aaos.property.15200508.write",
+      "property_id": "aaos.property.15200508",
+      "numeric_id": 354419976,
+      "symbol": "HVAC_RECIRC_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Cabin air recirculation setting; true recirculates cabin air, false admits outside air.",
+      "source_description": "Recirculation on/off",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_RECIRC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_dual_on",
+      "operation_id": "aaos.property.15200509.read",
+      "property_id": "aaos.property.15200509",
+      "numeric_id": 354419977,
+      "symbol": "HVAC_DUAL_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "source_description": "Enable temperature coupling between areas.",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_DUAL_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_dual_on",
+      "operation_id": "aaos.property.15200509.write",
+      "property_id": "aaos.property.15200509",
+      "numeric_id": 354419977,
+      "symbol": "HVAC_DUAL_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "source_description": "Enable temperature coupling between areas.",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_DUAL_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_auto_on",
+      "operation_id": "aaos.property.1520050a.read",
+      "property_id": "aaos.property.1520050a",
+      "numeric_id": 354419978,
+      "symbol": "HVAC_AUTO_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "source_description": "On/off automatic climate control.",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_AUTO_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_auto_on",
+      "operation_id": "aaos.property.1520050a.write",
+      "property_id": "aaos.property.1520050a",
+      "numeric_id": 354419978,
+      "symbol": "HVAC_AUTO_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Automatic climate control mode; true enabled, false disabled.",
+      "source_description": "On/off automatic climate control.",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_AUTO_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_power_on",
+      "operation_id": "aaos.property.15200510.read",
+      "property_id": "aaos.property.15200510",
+      "numeric_id": 354419984,
+      "symbol": "HVAC_POWER_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Power state of the HVAC controller serving both front seats; true on, false off. Does not set temperature.",
+      "source_description": "Represents global power state for HVAC. Setting this property to false MAY mark some properties that control individual HVAC features/subsystems to UNAVAILABLE state. Setting this property to true MAY mark some properties that control individual HVAC features/subsystems to AVAILABLE state (unless any/all of them are UNAVAILABLE on their own individual merits).",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_POWER_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_power_on",
+      "operation_id": "aaos.property.15200510.write",
+      "property_id": "aaos.property.15200510",
+      "numeric_id": 354419984,
+      "symbol": "HVAC_POWER_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Power state of the HVAC controller serving both front seats; true on, false off. Does not set temperature.",
+      "source_description": "Represents global power state for HVAC. Setting this property to false MAY mark some properties that control individual HVAC features/subsystems to UNAVAILABLE state. Setting this property to true MAY mark some properties that control individual HVAC features/subsystems to AVAILABLE state (unless any/all of them are UNAVAILABLE on their own individual merits).",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_POWER_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_auto_recirc_on",
+      "operation_id": "aaos.property.15200512.read",
+      "property_id": "aaos.property.15200512",
+      "numeric_id": 354419986,
+      "symbol": "HVAC_AUTO_RECIRC_ON",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Automatic air recirculation mode; true enabled, false disabled.",
+      "source_description": "Automatic recirculation on/off",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_AUTO_RECIRC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_auto_recirc_on",
+      "operation_id": "aaos.property.15200512.write",
+      "property_id": "aaos.property.15200512",
+      "numeric_id": 354419986,
+      "symbol": "HVAC_AUTO_RECIRC_ON",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Automatic air recirculation mode; true enabled, false disabled.",
+      "source_description": "Automatic recirculation on/off",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HVAC_AUTO_RECIRC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_head_up_display_enabled",
+      "operation_id": "aaos.property.15200a06.read",
+      "property_id": "aaos.property.15200a06",
+      "numeric_id": 354421254,
+      "symbol": "HEAD_UP_DISPLAY_ENABLED",
+      "operation": "read",
+      "domain": "settings",
+      "description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "source_description": "Head up display (HUD) enabled",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HEAD_UP_DISPLAY_ENABLED",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission( anyOf = {Car.PERMISSION_READ_HEAD_UP_DISPLAY_STATUS, Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_HEAD_UP_DISPLAY_STATUS",
+                  "value": "android.car.permission.READ_HEAD_UP_DISPLAY_STATUS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY",
+                  "value": "android.car.permission.CONTROL_HEAD_UP_DISPLAY"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY",
+                  "value": "android.car.permission.CONTROL_HEAD_UP_DISPLAY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_head_up_display_enabled",
+      "operation_id": "aaos.property.15200a06.write",
+      "property_id": "aaos.property.15200a06",
+      "numeric_id": 354421254,
+      "symbol": "HEAD_UP_DISPLAY_ENABLED",
+      "operation": "write",
+      "domain": "settings",
+      "description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "source_description": "Head up display (HUD) enabled",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "HEAD_UP_DISPLAY_ENABLED",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission( anyOf = {Car.PERMISSION_READ_HEAD_UP_DISPLAY_STATUS, Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_HEAD_UP_DISPLAY_STATUS",
+                  "value": "android.car.permission.READ_HEAD_UP_DISPLAY_STATUS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY",
+                  "value": "android.car.permission.CONTROL_HEAD_UP_DISPLAY"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY",
+                  "value": "android.car.permission.CONTROL_HEAD_UP_DISPLAY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_fan_speed",
+      "operation_id": "aaos.property.15400500.read",
+      "property_id": "aaos.property.15400500",
+      "numeric_id": 356517120,
+      "symbol": "HVAC_FAN_SPEED",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Absolute fan speed level; 1 is lowest, 7 is highest in this profile, not RPM or a percentage.",
+      "source_description": "Fan speed setting",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_FAN_SPEED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_fan_speed",
+      "operation_id": "aaos.property.15400500.write",
+      "property_id": "aaos.property.15400500",
+      "numeric_id": 356517120,
+      "symbol": "HVAC_FAN_SPEED",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Absolute fan speed level; 1 is lowest, 7 is highest in this profile, not RPM or a percentage.",
+      "source_description": "Fan speed setting",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "range",
+      "permissions": [
+        {
+          "symbol": "HVAC_FAN_SPEED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_fan_direction",
+      "operation_id": "aaos.property.15400501.read",
+      "property_id": "aaos.property.15400501",
+      "numeric_id": 356517121,
+      "symbol": "HVAC_FAN_DIRECTION",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Air vent direction. Use one listed setting, including named combined directions; not fan speed.",
+      "source_description": "The current HVAC fan direction setting",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleHvacFanDirection"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_FAN_DIRECTION",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_fan_direction",
+      "operation_id": "aaos.property.15400501.write",
+      "property_id": "aaos.property.15400501",
+      "numeric_id": 356517121,
+      "symbol": "HVAC_FAN_DIRECTION",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Air vent direction. Use one listed setting, including named combined directions; not fan speed.",
+      "source_description": "The current HVAC fan direction setting",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleHvacFanDirection"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "HVAC_FAN_DIRECTION",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_seat_temperature",
+      "operation_id": "aaos.property.1540050b.read",
+      "property_id": "aaos.property.1540050b",
+      "numeric_id": 356517131,
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "operation": "read",
+      "domain": "seat_comfort",
+      "description": "Read Seat heating level: 0 off, 1 to 3 increasing heat. This profile does not support negative cooling levels.",
+      "source_description": "Seat heating/cooling",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_SEAT_TEMPERATURE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_seat_temperature",
+      "operation_id": "aaos.property.1540050b.write",
+      "property_id": "aaos.property.1540050b",
+      "numeric_id": 356517131,
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "operation": "write",
+      "domain": "seat_comfort",
+      "description": "Set Seat heating level: 0 off, 1 to 3 increasing heat. This profile does not support negative cooling levels.",
+      "source_description": "Seat heating/cooling",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "range",
+      "permissions": [
+        {
+          "symbol": "HVAC_SEAT_TEMPERATURE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_seat_ventilation",
+      "operation_id": "aaos.property.15400513.read",
+      "property_id": "aaos.property.15400513",
+      "numeric_id": 356517139,
+      "symbol": "HVAC_SEAT_VENTILATION",
+      "operation": "read",
+      "domain": "seat_comfort",
+      "description": "Read Seat ventilation level: 0 off, 1 to 3 increasing airflow; not seat temperature or cooling.",
+      "source_description": "Seat ventilation",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_SEAT_VENTILATION",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_seat_ventilation",
+      "operation_id": "aaos.property.15400513.write",
+      "property_id": "aaos.property.15400513",
+      "numeric_id": 356517139,
+      "symbol": "HVAC_SEAT_VENTILATION",
+      "operation": "write",
+      "domain": "seat_comfort",
+      "description": "Set Seat ventilation level: 0 off, 1 to 3 increasing airflow; not seat temperature or cooling.",
+      "source_description": "Seat ventilation",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "range",
+      "permissions": [
+        {
+          "symbol": "HVAC_SEAT_VENTILATION",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_seat_footwell_lights_state",
+      "operation_id": "aaos.property.15400b9b.read",
+      "property_id": "aaos.property.15400b9b",
+      "numeric_id": 356518811,
+      "symbol": "SEAT_FOOTWELL_LIGHTS_STATE",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read Actual seat footwell illumination state, not switch position.",
+      "source_description": "Represents property for the seat footwell lights state.",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "SEAT_FOOTWELL_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_READ_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.READ_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_seat_footwell_lights_switch",
+      "operation_id": "aaos.property.15400b9c.read",
+      "property_id": "aaos.property.15400b9c",
+      "numeric_id": 356518812,
+      "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read Seat footwell light switch setting, not actual illumination state.",
+      "source_description": "Represents property for the seat footwell lights switch.",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_seat_footwell_lights_switch",
+      "operation_id": "aaos.property.15400b9c.write",
+      "property_id": "aaos.property.15400b9c",
+      "numeric_id": 356518812,
+      "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+      "operation": "write",
+      "domain": "lighting",
+      "description": "Set Seat footwell light switch setting, not actual illumination state.",
+      "source_description": "Represents property for the seat footwell lights switch.",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_reading_lights_state",
+      "operation_id": "aaos.property.15400f03.read",
+      "property_id": "aaos.property.15400f03",
+      "numeric_id": 356519683,
+      "symbol": "READING_LIGHTS_STATE",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read Actual reading light illumination state, not switch position.",
+      "source_description": "Reading lights",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "READING_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_READ_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.READ_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_reading_lights_switch",
+      "operation_id": "aaos.property.15400f04.read",
+      "property_id": "aaos.property.15400f04",
+      "numeric_id": 356519684,
+      "symbol": "READING_LIGHTS_SWITCH",
+      "operation": "read",
+      "domain": "lighting",
+      "description": "Read Reading light switch setting, not actual illumination state.",
+      "source_description": "Reading lights switch",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "READING_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_reading_lights_switch",
+      "operation_id": "aaos.property.15400f04.write",
+      "property_id": "aaos.property.15400f04",
+      "numeric_id": 356519684,
+      "symbol": "READING_LIGHTS_SWITCH",
+      "operation": "write",
+      "domain": "lighting",
+      "description": "Set Reading light switch setting, not actual illumination state.",
+      "source_description": "Reading lights switch",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "enum",
+      "permissions": [
+        {
+          "symbol": "READING_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_hvac_fan_direction_available",
+      "operation_id": "aaos.property.15410511.read",
+      "property_id": "aaos.property.15410511",
+      "numeric_id": 356582673,
+      "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read List of supported fan-direction settings for the HVAC zone, not the currently selected direction.",
+      "source_description": "List of supported fan directions in the vehicle.",
+      "data_type": "INT32_VEC",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleHvacFanDirection"
+      ],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_hvac_temperature_current",
+      "operation_id": "aaos.property.15600502.read",
+      "property_id": "aaos.property.15600502",
+      "numeric_id": 358614274,
+      "symbol": "HVAC_TEMPERATURE_CURRENT",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Measured current HVAC temperature in Celsius, not the target temperature.",
+      "source_description": "HVAC current temperature.",
+      "data_type": "FLOAT",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_CURRENT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_hvac_temperature_set",
+      "operation_id": "aaos.property.15600503.read",
+      "property_id": "aaos.property.15600503",
+      "numeric_id": 358614275,
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "operation": "read",
+      "domain": "climate",
+      "description": "Read Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "source_description": "HVAC target temperature set in Celsius.",
+      "data_type": "FLOAT",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_SET",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_hvac_temperature_set",
+      "operation_id": "aaos.property.15600503.write",
+      "property_id": "aaos.property.15600503",
+      "numeric_id": 358614275,
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "operation": "write",
+      "domain": "climate",
+      "description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "source_description": "HVAC target temperature set in Celsius.",
+      "data_type": "FLOAT",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "flagged_api": false,
+      "value_kind": "range",
+      "permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_SET",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required"
+    },
+    {
+      "name": "get_door_lock",
+      "operation_id": "aaos.property.16200b02.read",
+      "property_id": "aaos.property.16200b02",
+      "numeric_id": 371198722,
+      "symbol": "DOOR_LOCK",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "source_description": "Door lock",
+      "data_type": "BOOLEAN",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "DOOR_LOCK",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_DOORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_DOORS",
+                  "value": "android.car.permission.CONTROL_CAR_DOORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "set_door_lock",
+      "operation_id": "aaos.property.16200b02.write",
+      "property_id": "aaos.property.16200b02",
+      "numeric_id": 371198722,
+      "symbol": "DOOR_LOCK",
+      "operation": "write",
+      "domain": "body",
+      "description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "source_description": "Door lock",
+      "data_type": "BOOLEAN",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": "boolean",
+      "permissions": [
+        {
+          "symbol": "DOOR_LOCK",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_DOORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_DOORS",
+                  "value": "android.car.permission.CONTROL_CAR_DOORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only"
+    },
+    {
+      "name": "get_door_child_lock_enabled",
+      "operation_id": "aaos.property.16200b03.read",
+      "property_id": "aaos.property.16200b03",
+      "numeric_id": 371198723,
+      "symbol": "DOOR_CHILD_LOCK_ENABLED",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Reported door child lock state; distinct from ordinary door lock and window child lock.",
+      "source_description": "Door child lock feature enabled",
+      "data_type": "BOOLEAN",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": true,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "DOOR_CHILD_LOCK_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_DOORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_DOORS",
+                  "value": "android.car.permission.CONTROL_CAR_DOORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_door_pos",
+      "operation_id": "aaos.property.16400b00.read",
+      "property_id": "aaos.property.16400b00",
+      "numeric_id": 373295872,
+      "symbol": "DOOR_POS",
+      "operation": "read",
+      "domain": "body",
+      "description": "Read Reported raw door position; zero means closed. Not a door-opening command.",
+      "source_description": "Door position",
+      "data_type": "INT32",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "flagged_api": false,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "DOOR_POS",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_DOORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_DOORS",
+                  "value": "android.car.permission.CONTROL_CAR_DOORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    },
+    {
+      "name": "get_tire_pressure",
+      "operation_id": "aaos.property.17600309.read",
+      "property_id": "aaos.property.17600309",
+      "numeric_id": 392168201,
+      "symbol": "TIRE_PRESSURE",
+      "operation": "read",
+      "domain": "vehicle_status",
+      "description": "Read Reported pressure in kilopascals for the specified wheel.",
+      "source_description": "Tire pressure",
+      "data_type": "FLOAT",
+      "area_type": "WHEEL",
+      "area_enum_ref": "VehicleAreaWheel",
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.KILOPASCAL"
+      ],
+      "flagged_api": true,
+      "value_kind": null,
+      "permissions": [
+        {
+          "symbol": "TIRE_PRESSURE",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_TIRES_3P, Car.PERMISSION_TIRES}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_TIRES_3P",
+                  "value": "android.car.permission.CAR_TIRES_3P"
+                },
+                {
+                  "symbol": "Car.PERMISSION_TIRES",
+                  "value": "android.car.permission.CAR_TIRES"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "execution": "simulation_only",
+      "write_policy": null
+    }
+  ]
+}

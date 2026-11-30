@@ -1,0 +1,857 @@
+{
+  "schema_version": "1.0",
+  "id": "synthetic_ice_restricted_v1",
+  "powertrain": "internal_combustion",
+  "driver_seat": "ROW_1_LEFT",
+  "parked": true,
+  "feature_flags": "selected flagged APIs disabled",
+  "disabled_properties": [
+    "EV_CHARGE_PERCENT_LIMIT",
+    "EV_CHARGE_STATE",
+    "EV_CHARGE_TIME_REMAINING",
+    "EV_BATTERY_LEVEL",
+    "EV_CURRENT_BATTERY_CAPACITY",
+    "EV_CHARGE_PORT_CONNECTED",
+    "EV_BATTERY_DISPLAY_UNITS",
+    "HVAC_SEAT_VENTILATION",
+    "HVAC_AUTO_RECIRC_ON",
+    "SEAT_FOOTWELL_LIGHTS_STATE",
+    "SEAT_FOOTWELL_LIGHTS_SWITCH"
+  ],
+  "disable_flagged": true,
+  "read_only_properties": [
+    "DOOR_LOCK",
+    "WINDOW_POS",
+    "MIRROR_FOLD",
+    "CABIN_LIGHTS_SWITCH"
+  ],
+  "range_overrides": {
+    "HVAC_FAN_SPEED": {
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    "HVAC_TEMPERATURE_SET": {
+      "min": 18,
+      "max": 26,
+      "step": 1
+    },
+    "HVAC_SEAT_TEMPERATURE": {
+      "min": 0,
+      "max": 2,
+      "step": 1
+    }
+  },
+  "enum_overrides": {
+    "HVAC_FAN_DIRECTION": [
+      "FACE",
+      "FLOOR",
+      "DEFROST"
+    ],
+    "DISTANCE_DISPLAY_UNITS": [
+      "KILOMETER"
+    ]
+  },
+  "assumption": "Illustrative synthetic capabilities only; no actual vehicle support, permission or runtime verification. HVAC starts powered on; no side-effect simulation.",
+  "capabilities": {
+    "aaos.property.11200405": {
+      "symbol": "FUEL_LEVEL_LOW",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11200b45": {
+      "symbol": "MIRROR_FOLD",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400303": {
+      "symbol": "ENGINE_OIL_LEVEL",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.1140050d": {
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 3,
+        "multipleOf": 1,
+        "description": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.1140050e": {
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "string",
+        "enum": [
+          "CELSIUS",
+          "FAHRENHEIT"
+        ],
+        "description": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+      },
+      "write_enum_value_map": {
+        "CELSIUS": 48,
+        "FAHRENHEIT": 49
+      },
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400600": {
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "string",
+        "enum": [
+          "KILOMETER"
+        ],
+        "description": "Display distance unit only."
+      },
+      "write_enum_value_map": {
+        "KILOMETER": 35
+      },
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400601": {
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "string",
+        "enum": [
+          "LITER",
+          "GALLON"
+        ],
+        "description": "Display fuel volume unit only; GALLON uses the upstream enum alias value 66."
+      },
+      "write_enum_value_map": {
+        "LITER": 65,
+        "GALLON": 66
+      },
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400602": {
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "string",
+        "enum": [
+          "KILOPASCAL",
+          "PSI",
+          "BAR"
+        ],
+        "description": "Display tire pressure unit only."
+      },
+      "write_enum_value_map": {
+        "KILOPASCAL": 112,
+        "PSI": 113,
+        "BAR": 114
+      },
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400e00": {
+      "symbol": "HEADLIGHTS_STATE",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400e01": {
+      "symbol": "HIGH_BEAM_LIGHTS_STATE",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400e03": {
+      "symbol": "HAZARD_LIGHTS_STATE",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400f01": {
+      "symbol": "CABIN_LIGHTS_STATE",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11400f02": {
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11600207": {
+      "symbol": "PERF_VEHICLE_SPEED",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11600301": {
+      "symbol": "ENGINE_COOLANT_TEMP",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11600307": {
+      "symbol": "FUEL_LEVEL",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11600308": {
+      "symbol": "RANGE_REMAINING",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.11600703": {
+      "symbol": "ENV_OUTSIDE_TEMPERATURE",
+      "area_ids": {
+        "GLOBAL": 0
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.13200504": {
+      "symbol": "HVAC_DEFROSTER",
+      "area_ids": {
+        "FRONT_WINDSHIELD": 1
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Fan-based defrost for the specified windshield; true on, false off."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.13200bc4": {
+      "symbol": "WINDOW_LOCK",
+      "area_ids": {
+        "ROW_2_LEFT": 256,
+        "ROW_2_RIGHT": 1024
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Window child lock for the specified window; true locked, false unlocked; not door lock."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.13400bc0": {
+      "symbol": "WINDOW_POS",
+      "area_ids": {
+        "ROW_1_LEFT": 16,
+        "ROW_1_RIGHT": 64,
+        "ROW_2_LEFT": 256,
+        "ROW_2_RIGHT": 1024
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.1440050c": {
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "area_ids": {
+        "DRIVER_LEFT": 1,
+        "DRIVER_RIGHT": 2
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 3,
+        "multipleOf": 1,
+        "description": "Side mirror heat level: 0 off, positive levels indicate increasing heat."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15200505": {
+      "symbol": "HVAC_AC_ON",
+      "area_ids": {
+        "ROW_1_LEFT|ROW_1_RIGHT": 5
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Air conditioning compressor setting; true on, false off."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15200506": {
+      "symbol": "HVAC_MAX_AC_ON",
+      "area_ids": {
+        "ROW_1_LEFT|ROW_1_RIGHT": 5
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Maximum air conditioning mode; true enables rapid cooling mode, false disables it."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15200507": {
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "area_ids": {
+        "ROW_1_LEFT|ROW_1_RIGHT": 5
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Maximum defrost mode for the front HVAC controller; true enables rapid defrost mode, false disables it."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15200508": {
+      "symbol": "HVAC_RECIRC_ON",
+      "area_ids": {
+        "ROW_1_LEFT|ROW_1_RIGHT": 5
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Cabin air recirculation setting; true recirculates cabin air, false admits outside air."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15200509": {
+      "symbol": "HVAC_DUAL_ON",
+      "area_ids": {
+        "ROW_1_LEFT|ROW_1_RIGHT": 5
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.1520050a": {
+      "symbol": "HVAC_AUTO_ON",
+      "area_ids": {
+        "ROW_1_LEFT|ROW_1_RIGHT": 5
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Automatic climate control mode; true enabled, false disabled."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15200510": {
+      "symbol": "HVAC_POWER_ON",
+      "area_ids": {
+        "ROW_1_LEFT|ROW_1_RIGHT": 5
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "boolean",
+        "description": "Power state of the HVAC controller serving both front seats; true on, false off. Does not set temperature."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15400500": {
+      "symbol": "HVAC_FAN_SPEED",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5,
+        "multipleOf": 1,
+        "description": "Absolute fan speed level; 1 is lowest, maximum is the highest in the available profile, not RPM or a percentage."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15400501": {
+      "symbol": "HVAC_FAN_DIRECTION",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "string",
+        "enum": [
+          "FACE",
+          "FLOOR",
+          "DEFROST"
+        ],
+        "description": "Air vent direction. Use one listed setting, including named combined directions; not fan speed."
+      },
+      "write_enum_value_map": {
+        "FACE": 1,
+        "FLOOR": 2,
+        "DEFROST": 4
+      },
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.1540050b": {
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4,
+        "ROW_2_LEFT": 16,
+        "ROW_2_RIGHT": 64
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 2,
+        "multipleOf": 1,
+        "description": "Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15400f03": {
+      "symbol": "READING_LIGHTS_STATE",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4,
+        "ROW_2_LEFT": 16,
+        "ROW_2_RIGHT": 64
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15400f04": {
+      "symbol": "READING_LIGHTS_SWITCH",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4,
+        "ROW_2_LEFT": 16,
+        "ROW_2_RIGHT": 64
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "string",
+        "enum": [
+          "OFF",
+          "ON"
+        ],
+        "description": "Reading light switch setting, not actual illumination state."
+      },
+      "write_enum_value_map": {
+        "OFF": 0,
+        "ON": 1
+      },
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15410511": {
+      "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption",
+      "synthetic_reported_supported_directions": {
+        "FACE": 1,
+        "FLOOR": 2,
+        "DEFROST": 4
+      }
+    },
+    "aaos.property.15600502": {
+      "symbol": "HVAC_TEMPERATURE_CURRENT",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.15600503": {
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4
+      },
+      "operations": [
+        "read",
+        "write"
+      ],
+      "write_value_schema": {
+        "type": "number",
+        "minimum": 18,
+        "maximum": 26,
+        "multipleOf": 1,
+        "description": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+      },
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.16200b02": {
+      "symbol": "DOOR_LOCK",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4,
+        "ROW_2_LEFT": 16,
+        "ROW_2_RIGHT": 64
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    },
+    "aaos.property.16400b00": {
+      "symbol": "DOOR_POS",
+      "area_ids": {
+        "ROW_1_LEFT": 1,
+        "ROW_1_RIGHT": 4,
+        "ROW_2_LEFT": 16,
+        "ROW_2_RIGHT": 64
+      },
+      "operations": [
+        "read"
+      ],
+      "write_value_schema": null,
+      "write_enum_value_map": null,
+      "source": "synthetic_profile_assumption"
+    }
+  },
+  "unavailable": [
+    {
+      "name": "get_ev_charge_port_connected",
+      "operation_id": "aaos.property.1120030b.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_mirror_fold",
+      "operation_id": "aaos.property.11200b45.write",
+      "reason": "profile_read_only"
+    },
+    {
+      "name": "get_ev_battery_display_units",
+      "operation_id": "aaos.property.11400603.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_ev_battery_display_units",
+      "operation_id": "aaos.property.11400603.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_cabin_lights_switch",
+      "operation_id": "aaos.property.11400f02.write",
+      "reason": "profile_read_only"
+    },
+    {
+      "name": "get_ev_charge_state",
+      "operation_id": "aaos.property.11400f41.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_ev_charge_time_remaining",
+      "operation_id": "aaos.property.11400f43.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_perf_odometer",
+      "operation_id": "aaos.property.11600204.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_ev_battery_level",
+      "operation_id": "aaos.property.11600309.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_ev_current_battery_capacity",
+      "operation_id": "aaos.property.1160030d.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_ev_charge_percent_limit",
+      "operation_id": "aaos.property.11600f40.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_ev_charge_percent_limit",
+      "operation_id": "aaos.property.11600f40.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_hvac_electric_defroster_on",
+      "operation_id": "aaos.property.13200514.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_hvac_electric_defroster_on",
+      "operation_id": "aaos.property.13200514.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_window_pos",
+      "operation_id": "aaos.property.13400bc0.write",
+      "reason": "profile_read_only"
+    },
+    {
+      "name": "get_windshield_wipers_state",
+      "operation_id": "aaos.property.13400bc6.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_mirror_auto_fold_enabled",
+      "operation_id": "aaos.property.14200b46.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_mirror_auto_fold_enabled",
+      "operation_id": "aaos.property.14200b46.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_mirror_auto_tilt_enabled",
+      "operation_id": "aaos.property.14200b47.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_mirror_auto_tilt_enabled",
+      "operation_id": "aaos.property.14200b47.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_hvac_auto_recirc_on",
+      "operation_id": "aaos.property.15200512.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_hvac_auto_recirc_on",
+      "operation_id": "aaos.property.15200512.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_head_up_display_enabled",
+      "operation_id": "aaos.property.15200a06.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_head_up_display_enabled",
+      "operation_id": "aaos.property.15200a06.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_hvac_seat_ventilation",
+      "operation_id": "aaos.property.15400513.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_hvac_seat_ventilation",
+      "operation_id": "aaos.property.15400513.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_seat_footwell_lights_state",
+      "operation_id": "aaos.property.15400b9b.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_seat_footwell_lights_switch",
+      "operation_id": "aaos.property.15400b9c.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_seat_footwell_lights_switch",
+      "operation_id": "aaos.property.15400b9c.write",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "set_door_lock",
+      "operation_id": "aaos.property.16200b02.write",
+      "reason": "profile_read_only"
+    },
+    {
+      "name": "get_door_child_lock_enabled",
+      "operation_id": "aaos.property.16200b03.read",
+      "reason": "profile_property_unavailable"
+    },
+    {
+      "name": "get_tire_pressure",
+      "operation_id": "aaos.property.17600309.read",
+      "reason": "profile_property_unavailable"
+    }
+  ]
+}

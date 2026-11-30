@@ -1,0 +1,2194 @@
+{
+  "source_commit": "cd10ce47d4b7ec0f1d870fcea20987893901106e",
+  "source_artifacts": [
+    {
+      "path": "reports/aaos/android-16.0.0_r1-integrated-catalog.json",
+      "git_blob_sha": "ea8507b1f484e4f88d1f3c23ae2b605d6f1786fa",
+      "sha256": "1b1e7163b7c9badb486090f462d4b7dd54e2d312645926c43798e23b8915f334"
+    },
+    {
+      "path": "reports/aaos/enums/enum_catalog.json",
+      "git_blob_sha": "859b068f07263d159b76ba66dc57f803a8b612f6",
+      "sha256": "5627edf4859e112617017798c379902fbcee64f366f3ed5bad25632192402e9e"
+    }
+  ],
+  "properties": [
+    {
+      "id": "aaos.property.1120030b",
+      "symbol": "EV_CHARGE_PORT_CONNECTED",
+      "description": "EV charge port connected",
+      "numeric_id": 287310603,
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "EV_CHARGE_PORT_CONNECTED",
+          "line": 602
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11200405",
+      "symbol": "FUEL_LEVEL_LOW",
+      "description": "Warning for fuel low level.",
+      "numeric_id": 287310853,
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "FUEL_LEVEL_LOW",
+          "line": 1024
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11200b45",
+      "symbol": "MIRROR_FOLD",
+      "description": "Mirror Fold",
+      "numeric_id": 287312709,
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "MIRROR_FOLD",
+          "line": 2812
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400303",
+      "symbol": "ENGINE_OIL_LEVEL",
+      "description": "Engine oil level",
+      "numeric_id": 289407747,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleOilLevel"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "ENGINE_OIL_LEVEL",
+          "line": 448
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.1140050d",
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "description": "Steering Wheel Heating/Cooling",
+      "numeric_id": 289408269,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_STEERING_WHEEL_HEAT",
+          "line": 1679
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.1140050e",
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "description": "Temperature units for display",
+      "numeric_id": 289408270,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+          "line": 1717
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400600",
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "description": "Distance units for display",
+      "numeric_id": 289408512,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "aidl": [
+        {
+          "symbol": "DISTANCE_DISPLAY_UNITS",
+          "line": 1958
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400601",
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "description": "Fuel volume units for display",
+      "numeric_id": 289408513,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "aidl": [
+        {
+          "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+          "line": 1993
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400602",
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "description": "Tire pressure units for display",
+      "numeric_id": 289408514,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "aidl": [
+        {
+          "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+          "line": 2029
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400603",
+      "symbol": "EV_BATTERY_DISPLAY_UNITS",
+      "description": "EV battery units for display",
+      "numeric_id": 289408515,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "aidl": [
+        {
+          "symbol": "EV_BATTERY_DISPLAY_UNITS",
+          "line": 2065
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400e00",
+      "symbol": "HEADLIGHTS_STATE",
+      "description": "Headlights State",
+      "numeric_id": 289410560,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HEADLIGHTS_STATE",
+          "line": 5040
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400e01",
+      "symbol": "HIGH_BEAM_LIGHTS_STATE",
+      "description": "High beam lights state",
+      "numeric_id": 289410561,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HIGH_BEAM_LIGHTS_STATE",
+          "line": 5060
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400e03",
+      "symbol": "HAZARD_LIGHTS_STATE",
+      "description": "Hazard light status",
+      "numeric_id": 289410563,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HAZARD_LIGHTS_STATE",
+          "line": 5116
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400f01",
+      "symbol": "CABIN_LIGHTS_STATE",
+      "description": "Cabin lights",
+      "numeric_id": 289410817,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "CABIN_LIGHTS_STATE",
+          "line": 5248
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400f02",
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "description": "Cabin lights switch",
+      "numeric_id": 289410818,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "CABIN_LIGHTS_SWITCH",
+          "line": 5275
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400f41",
+      "symbol": "EV_CHARGE_STATE",
+      "description": "Charging state of the car",
+      "numeric_id": 289410881,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "EvChargeState"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "EV_CHARGE_STATE",
+          "line": 6248
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11400f43",
+      "symbol": "EV_CHARGE_TIME_REMAINING",
+      "description": "Estimated charge time remaining in seconds",
+      "numeric_id": 289410883,
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.SECS"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "EV_CHARGE_TIME_REMAINING",
+          "line": 6278
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11600204",
+      "symbol": "PERF_ODOMETER",
+      "description": "Current odometer value of the vehicle",
+      "numeric_id": 291504644,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.KILOMETER"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "PERF_ODOMETER",
+          "line": 327
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11600207",
+      "symbol": "PERF_VEHICLE_SPEED",
+      "description": "Speed of the vehicle",
+      "numeric_id": 291504647,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.METER_PER_SEC"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "PERF_VEHICLE_SPEED",
+          "line": 343
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11600301",
+      "symbol": "ENGINE_COOLANT_TEMP",
+      "description": "Temperature of engine coolant",
+      "numeric_id": 291504897,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "ENGINE_COOLANT_TEMP",
+          "line": 430
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11600307",
+      "symbol": "FUEL_LEVEL",
+      "description": "Fuel level in milliliters",
+      "numeric_id": 291504903,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.MILLILITER"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "FUEL_LEVEL",
+          "line": 526
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11600308",
+      "symbol": "RANGE_REMAINING",
+      "description": "Range remaining",
+      "numeric_id": 291504904,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.METER"
+      ],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "RANGE_REMAINING",
+          "line": 634
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11600309",
+      "symbol": "EV_BATTERY_LEVEL",
+      "description": "Battery level for EV or hybrid vehicle",
+      "numeric_id": 291504905,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.WATT_HOUR"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "EV_BATTERY_LEVEL",
+          "line": 558
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.1160030d",
+      "symbol": "EV_CURRENT_BATTERY_CAPACITY",
+      "description": "Current usable battery capacity for EV or hybrid vehicle",
+      "numeric_id": 291504909,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.WATT_HOUR"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "EV_CURRENT_BATTERY_CAPACITY",
+          "line": 574
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11600703",
+      "symbol": "ENV_OUTSIDE_TEMPERATURE",
+      "description": "Outside temperature",
+      "numeric_id": 291505923,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "ENV_OUTSIDE_TEMPERATURE",
+          "line": 2222
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.11600f40",
+      "symbol": "EV_CHARGE_PERCENT_LIMIT",
+      "description": "Indicates the maximum charge percent threshold set by the user",
+      "numeric_id": 291508032,
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "aidl": [
+        {
+          "symbol": "EV_CHARGE_PERCENT_LIMIT",
+          "line": 6223
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.13200504",
+      "symbol": "HVAC_DEFROSTER",
+      "description": "Fan-based defrost for designated window.",
+      "numeric_id": 320865540,
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_DEFROSTER",
+          "line": 1437
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.13200514",
+      "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+      "description": "Electric defrosters' status",
+      "numeric_id": 320865556,
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+          "line": 1866
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.13200bc4",
+      "symbol": "WINDOW_LOCK",
+      "description": "Window Child Lock",
+      "numeric_id": 320867268,
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "WINDOW_LOCK",
+          "line": 4344
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.13400bc0",
+      "symbol": "WINDOW_POS",
+      "description": "Window Position",
+      "numeric_id": 322964416,
+      "data_type": "INT32",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "WINDOW_POS",
+          "line": 4275
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.13400bc6",
+      "symbol": "WINDSHIELD_WIPERS_STATE",
+      "description": "Windshield wipers state.",
+      "numeric_id": 322964422,
+      "data_type": "INT32",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [
+        "WindshieldWipersState"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "WINDSHIELD_WIPERS_STATE",
+          "line": 4404
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.14200b46",
+      "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+      "description": "Represents property for Mirror Auto Fold feature.",
+      "numeric_id": 337644358,
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+          "line": 2830
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.14200b47",
+      "symbol": "MIRROR_AUTO_TILT_ENABLED",
+      "description": "Represents property for Mirror Auto Tilt feature.",
+      "numeric_id": 337644359,
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "MIRROR_AUTO_TILT_ENABLED",
+          "line": 2848
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.1440050c",
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "description": "Side Mirror Heat",
+      "numeric_id": 339739916,
+      "data_type": "INT32",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_SIDE_MIRROR_HEAT",
+          "line": 1644
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15200505",
+      "symbol": "HVAC_AC_ON",
+      "description": "On/off AC for designated areaId",
+      "numeric_id": 354419973,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_AC_ON",
+          "line": 1450
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15200506",
+      "symbol": "HVAC_MAX_AC_ON",
+      "description": "On/off max AC",
+      "numeric_id": 354419974,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_MAX_AC_ON",
+          "line": 1468
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15200507",
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "description": "On/off max defrost",
+      "numeric_id": 354419975,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_MAX_DEFROST_ON",
+          "line": 1492
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15200508",
+      "symbol": "HVAC_RECIRC_ON",
+      "description": "Recirculation on/off",
+      "numeric_id": 354419976,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_RECIRC_ON",
+          "line": 1510
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15200509",
+      "symbol": "HVAC_DUAL_ON",
+      "description": "Enable temperature coupling between areas.",
+      "numeric_id": 354419977,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_DUAL_ON",
+          "line": 1550
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.1520050a",
+      "symbol": "HVAC_AUTO_ON",
+      "description": "On/off automatic climate control.",
+      "numeric_id": 354419978,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_AUTO_ON",
+          "line": 1573
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15200510",
+      "symbol": "HVAC_POWER_ON",
+      "description": "Represents global power state for HVAC. Setting this property to false MAY mark some properties that control individual HVAC features/subsystems to UNAVAILABLE state. Setting this property to true MAY mark some properties that control individual HVAC features/subsystems to AVAILABLE state (unless any/all of them are UNAVAILABLE on their own individual merits).",
+      "numeric_id": 354419984,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_POWER_ON",
+          "line": 1773
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15200512",
+      "symbol": "HVAC_AUTO_RECIRC_ON",
+      "description": "Automatic recirculation on/off",
+      "numeric_id": 354419986,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_AUTO_RECIRC_ON",
+          "line": 1814
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15200a06",
+      "symbol": "HEAD_UP_DISPLAY_ENABLED",
+      "description": "Head up display (HUD) enabled",
+      "numeric_id": 354421254,
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HEAD_UP_DISPLAY_ENABLED",
+          "line": 2378
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15400500",
+      "symbol": "HVAC_FAN_SPEED",
+      "description": "Fan speed setting",
+      "numeric_id": 356517120,
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_FAN_SPEED",
+          "line": 1317
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15400501",
+      "symbol": "HVAC_FAN_DIRECTION",
+      "description": "The current HVAC fan direction setting",
+      "numeric_id": 356517121,
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleHvacFanDirection"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_FAN_DIRECTION",
+          "line": 1338
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.1540050b",
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "description": "Seat heating/cooling",
+      "numeric_id": 356517131,
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_SEAT_TEMPERATURE",
+          "line": 1608
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15400513",
+      "symbol": "HVAC_SEAT_VENTILATION",
+      "description": "Seat ventilation",
+      "numeric_id": 356517139,
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_SEAT_VENTILATION",
+          "line": 1853
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15400b9b",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_STATE",
+      "description": "Represents property for the seat footwell lights state.",
+      "numeric_id": 356518811,
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "SEAT_FOOTWELL_LIGHTS_STATE",
+          "line": 3901
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15400b9c",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+      "description": "Represents property for the seat footwell lights switch.",
+      "numeric_id": 356518812,
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+          "line": 3932
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15400f03",
+      "symbol": "READING_LIGHTS_STATE",
+      "description": "Reading lights",
+      "numeric_id": 356519683,
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "READING_LIGHTS_STATE",
+          "line": 5295
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15400f04",
+      "symbol": "READING_LIGHTS_SWITCH",
+      "description": "Reading lights switch",
+      "numeric_id": 356519684,
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "READING_LIGHTS_SWITCH",
+          "line": 5322
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15410511",
+      "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+      "description": "List of supported fan directions in the vehicle.",
+      "numeric_id": 356582673,
+      "data_type": "INT32_VEC",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleHvacFanDirection"
+      ],
+      "value_enum_bit_flags": true,
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+          "line": 1797
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15600502",
+      "symbol": "HVAC_TEMPERATURE_CURRENT",
+      "description": "HVAC current temperature.",
+      "numeric_id": 358614274,
+      "data_type": "FLOAT",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_TEMPERATURE_CURRENT",
+          "line": 1348
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.15600503",
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "description": "HVAC target temperature set in Celsius.",
+      "numeric_id": 358614275,
+      "data_type": "FLOAT",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "HVAC_TEMPERATURE_SET",
+          "line": 1424
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.16200b02",
+      "symbol": "DOOR_LOCK",
+      "description": "Door lock",
+      "numeric_id": 371198722,
+      "data_type": "BOOLEAN",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "DOOR_LOCK",
+          "line": 2608
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.16200b03",
+      "symbol": "DOOR_CHILD_LOCK_ENABLED",
+      "description": "Door child lock feature enabled",
+      "numeric_id": 371198723,
+      "data_type": "BOOLEAN",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "DOOR_CHILD_LOCK_ENABLED",
+          "line": 2625
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.16400b00",
+      "symbol": "DOOR_POS",
+      "description": "Door position",
+      "numeric_id": 373295872,
+      "data_type": "INT32",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "DOOR_POS",
+          "line": 2556
+        }
+      ]
+    },
+    {
+      "id": "aaos.property.17600309",
+      "symbol": "TIRE_PRESSURE",
+      "description": "Tire pressure",
+      "numeric_id": 392168201,
+      "data_type": "FLOAT",
+      "area_type": "WHEEL",
+      "area_enum_ref": "VehicleAreaWheel",
+      "value_enum_refs": [],
+      "value_enum_bit_flags": false,
+      "unit_refs": [
+        "VehicleUnit.KILOPASCAL"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "aidl": [
+        {
+          "symbol": "TIRE_PRESSURE",
+          "line": 695
+        }
+      ]
+    }
+  ],
+  "enums": [
+    {
+      "name": "EvChargeState",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/EvChargeState.aidl",
+      "source_blob_sha": "ec533e154920c95e54b41e7f7bb1b28edf300a34",
+      "members": [
+        {
+          "symbol": "UNKNOWN",
+          "value": 0,
+          "line": 28
+        },
+        {
+          "symbol": "CHARGING",
+          "value": 1,
+          "line": 29
+        },
+        {
+          "symbol": "FULLY_CHARGED",
+          "value": 2,
+          "line": 30
+        },
+        {
+          "symbol": "NOT_CHARGING",
+          "value": 3,
+          "line": 31
+        },
+        {
+          "symbol": "ERROR",
+          "value": 4,
+          "line": 35
+        }
+      ]
+    },
+    {
+      "name": "VehicleAreaDoor",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleAreaDoor.aidl",
+      "source_blob_sha": "b729b8b838e1881aac49c904c0249316db1ab385",
+      "members": [
+        {
+          "symbol": "ROW_1_LEFT",
+          "value": 1,
+          "line": 22
+        },
+        {
+          "symbol": "ROW_1_RIGHT",
+          "value": 4,
+          "line": 23
+        },
+        {
+          "symbol": "ROW_2_LEFT",
+          "value": 16,
+          "line": 24
+        },
+        {
+          "symbol": "ROW_2_RIGHT",
+          "value": 64,
+          "line": 25
+        },
+        {
+          "symbol": "ROW_3_LEFT",
+          "value": 256,
+          "line": 26
+        },
+        {
+          "symbol": "ROW_3_RIGHT",
+          "value": 1024,
+          "line": 27
+        },
+        {
+          "symbol": "HOOD",
+          "value": 268435456,
+          "line": 28
+        },
+        {
+          "symbol": "REAR",
+          "value": 536870912,
+          "line": 29
+        }
+      ]
+    },
+    {
+      "name": "VehicleAreaMirror",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleAreaMirror.aidl",
+      "source_blob_sha": "e1fd03b904d316f44a6fa91a1543a9f78e4e90ad",
+      "members": [
+        {
+          "symbol": "DRIVER_LEFT",
+          "value": 1,
+          "line": 22
+        },
+        {
+          "symbol": "DRIVER_RIGHT",
+          "value": 2,
+          "line": 23
+        },
+        {
+          "symbol": "DRIVER_CENTER",
+          "value": 4,
+          "line": 24
+        }
+      ]
+    },
+    {
+      "name": "VehicleAreaSeat",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleAreaSeat.aidl",
+      "source_blob_sha": "e70fb22717e2b152cf27d4d82fc993caacc76d50",
+      "members": [
+        {
+          "symbol": "UNKNOWN",
+          "value": 0,
+          "line": 25
+        },
+        {
+          "symbol": "ROW_1_LEFT",
+          "value": 1,
+          "line": 26
+        },
+        {
+          "symbol": "ROW_1_CENTER",
+          "value": 2,
+          "line": 27
+        },
+        {
+          "symbol": "ROW_1_RIGHT",
+          "value": 4,
+          "line": 28
+        },
+        {
+          "symbol": "ROW_2_LEFT",
+          "value": 16,
+          "line": 29
+        },
+        {
+          "symbol": "ROW_2_CENTER",
+          "value": 32,
+          "line": 30
+        },
+        {
+          "symbol": "ROW_2_RIGHT",
+          "value": 64,
+          "line": 31
+        },
+        {
+          "symbol": "ROW_3_LEFT",
+          "value": 256,
+          "line": 32
+        },
+        {
+          "symbol": "ROW_3_CENTER",
+          "value": 512,
+          "line": 33
+        },
+        {
+          "symbol": "ROW_3_RIGHT",
+          "value": 1024,
+          "line": 34
+        }
+      ]
+    },
+    {
+      "name": "VehicleAreaWheel",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleAreaWheel.aidl",
+      "source_blob_sha": "89f73cb6566a502b403709e7cd3938229bd8fa6b",
+      "members": [
+        {
+          "symbol": "UNKNOWN",
+          "value": 0,
+          "line": 22
+        },
+        {
+          "symbol": "LEFT_FRONT",
+          "value": 1,
+          "line": 23
+        },
+        {
+          "symbol": "RIGHT_FRONT",
+          "value": 2,
+          "line": 24
+        },
+        {
+          "symbol": "LEFT_REAR",
+          "value": 4,
+          "line": 25
+        },
+        {
+          "symbol": "RIGHT_REAR",
+          "value": 8,
+          "line": 26
+        }
+      ]
+    },
+    {
+      "name": "VehicleAreaWindow",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleAreaWindow.aidl",
+      "source_blob_sha": "e1e8e85c201caf1e1779dc1b04e72614407d8429",
+      "members": [
+        {
+          "symbol": "FRONT_WINDSHIELD",
+          "value": 1,
+          "line": 25
+        },
+        {
+          "symbol": "REAR_WINDSHIELD",
+          "value": 2,
+          "line": 26
+        },
+        {
+          "symbol": "ROW_1_LEFT",
+          "value": 16,
+          "line": 27
+        },
+        {
+          "symbol": "ROW_1_RIGHT",
+          "value": 64,
+          "line": 28
+        },
+        {
+          "symbol": "ROW_2_LEFT",
+          "value": 256,
+          "line": 29
+        },
+        {
+          "symbol": "ROW_2_RIGHT",
+          "value": 1024,
+          "line": 30
+        },
+        {
+          "symbol": "ROW_3_LEFT",
+          "value": 4096,
+          "line": 31
+        },
+        {
+          "symbol": "ROW_3_RIGHT",
+          "value": 16384,
+          "line": 32
+        },
+        {
+          "symbol": "ROOF_TOP_1",
+          "value": 65536,
+          "line": 33
+        },
+        {
+          "symbol": "ROOF_TOP_2",
+          "value": 131072,
+          "line": 34
+        }
+      ]
+    },
+    {
+      "name": "VehicleHvacFanDirection",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleHvacFanDirection.aidl",
+      "source_blob_sha": "dc1379d95ec5a6b52bafaedafb5939b8640a592b",
+      "members": [
+        {
+          "symbol": "UNKNOWN",
+          "value": 0,
+          "line": 28
+        },
+        {
+          "symbol": "FACE",
+          "value": 1,
+          "line": 29
+        },
+        {
+          "symbol": "FLOOR",
+          "value": 2,
+          "line": 30
+        },
+        {
+          "symbol": "FACE_AND_FLOOR",
+          "value": 3,
+          "line": 34
+        },
+        {
+          "symbol": "DEFROST",
+          "value": 4,
+          "line": 38
+        },
+        {
+          "symbol": "DEFROST_AND_FLOOR",
+          "value": 6,
+          "line": 42
+        }
+      ]
+    },
+    {
+      "name": "VehicleLightState",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleLightState.aidl",
+      "source_blob_sha": "e7ed13cb0c7321c1054e268147cfc8328c57d0e8",
+      "members": [
+        {
+          "symbol": "OFF",
+          "value": 0,
+          "line": 31
+        },
+        {
+          "symbol": "ON",
+          "value": 1,
+          "line": 32
+        },
+        {
+          "symbol": "DAYTIME_RUNNING",
+          "value": 2,
+          "line": 33
+        }
+      ]
+    },
+    {
+      "name": "VehicleLightSwitch",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleLightSwitch.aidl",
+      "source_blob_sha": "d147404f10c2aa8a14e6f3f1fb904eb986cf78db",
+      "members": [
+        {
+          "symbol": "OFF",
+          "value": 0,
+          "line": 32
+        },
+        {
+          "symbol": "ON",
+          "value": 1,
+          "line": 33
+        },
+        {
+          "symbol": "DAYTIME_RUNNING",
+          "value": 2,
+          "line": 38
+        },
+        {
+          "symbol": "AUTOMATIC",
+          "value": 256,
+          "line": 42
+        }
+      ]
+    },
+    {
+      "name": "VehicleOilLevel",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleOilLevel.aidl",
+      "source_blob_sha": "acc4201db175f5e5f911357becbe573984f63644",
+      "members": [
+        {
+          "symbol": "CRITICALLY_LOW",
+          "value": 0,
+          "line": 31
+        },
+        {
+          "symbol": "LOW",
+          "value": 1,
+          "line": 35
+        },
+        {
+          "symbol": "NORMAL",
+          "value": 2,
+          "line": 39
+        },
+        {
+          "symbol": "HIGH",
+          "value": 3,
+          "line": 43
+        },
+        {
+          "symbol": "ERROR",
+          "value": 4,
+          "line": 47
+        }
+      ]
+    },
+    {
+      "name": "VehicleUnit",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/VehicleUnit.aidl",
+      "source_blob_sha": "d4f9086e2b184d6aefdc8226bc3b22072b577fa8",
+      "members": [
+        {
+          "symbol": "SHOULD_NOT_USE",
+          "value": 0,
+          "line": 25
+        },
+        {
+          "symbol": "METER_PER_SEC",
+          "value": 1,
+          "line": 26
+        },
+        {
+          "symbol": "RPM",
+          "value": 2,
+          "line": 27
+        },
+        {
+          "symbol": "HERTZ",
+          "value": 3,
+          "line": 28
+        },
+        {
+          "symbol": "PERCENTILE",
+          "value": 16,
+          "line": 29
+        },
+        {
+          "symbol": "MILLIMETER",
+          "value": 32,
+          "line": 30
+        },
+        {
+          "symbol": "METER",
+          "value": 33,
+          "line": 31
+        },
+        {
+          "symbol": "KILOMETER",
+          "value": 35,
+          "line": 32
+        },
+        {
+          "symbol": "MILE",
+          "value": 36,
+          "line": 33
+        },
+        {
+          "symbol": "CELSIUS",
+          "value": 48,
+          "line": 34
+        },
+        {
+          "symbol": "FAHRENHEIT",
+          "value": 49,
+          "line": 35
+        },
+        {
+          "symbol": "KELVIN",
+          "value": 50,
+          "line": 36
+        },
+        {
+          "symbol": "MILLILITER",
+          "value": 64,
+          "line": 37
+        },
+        {
+          "symbol": "LITER",
+          "value": 65,
+          "line": 38
+        },
+        {
+          "symbol": "GALLON",
+          "value": 66,
+          "line": 42
+        },
+        {
+          "symbol": "US_GALLON",
+          "value": 66,
+          "line": 43
+        },
+        {
+          "symbol": "IMPERIAL_GALLON",
+          "value": 67,
+          "line": 44
+        },
+        {
+          "symbol": "NANO_SECS",
+          "value": 80,
+          "line": 45
+        },
+        {
+          "symbol": "MILLI_SECS",
+          "value": 81,
+          "line": 46
+        },
+        {
+          "symbol": "SECS",
+          "value": 83,
+          "line": 47
+        },
+        {
+          "symbol": "YEAR",
+          "value": 89,
+          "line": 48
+        },
+        {
+          "symbol": "WATT_HOUR",
+          "value": 96,
+          "line": 49
+        },
+        {
+          "symbol": "MILLIAMPERE",
+          "value": 97,
+          "line": 50
+        },
+        {
+          "symbol": "MILLIVOLT",
+          "value": 98,
+          "line": 51
+        },
+        {
+          "symbol": "MILLIWATTS",
+          "value": 99,
+          "line": 52
+        },
+        {
+          "symbol": "AMPERE_HOURS",
+          "value": 100,
+          "line": 53
+        },
+        {
+          "symbol": "KILOWATT_HOUR",
+          "value": 101,
+          "line": 54
+        },
+        {
+          "symbol": "AMPERE",
+          "value": 102,
+          "line": 55
+        },
+        {
+          "symbol": "KILOPASCAL",
+          "value": 112,
+          "line": 56
+        },
+        {
+          "symbol": "PSI",
+          "value": 113,
+          "line": 57
+        },
+        {
+          "symbol": "BAR",
+          "value": 114,
+          "line": 58
+        },
+        {
+          "symbol": "DEGREES",
+          "value": 128,
+          "line": 59
+        },
+        {
+          "symbol": "MILES_PER_HOUR",
+          "value": 144,
+          "line": 60
+        },
+        {
+          "symbol": "KILOMETERS_PER_HOUR",
+          "value": 145,
+          "line": 61
+        }
+      ]
+    },
+    {
+      "name": "WindshieldWipersState",
+      "source_path": "automotive/vehicle/aidl_property/android/hardware/automotive/vehicle/WindshieldWipersState.aidl",
+      "source_blob_sha": "953a80dbdcf2e9a85d052893390908b2dd5f86cb",
+      "members": [
+        {
+          "symbol": "OTHER",
+          "value": 0,
+          "line": 35
+        },
+        {
+          "symbol": "OFF",
+          "value": 1,
+          "line": 41
+        },
+        {
+          "symbol": "ON",
+          "value": 2,
+          "line": 47
+        },
+        {
+          "symbol": "SERVICE",
+          "value": 3,
+          "line": 51
+        }
+      ]
+    }
+  ]
+}

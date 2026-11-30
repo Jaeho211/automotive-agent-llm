@@ -1,0 +1,706 @@
+{
+  "get_fuel_level_low": {
+    "operation_id": "aaos.property.11200405.read",
+    "property_id": "aaos.property.11200405",
+    "numeric_property_id": 287310853,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_mirror_fold": {
+    "operation_id": "aaos.property.11200b45.read",
+    "property_id": "aaos.property.11200b45",
+    "numeric_property_id": 287312709,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_engine_oil_level": {
+    "operation_id": "aaos.property.11400303.read",
+    "property_id": "aaos.property.11400303",
+    "numeric_property_id": 289407747,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_steering_wheel_heat": {
+    "operation_id": "aaos.property.1140050d.read",
+    "property_id": "aaos.property.1140050d",
+    "numeric_property_id": 289408269,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_steering_wheel_heat": {
+    "operation_id": "aaos.property.1140050d.write",
+    "property_id": "aaos.property.1140050d",
+    "numeric_property_id": 289408269,
+    "operation": "write",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_temperature_display_units": {
+    "operation_id": "aaos.property.1140050e.read",
+    "property_id": "aaos.property.1140050e",
+    "numeric_property_id": 289408270,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_temperature_display_units": {
+    "operation_id": "aaos.property.1140050e.write",
+    "property_id": "aaos.property.1140050e",
+    "numeric_property_id": 289408270,
+    "operation": "write",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": {
+      "CELSIUS": 48,
+      "FAHRENHEIT": 49
+    },
+    "execution": "simulation_only"
+  },
+  "get_distance_display_units": {
+    "operation_id": "aaos.property.11400600.read",
+    "property_id": "aaos.property.11400600",
+    "numeric_property_id": 289408512,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_distance_display_units": {
+    "operation_id": "aaos.property.11400600.write",
+    "property_id": "aaos.property.11400600",
+    "numeric_property_id": 289408512,
+    "operation": "write",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": {
+      "KILOMETER": 35
+    },
+    "execution": "simulation_only"
+  },
+  "get_fuel_volume_display_units": {
+    "operation_id": "aaos.property.11400601.read",
+    "property_id": "aaos.property.11400601",
+    "numeric_property_id": 289408513,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_fuel_volume_display_units": {
+    "operation_id": "aaos.property.11400601.write",
+    "property_id": "aaos.property.11400601",
+    "numeric_property_id": 289408513,
+    "operation": "write",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": {
+      "LITER": 65,
+      "GALLON": 66
+    },
+    "execution": "simulation_only"
+  },
+  "get_tire_pressure_display_units": {
+    "operation_id": "aaos.property.11400602.read",
+    "property_id": "aaos.property.11400602",
+    "numeric_property_id": 289408514,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_tire_pressure_display_units": {
+    "operation_id": "aaos.property.11400602.write",
+    "property_id": "aaos.property.11400602",
+    "numeric_property_id": 289408514,
+    "operation": "write",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": {
+      "KILOPASCAL": 112,
+      "PSI": 113,
+      "BAR": 114
+    },
+    "execution": "simulation_only"
+  },
+  "get_headlights_state": {
+    "operation_id": "aaos.property.11400e00.read",
+    "property_id": "aaos.property.11400e00",
+    "numeric_property_id": 289410560,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_high_beam_lights_state": {
+    "operation_id": "aaos.property.11400e01.read",
+    "property_id": "aaos.property.11400e01",
+    "numeric_property_id": 289410561,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hazard_lights_state": {
+    "operation_id": "aaos.property.11400e03.read",
+    "property_id": "aaos.property.11400e03",
+    "numeric_property_id": 289410563,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_cabin_lights_state": {
+    "operation_id": "aaos.property.11400f01.read",
+    "property_id": "aaos.property.11400f01",
+    "numeric_property_id": 289410817,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_cabin_lights_switch": {
+    "operation_id": "aaos.property.11400f02.read",
+    "property_id": "aaos.property.11400f02",
+    "numeric_property_id": 289410818,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_perf_vehicle_speed": {
+    "operation_id": "aaos.property.11600207.read",
+    "property_id": "aaos.property.11600207",
+    "numeric_property_id": 291504647,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_engine_coolant_temp": {
+    "operation_id": "aaos.property.11600301.read",
+    "property_id": "aaos.property.11600301",
+    "numeric_property_id": 291504897,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_fuel_level": {
+    "operation_id": "aaos.property.11600307.read",
+    "property_id": "aaos.property.11600307",
+    "numeric_property_id": 291504903,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_range_remaining": {
+    "operation_id": "aaos.property.11600308.read",
+    "property_id": "aaos.property.11600308",
+    "numeric_property_id": 291504904,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_env_outside_temperature": {
+    "operation_id": "aaos.property.11600703.read",
+    "property_id": "aaos.property.11600703",
+    "numeric_property_id": 291505923,
+    "operation": "read",
+    "area_ids": {
+      "GLOBAL": 0
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_defroster": {
+    "operation_id": "aaos.property.13200504.read",
+    "property_id": "aaos.property.13200504",
+    "numeric_property_id": 320865540,
+    "operation": "read",
+    "area_ids": {
+      "FRONT_WINDSHIELD": 1
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_defroster": {
+    "operation_id": "aaos.property.13200504.write",
+    "property_id": "aaos.property.13200504",
+    "numeric_property_id": 320865540,
+    "operation": "write",
+    "area_ids": {
+      "FRONT_WINDSHIELD": 1
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_window_lock": {
+    "operation_id": "aaos.property.13200bc4.read",
+    "property_id": "aaos.property.13200bc4",
+    "numeric_property_id": 320867268,
+    "operation": "read",
+    "area_ids": {
+      "ROW_2_LEFT": 256,
+      "ROW_2_RIGHT": 1024
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_window_lock": {
+    "operation_id": "aaos.property.13200bc4.write",
+    "property_id": "aaos.property.13200bc4",
+    "numeric_property_id": 320867268,
+    "operation": "write",
+    "area_ids": {
+      "ROW_2_LEFT": 256,
+      "ROW_2_RIGHT": 1024
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_window_pos": {
+    "operation_id": "aaos.property.13400bc0.read",
+    "property_id": "aaos.property.13400bc0",
+    "numeric_property_id": 322964416,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 16,
+      "ROW_1_RIGHT": 64,
+      "ROW_2_LEFT": 256,
+      "ROW_2_RIGHT": 1024
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_side_mirror_heat": {
+    "operation_id": "aaos.property.1440050c.read",
+    "property_id": "aaos.property.1440050c",
+    "numeric_property_id": 339739916,
+    "operation": "read",
+    "area_ids": {
+      "DRIVER_LEFT": 1,
+      "DRIVER_RIGHT": 2
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_side_mirror_heat": {
+    "operation_id": "aaos.property.1440050c.write",
+    "property_id": "aaos.property.1440050c",
+    "numeric_property_id": 339739916,
+    "operation": "write",
+    "area_ids": {
+      "DRIVER_LEFT": 1,
+      "DRIVER_RIGHT": 2
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_ac_on": {
+    "operation_id": "aaos.property.15200505.read",
+    "property_id": "aaos.property.15200505",
+    "numeric_property_id": 354419973,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_ac_on": {
+    "operation_id": "aaos.property.15200505.write",
+    "property_id": "aaos.property.15200505",
+    "numeric_property_id": 354419973,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_max_ac_on": {
+    "operation_id": "aaos.property.15200506.read",
+    "property_id": "aaos.property.15200506",
+    "numeric_property_id": 354419974,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_max_ac_on": {
+    "operation_id": "aaos.property.15200506.write",
+    "property_id": "aaos.property.15200506",
+    "numeric_property_id": 354419974,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_max_defrost_on": {
+    "operation_id": "aaos.property.15200507.read",
+    "property_id": "aaos.property.15200507",
+    "numeric_property_id": 354419975,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_max_defrost_on": {
+    "operation_id": "aaos.property.15200507.write",
+    "property_id": "aaos.property.15200507",
+    "numeric_property_id": 354419975,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_recirc_on": {
+    "operation_id": "aaos.property.15200508.read",
+    "property_id": "aaos.property.15200508",
+    "numeric_property_id": 354419976,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_recirc_on": {
+    "operation_id": "aaos.property.15200508.write",
+    "property_id": "aaos.property.15200508",
+    "numeric_property_id": 354419976,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_dual_on": {
+    "operation_id": "aaos.property.15200509.read",
+    "property_id": "aaos.property.15200509",
+    "numeric_property_id": 354419977,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_dual_on": {
+    "operation_id": "aaos.property.15200509.write",
+    "property_id": "aaos.property.15200509",
+    "numeric_property_id": 354419977,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_auto_on": {
+    "operation_id": "aaos.property.1520050a.read",
+    "property_id": "aaos.property.1520050a",
+    "numeric_property_id": 354419978,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_auto_on": {
+    "operation_id": "aaos.property.1520050a.write",
+    "property_id": "aaos.property.1520050a",
+    "numeric_property_id": 354419978,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_power_on": {
+    "operation_id": "aaos.property.15200510.read",
+    "property_id": "aaos.property.15200510",
+    "numeric_property_id": 354419984,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_power_on": {
+    "operation_id": "aaos.property.15200510.write",
+    "property_id": "aaos.property.15200510",
+    "numeric_property_id": 354419984,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT|ROW_1_RIGHT": 5
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_fan_speed": {
+    "operation_id": "aaos.property.15400500.read",
+    "property_id": "aaos.property.15400500",
+    "numeric_property_id": 356517120,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_fan_speed": {
+    "operation_id": "aaos.property.15400500.write",
+    "property_id": "aaos.property.15400500",
+    "numeric_property_id": 356517120,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_fan_direction": {
+    "operation_id": "aaos.property.15400501.read",
+    "property_id": "aaos.property.15400501",
+    "numeric_property_id": 356517121,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_fan_direction": {
+    "operation_id": "aaos.property.15400501.write",
+    "property_id": "aaos.property.15400501",
+    "numeric_property_id": 356517121,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4
+    },
+    "enum_value_map": {
+      "FACE": 1,
+      "FLOOR": 2,
+      "DEFROST": 4
+    },
+    "execution": "simulation_only"
+  },
+  "get_hvac_seat_temperature": {
+    "operation_id": "aaos.property.1540050b.read",
+    "property_id": "aaos.property.1540050b",
+    "numeric_property_id": 356517131,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4,
+      "ROW_2_LEFT": 16,
+      "ROW_2_RIGHT": 64
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_seat_temperature": {
+    "operation_id": "aaos.property.1540050b.write",
+    "property_id": "aaos.property.1540050b",
+    "numeric_property_id": 356517131,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4,
+      "ROW_2_LEFT": 16,
+      "ROW_2_RIGHT": 64
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_reading_lights_state": {
+    "operation_id": "aaos.property.15400f03.read",
+    "property_id": "aaos.property.15400f03",
+    "numeric_property_id": 356519683,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4,
+      "ROW_2_LEFT": 16,
+      "ROW_2_RIGHT": 64
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_reading_lights_switch": {
+    "operation_id": "aaos.property.15400f04.read",
+    "property_id": "aaos.property.15400f04",
+    "numeric_property_id": 356519684,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4,
+      "ROW_2_LEFT": 16,
+      "ROW_2_RIGHT": 64
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_reading_lights_switch": {
+    "operation_id": "aaos.property.15400f04.write",
+    "property_id": "aaos.property.15400f04",
+    "numeric_property_id": 356519684,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4,
+      "ROW_2_LEFT": 16,
+      "ROW_2_RIGHT": 64
+    },
+    "enum_value_map": {
+      "OFF": 0,
+      "ON": 1
+    },
+    "execution": "simulation_only"
+  },
+  "get_hvac_fan_direction_available": {
+    "operation_id": "aaos.property.15410511.read",
+    "property_id": "aaos.property.15410511",
+    "numeric_property_id": 356582673,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_temperature_current": {
+    "operation_id": "aaos.property.15600502.read",
+    "property_id": "aaos.property.15600502",
+    "numeric_property_id": 358614274,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_hvac_temperature_set": {
+    "operation_id": "aaos.property.15600503.read",
+    "property_id": "aaos.property.15600503",
+    "numeric_property_id": 358614275,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "set_hvac_temperature_set": {
+    "operation_id": "aaos.property.15600503.write",
+    "property_id": "aaos.property.15600503",
+    "numeric_property_id": 358614275,
+    "operation": "write",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_door_lock": {
+    "operation_id": "aaos.property.16200b02.read",
+    "property_id": "aaos.property.16200b02",
+    "numeric_property_id": 371198722,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4,
+      "ROW_2_LEFT": 16,
+      "ROW_2_RIGHT": 64
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  },
+  "get_door_pos": {
+    "operation_id": "aaos.property.16400b00.read",
+    "property_id": "aaos.property.16400b00",
+    "numeric_property_id": 373295872,
+    "operation": "read",
+    "area_ids": {
+      "ROW_1_LEFT": 1,
+      "ROW_1_RIGHT": 4,
+      "ROW_2_LEFT": 16,
+      "ROW_2_RIGHT": 64
+    },
+    "enum_value_map": null,
+    "execution": "simulation_only"
+  }
+}
