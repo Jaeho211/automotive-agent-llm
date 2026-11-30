@@ -25,4 +25,4 @@ Before completing a milestone, inspect actual source, validate all references an
 
 ## Current milestone
 
-Phase 1.1: freeze the initial source-backed API selection, with AAOS property inventory as primary scope. Review a bounded set of relevant CarAudioManager overloads separately. No tool schema or training samples in this milestone. Review the selection against the pinned catalog and explicitly list what remains for Phase 1.2.
+Phase 1.2: one-to-one raw property operation schemas and synthetic capability profiles are implemented. Maintain deterministic regeneration, strict argument validation and simulated-only bindings. Before dataset generation, Phase 1.3 must freeze seen/held-out tool groups, OOS/unavailable behavior, utterance-family partitions and evaluation metrics. Keep the audio extension outside the primary AAOS experiment unless explicitly reviewed. Do not assert runtime availability or permissions from a synthetic profile.
