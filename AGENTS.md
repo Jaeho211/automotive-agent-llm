@@ -2,11 +2,11 @@
 
 ## Mission
 
-Research and evaluate a non-thinking, sub-1B on-device automotive voice-agent LLM. Phase 1 isolates single-turn, single-call tool selection and argument generation. Subsequent context-aware, multi-turn and multi-step experiments are separate milestones. Do not assume any proposed accuracy target has been achieved.
+Research and evaluate a non-thinking, sub-1B on-device voice-agent LLM for autonomous-driving-capable vehicles, not merely ADAS/lane-keeping vehicles. The target is an occupant-facing interface to cabin functions, high-level driving maneuvers and trip/mission requests. See [research target](docs/research-target.md). The LLM is not a planner or safety controller; SAE level and ODD remain deployment-specific. Phase 1 isolates single-turn, single-call tool selection and argument generation. Subsequent context-aware, multi-turn and multi-step experiments are separate milestones. Do not assume any proposed accuracy target has been achieved.
 
 ## Source contract
 
-Use Jaeho211/automotive-api-catalog v0.1.0 at commit cd10ce47d4b7ec0f1d870fcea20987893901106e as the initial immutable source. Verify artifact hashes from its catalog/manifest.json when consuming files locally. Retain source IDs, names, signatures, annotations and evidence; do not invent API definitions or supported vehicle values. Do not modify the upstream catalog to suit a training experiment.
+Use Jaeho211/automotive-api-catalog v0.1.0 at commit cd10ce47d4b7ec0f1d870fcea20987893901106e as the initial immutable source. Verify artifact hashes from its catalog/manifest.json when consuming files locally. Retain source IDs, names, signatures, annotations and evidence; do not invent API definitions or supported vehicle values. Do not modify the upstream catalog to suit a training experiment. Autonomous-driving source extension is separately pinned in selection/autonomous-driving/candidates.json; do not treat draft declarations as released or executable APIs.
 
 ## Phase 1 research scope
 
@@ -25,4 +25,4 @@ Before completing a milestone, inspect actual source, validate all references an
 
 ## Current milestone
 
-Phase 1.2: one-to-one raw property operation schemas and synthetic capability profiles are implemented. Maintain deterministic regeneration, strict argument validation and simulated-only bindings. Before dataset generation, Phase 1.3 must freeze seen/held-out tool groups, OOS/unavailable behavior, utterance-family partitions and evaluation metrics. Keep the audio extension outside the primary AAOS experiment unless explicitly reviewed. Do not assert runtime availability or permissions from a synthetic profile.
+Preserve the completed 91-tool cabin baseline. Extend Phase 1.1/1.2 to autonomous driving request interfaces before Phase 1.3. Use Apollo/Autoware source evidence and distinguish request recognition, gateway acceptance and planner completion. Do not expose direct steering, throttle or brake actuation, or safety-system-owned emergency/transition functions as routine tools. Freeze the reviewed expanded registry and synthetic capability profiles before benchmark split or dataset generation. No live execution.

@@ -1,0 +1,461 @@
+{
+  "schema_version": "0.1",
+  "source": {
+    "repository": "Jaeho211/automotive-api-catalog",
+    "commit": "00492ec2393ea386fe0cbd7d10bd16ad09ab1cb7",
+    "status": "v0.2.0-draft_not_released",
+    "artifacts": [
+      {
+        "path": "reports/autonomous-driving/apollo-catalog.json",
+        "git_blob_sha": "2f8882d4538b758c1f1513ce1d4bebbe66c4673e"
+      },
+      {
+        "path": "reports/autonomous-driving/autoware-catalog.json",
+        "git_blob_sha": "52f79d9630ce5f9c4dafc3417b6b479045a7db62"
+      }
+    ]
+  },
+  "cabin_baseline": {
+    "commit": "8373072a3f6f4b90c182eceaa9b9b338642b6993",
+    "tool_count": 91,
+    "status": "unchanged"
+  },
+  "scope": "Autonomous driving vehicle occupant interface; no direct actuator control or safety decisions by the LLM.",
+  "status": "candidate_review_not_active_registry",
+  "source_review": [
+    {
+      "id": "apollo.external_command.ActionCommandType",
+      "name": "ActionCommandType",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/action_command.proto",
+        "git_blob_sha": "89bc1f7aefcdd303b5498b8a4db779389a560502",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/action_command.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/action_command.proto"
+      },
+      "decision": "reference",
+      "reason": "Supporting enum/geometry/type, not a standalone user operation."
+    },
+    {
+      "id": "apollo.external_command.ActionCommand",
+      "name": "ActionCommand",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/action_command.proto",
+        "git_blob_sha": "89bc1f7aefcdd303b5498b8a4db779389a560502",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/action_command.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/action_command.proto"
+      },
+      "decision": "candidate",
+      "reason": "Planner-level action request. Retain a single action enum argument; select only reviewed maneuver values."
+    },
+    {
+      "id": "apollo.external_command.SpeedCommand",
+      "name": "SpeedCommand",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/speed_command.proto",
+        "git_blob_sha": "94467eb0937f3d0e580279e3638f90e70b0e5388",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/speed_command.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/speed_command.proto"
+      },
+      "decision": "deferred",
+      "reason": "Declared oneof; functional endpoint and target speed units must be established before selecting."
+    },
+    {
+      "id": "apollo.external_command.CommandStatusType",
+      "name": "CommandStatusType",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/command_status.proto",
+        "git_blob_sha": "475c9acb48442624cd05e826ae2024bad86f9538",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/command_status.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/command_status.proto"
+      },
+      "decision": "reference",
+      "reason": "Supporting enum/geometry/type, not a standalone user operation."
+    },
+    {
+      "id": "apollo.external_command.CommandStatusRequest",
+      "name": "CommandStatusRequest",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/command_status.proto",
+        "git_blob_sha": "475c9acb48442624cd05e826ae2024bad86f9538",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/command_status.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/command_status.proto"
+      },
+      "decision": "deferred",
+      "reason": "Requires known command ID from prior execution; later tool-result context."
+    },
+    {
+      "id": "apollo.external_command.CommandStatus",
+      "name": "CommandStatus",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/command_status.proto",
+        "git_blob_sha": "475c9acb48442624cd05e826ae2024bad86f9538",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/command_status.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/command_status.proto"
+      },
+      "decision": "reference",
+      "reason": "Response, not a callable request."
+    },
+    {
+      "id": "apollo.external_command.LaneFollowCommand",
+      "name": "LaneFollowCommand",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/lane_follow_command.proto",
+        "git_blob_sha": "cfe125b4966b4bf1258437fc198abc8f0859c95d",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/lane_follow_command.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/lane_follow_command.proto"
+      },
+      "decision": "deferred",
+      "reason": "Requires map-frame pose and route binding; textual navigation and mission grounding not yet defined."
+    },
+    {
+      "id": "apollo.external_command.ValetParkingCommand",
+      "name": "ValetParkingCommand",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/valet_parking_command.proto",
+        "git_blob_sha": "f04c67c9d4fd98373314bbcf98886ecd5a650c2f",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/valet_parking_command.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/valet_parking_command.proto"
+      },
+      "decision": "deferred",
+      "reason": "Requires map parking spot ID, parking mission context, and acceptance evidence."
+    },
+    {
+      "id": "apollo.external_command.Point",
+      "name": "Point",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/geometry.proto",
+        "git_blob_sha": "f530b87be9305cd4b11dae040bfd26ea9195b1be",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/geometry.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/geometry.proto"
+      },
+      "decision": "reference",
+      "reason": "Supporting enum/geometry/type, not a standalone user operation."
+    },
+    {
+      "id": "apollo.external_command.Pose",
+      "name": "Pose",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/geometry.proto",
+        "git_blob_sha": "f530b87be9305cd4b11dae040bfd26ea9195b1be",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/geometry.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/geometry.proto"
+      },
+      "decision": "reference",
+      "reason": "Supporting enum/geometry/type, not a standalone user operation."
+    },
+    {
+      "id": "apollo.external_command.RoiPolygon",
+      "name": "RoiPolygon",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/geometry.proto",
+        "git_blob_sha": "f530b87be9305cd4b11dae040bfd26ea9195b1be",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/geometry.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/geometry.proto"
+      },
+      "decision": "reference",
+      "reason": "Supporting enum/geometry/type, not a standalone user operation."
+    },
+    {
+      "id": "apollo.external_command.LaneSegment",
+      "name": "LaneSegment",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/lane_segment.proto",
+        "git_blob_sha": "6f6e0263a9795b9ad3ec6eade768e1cb9092f57f",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/lane_segment.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/lane_segment.proto"
+      },
+      "decision": "reference",
+      "reason": "Supporting enum/geometry/type, not a standalone user operation."
+    },
+    {
+      "id": "autoware.adapi_v1.AcceptStart",
+      "name": "AcceptStart",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/motion/srv/AcceptStart.srv",
+        "git_blob_sha": "88473abf066c0398887da7af5b0cb7490c0527a6",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/motion/srv/AcceptStart.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/motion/srv/AcceptStart.srv"
+      },
+      "decision": "deferred",
+      "reason": "Requires STARTING motion state; no generic unconditional resume."
+    },
+    {
+      "id": "autoware.adapi_v1.ChangeOperationMode",
+      "name": "ChangeOperationMode",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/operation_mode/srv/ChangeOperationMode.srv",
+        "git_blob_sha": "69ac571804003587fe504288e8719cb1bf3eae9e",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/operation_mode/srv/ChangeOperationMode.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/operation_mode/srv/ChangeOperationMode.srv"
+      },
+      "decision": "deferred",
+      "reason": "Safety-sensitive mode transition and endpoint binding; no default user tool."
+    },
+    {
+      "id": "autoware.adapi_v1.OperationModeState",
+      "name": "OperationModeState",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/operation_mode/msg/OperationModeState.msg",
+        "git_blob_sha": "d7c63e5240d3742b43df034394bc065c757358b7",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/operation_mode/msg/OperationModeState.msg",
+        "kind": "ros_msg",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/operation_mode/msg/OperationModeState.msg"
+      },
+      "decision": "reference",
+      "reason": "State message, not a callable request."
+    },
+    {
+      "id": "autoware.adapi_v1.SetRoutePoints",
+      "name": "SetRoutePoints",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/routing/srv/SetRoutePoints.srv",
+        "git_blob_sha": "aa75acabaf7b9a367cf6ddc9305269e458d4fa7b",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/routing/srv/SetRoutePoints.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/routing/srv/SetRoutePoints.srv"
+      },
+      "decision": "deferred",
+      "reason": "Requires map-frame goal and waypoint poses, not text destination."
+    },
+    {
+      "id": "autoware.adapi_v1.ClearRoute",
+      "name": "ClearRoute",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/routing/srv/ClearRoute.srv",
+        "git_blob_sha": "301f78b52a03d4fe9be1d17a2614d4df65035cc3",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/routing/srv/ClearRoute.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/routing/srv/ClearRoute.srv"
+      },
+      "decision": "deferred",
+      "reason": "Requires active route policy and endpoint evidence; do not equate clearing route with stopping."
+    },
+    {
+      "id": "autoware.adapi_v1.SendMrmRequest",
+      "name": "SendMrmRequest",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/system/srv/SendMrmRequest.srv",
+        "git_blob_sha": "f0e3c17d45ebe9cbc1367803253c849004bfdb49",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/system/srv/SendMrmRequest.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/system/srv/SendMrmRequest.srv"
+      },
+      "decision": "reference",
+      "reason": "Safety-system-owned MRM; do not expose as ordinary pull-over tool."
+    },
+    {
+      "id": "autoware.adapi_v1.SetCooperationCommands",
+      "name": "SetCooperationCommands",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/planning/srv/SetCooperationCommands.srv",
+        "git_blob_sha": "bef0caf982b923b7930425f91464a46dbe86a697",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/planning/srv/SetCooperationCommands.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/planning/srv/SetCooperationCommands.srv"
+      },
+      "decision": "deferred",
+      "reason": "Requires existing cooperation UUID and planning state."
+    },
+    {
+      "id": "autoware.adapi_v1.CooperationCommand",
+      "name": "CooperationCommand",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/planning/msg/CooperationCommand.msg",
+        "git_blob_sha": "392d91cccf6cb5d9575ecdae279889842168f835",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/planning/msg/CooperationCommand.msg",
+        "kind": "ros_msg",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/planning/msg/CooperationCommand.msg"
+      },
+      "decision": "reference",
+      "reason": "Payload dependency, not a callable service."
+    },
+    {
+      "id": "autoware.adapi_v1.CooperationDecision",
+      "name": "CooperationDecision",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/planning/msg/CooperationDecision.msg",
+        "git_blob_sha": "95773fe98cd2dbb5da416c22fcb87bb08575238b",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/planning/msg/CooperationDecision.msg",
+        "kind": "ros_msg",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/planning/msg/CooperationDecision.msg"
+      },
+      "decision": "reference",
+      "reason": "Payload dependency, not a callable service."
+    }
+  ],
+  "action_enum_review": [
+    {
+      "symbol": "FOLLOW",
+      "value": 1,
+      "decision": "candidate",
+      "reason": "Planner dispatch exists; simulated request classification only; completion feedback is TODO."
+    },
+    {
+      "symbol": "CHANGE_LEFT",
+      "value": 2,
+      "decision": "candidate",
+      "reason": "Planner dispatch exists; simulated request classification only; completion feedback is TODO."
+    },
+    {
+      "symbol": "CHANGE_RIGHT",
+      "value": 3,
+      "decision": "candidate",
+      "reason": "Planner dispatch exists; simulated request classification only; completion feedback is TODO."
+    },
+    {
+      "symbol": "PULL_OVER",
+      "value": 4,
+      "decision": "candidate",
+      "reason": "Planner dispatch and scenario status code observed; request classification only."
+    },
+    {
+      "symbol": "STOP",
+      "value": 5,
+      "decision": "deferred",
+      "reason": "Emergency smooth stop semantics; not generic stop; require safety policy."
+    },
+    {
+      "symbol": "START",
+      "value": 6,
+      "decision": "deferred",
+      "reason": "Resume semantics depend on paused state; completion status issue."
+    },
+    {
+      "symbol": "CLEAR_PLANNING",
+      "value": 7,
+      "decision": "deferred",
+      "reason": "Cancel planning is not equivalent to safely stopping; defer."
+    },
+    {
+      "symbol": "SWITCH_TO_MANUAL",
+      "value": 50,
+      "decision": "deferred",
+      "reason": "Mode, mission or identity operation outside initial maneuver task scope."
+    },
+    {
+      "symbol": "SWITCH_TO_AUTO",
+      "value": 51,
+      "decision": "deferred",
+      "reason": "Mode, mission or identity operation outside initial maneuver task scope."
+    },
+    {
+      "symbol": "VIN_REQ",
+      "value": 52,
+      "decision": "deferred",
+      "reason": "Mode, mission or identity operation outside initial maneuver task scope."
+    },
+    {
+      "symbol": "ENTER_MISSION",
+      "value": 53,
+      "decision": "deferred",
+      "reason": "Mode, mission or identity operation outside initial maneuver task scope."
+    },
+    {
+      "symbol": "EXIT_MISSION",
+      "value": 54,
+      "decision": "deferred",
+      "reason": "Mode, mission or identity operation outside initial maneuver task scope."
+    }
+  ],
+  "unresolved_requirements": [
+    {
+      "capability": "speed_up_slow_down_set_target_speed",
+      "status": "open",
+      "reason": "Apollo SpeedCommand target_speed unit and service binding unresolved; AAOS cruise commands are not equivalent to full autonomous driving planner speed requests. Find evidence for a high-level planner speed preference API or explicitly define a derived simulator-only contract."
+    },
+    {
+      "capability": "destination_routing_parking",
+      "status": "open",
+      "reason": "Ground map/POI/parking identifiers and planner API boundary."
+    },
+    {
+      "capability": "stop_resume",
+      "status": "open",
+      "reason": "Separate normal stop, emergency stop, pause/resume and planner acceptance; state preconditions deferred."
+    }
+  ],
+  "gates": [
+    "Complete source binding and units for each selected request, or mark explicit simulation-only derived contract.",
+    "Preserve one source request operation per initial tool; enum variants remain arguments.",
+    "Use a separate autonomous-driving synthetic capability profile; distinguish schema recognition from safe acceptance.",
+    "No direct vehicle actuation; no planner control or execution logic in Phase 1.",
+    "Re-freeze tool registry and benchmark split before dataset generation."
+  ]
+}
