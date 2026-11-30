@@ -1,0 +1,58 @@
+{
+  "source_commit": "cd10ce47d4b7ec0f1d870fcea20987893901106e",
+  "source_path": "reports/car-service/system.json",
+  "operations": [
+    {
+      "id": "aaos.service.CarAudioManager.getGroupVolume.int_int",
+      "owner": "android.car.media.CarAudioManager",
+      "symbol": "getGroupVolume",
+      "signature": "@RequiresPermission(android.car.Car.PERMISSION_CAR_CONTROL_AUDIO_VOLUME) public int getGroupVolume(int, int);",
+      "source_line": 1595,
+      "surface": "system",
+      "operation": "read",
+      "source_kind": "car_service_method",
+      "decision": "extension_candidate",
+      "reason": "User-relevant volume/mute operation; privileged audio surface and zone/group/flags binding require separate profile and source-parameter verification.",
+      "execution": "simulation_only"
+    },
+    {
+      "id": "aaos.service.CarAudioManager.setGroupVolume.int_int_int_int",
+      "owner": "android.car.media.CarAudioManager",
+      "symbol": "setGroupVolume",
+      "signature": "@RequiresPermission(android.car.Car.PERMISSION_CAR_CONTROL_AUDIO_VOLUME) public void setGroupVolume(int, int, int, int);",
+      "source_line": 1620,
+      "surface": "system",
+      "operation": "write",
+      "source_kind": "car_service_method",
+      "decision": "extension_candidate",
+      "reason": "User-relevant volume/mute operation; privileged audio surface and zone/group/flags binding require separate profile and source-parameter verification.",
+      "execution": "simulation_only"
+    },
+    {
+      "id": "aaos.service.CarAudioManager.isVolumeGroupMuted.int_int",
+      "owner": "android.car.media.CarAudioManager",
+      "symbol": "isVolumeGroupMuted",
+      "signature": "@RequiresPermission(android.car.Car.PERMISSION_CAR_CONTROL_AUDIO_VOLUME) public boolean isVolumeGroupMuted(int, int);",
+      "source_line": 1610,
+      "surface": "system",
+      "operation": "read",
+      "source_kind": "car_service_method",
+      "decision": "extension_candidate",
+      "reason": "User-relevant volume/mute operation; privileged audio surface and zone/group/flags binding require separate profile and source-parameter verification.",
+      "execution": "simulation_only"
+    },
+    {
+      "id": "aaos.service.CarAudioManager.setVolumeGroupMute.int_int_boolean_int",
+      "owner": "android.car.media.CarAudioManager",
+      "symbol": "setVolumeGroupMute",
+      "signature": "@RequiresPermission(android.car.Car.PERMISSION_CAR_CONTROL_AUDIO_VOLUME) public void setVolumeGroupMute(int, int, boolean, int);",
+      "source_line": 1622,
+      "surface": "system",
+      "operation": "write",
+      "source_kind": "car_service_method",
+      "decision": "extension_candidate",
+      "reason": "User-relevant volume/mute operation; privileged audio surface and zone/group/flags binding require separate profile and source-parameter verification.",
+      "execution": "simulation_only"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "version": "1.0",
+  "groups": [
+    {
+      "domain": "climate",
+      "mode": "rw",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target.",
+      "symbols": [
+        "HVAC_AC_ON",
+        "HVAC_MAX_AC_ON",
+        "HVAC_MAX_DEFROST_ON",
+        "HVAC_RECIRC_ON",
+        "HVAC_DUAL_ON",
+        "HVAC_AUTO_ON",
+        "HVAC_POWER_ON",
+        "HVAC_AUTO_RECIRC_ON",
+        "HVAC_DEFROSTER",
+        "HVAC_ELECTRIC_DEFROSTER_ON",
+        "HVAC_FAN_SPEED",
+        "HVAC_FAN_DIRECTION",
+        "HVAC_TEMPERATURE_SET",
+        "HVAC_SIDE_MIRROR_HEAT",
+        "HVAC_STEERING_WHEEL_HEAT"
+      ]
+    },
+    {
+      "domain": "climate",
+      "mode": "r",
+      "reason": "Direct temperature or supported fan direction query.",
+      "symbols": [
+        "HVAC_TEMPERATURE_CURRENT",
+        "HVAC_FAN_DIRECTION_AVAILABLE"
+      ]
+    },
+    {
+      "domain": "seat_comfort",
+      "mode": "rw",
+      "reason": "Direct seat heating/cooling or ventilation level; profile supplies ranges.",
+      "symbols": [
+        "HVAC_SEAT_TEMPERATURE",
+        "HVAC_SEAT_VENTILATION"
+      ]
+    },
+    {
+      "domain": "body",
+      "mode": "rw",
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization.",
+      "symbols": [
+        "WINDOW_POS",
+        "WINDOW_LOCK",
+        "DOOR_LOCK",
+        "MIRROR_FOLD",
+        "MIRROR_AUTO_FOLD_ENABLED",
+        "MIRROR_AUTO_TILT_ENABLED"
+      ]
+    },
+    {
+      "domain": "body",
+      "mode": "r",
+      "reason": "Direct position, lock or wiper state query; motion and child-lock writes deferred.",
+      "symbols": [
+        "DOOR_POS",
+        "DOOR_CHILD_LOCK_ENABLED",
+        "WINDSHIELD_WIPERS_STATE"
+      ]
+    },
+    {
+      "domain": "lighting",
+      "mode": "rw",
+      "reason": "Direct interior light switch setting; profile supplies supported values.",
+      "symbols": [
+        "CABIN_LIGHTS_SWITCH",
+        "READING_LIGHTS_SWITCH",
+        "SEAT_FOOTWELL_LIGHTS_SWITCH"
+      ]
+    },
+    {
+      "domain": "lighting",
+      "mode": "r",
+      "reason": "Reported interior/exterior light state, not external-light control.",
+      "symbols": [
+        "CABIN_LIGHTS_STATE",
+        "READING_LIGHTS_STATE",
+        "SEAT_FOOTWELL_LIGHTS_STATE",
+        "HEADLIGHTS_STATE",
+        "HIGH_BEAM_LIGHTS_STATE",
+        "HAZARD_LIGHTS_STATE"
+      ]
+    },
+    {
+      "domain": "energy",
+      "mode": "rw",
+      "reason": "Absolute EV charging threshold; no charging workflow.",
+      "symbols": [
+        "EV_CHARGE_PERCENT_LIMIT"
+      ]
+    },
+    {
+      "domain": "energy",
+      "mode": "r",
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation.",
+      "symbols": [
+        "EV_CHARGE_STATE",
+        "EV_CHARGE_TIME_REMAINING",
+        "EV_BATTERY_LEVEL",
+        "EV_CURRENT_BATTERY_CAPACITY",
+        "RANGE_REMAINING",
+        "FUEL_LEVEL",
+        "FUEL_LEVEL_LOW",
+        "EV_CHARGE_PORT_CONNECTED"
+      ]
+    },
+    {
+      "domain": "vehicle_status",
+      "mode": "r",
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions.",
+      "symbols": [
+        "TIRE_PRESSURE",
+        "PERF_ODOMETER",
+        "PERF_VEHICLE_SPEED",
+        "ENV_OUTSIDE_TEMPERATURE",
+        "ENGINE_OIL_LEVEL",
+        "ENGINE_COOLANT_TEMP"
+      ]
+    },
+    {
+      "domain": "settings",
+      "mode": "rw",
+      "reason": "Absolute display preference; profile supplies allowed values.",
+      "symbols": [
+        "HVAC_TEMPERATURE_DISPLAY_UNITS",
+        "DISTANCE_DISPLAY_UNITS",
+        "FUEL_VOLUME_DISPLAY_UNITS",
+        "TIRE_PRESSURE_DISPLAY_UNITS",
+        "EV_BATTERY_DISPLAY_UNITS",
+        "HEAD_UP_DISPLAY_ENABLED"
+      ]
+    }
+  ],
+  "audio": [
+    [
+      "getGroupVolume",
+      "public int getGroupVolume(int, int);",
+      "read"
+    ],
+    [
+      "setGroupVolume",
+      "public void setGroupVolume(int, int, int, int);",
+      "write"
+    ],
+    [
+      "isVolumeGroupMuted",
+      "public boolean isVolumeGroupMuted(int, int);",
+      "read"
+    ],
+    [
+      "setVolumeGroupMute",
+      "public void setVolumeGroupMute(int, int, boolean, int);",
+      "write"
+    ]
+  ],
+  "scope": {
+    "primary": "AAOS property read/write operations only",
+    "car_service": "Four exact system audio overloads recorded as extension candidates, not part of primary training set",
+    "bluetooth": "deferred as entire source surface; no member-level review",
+    "framework": "deferred, SDK surface unverified",
+    "vss": "signal data model, not callable operations; deferred cross-source mapping"
+  },
+  "limits": [
+    "Independent single utterance; zero or one API operation; no relative adjustment, multiple calls, tool-result reasoning, inferred percentages, or live execution.",
+    "Read/write are separate operations; no generic catch-all property tool or composite tool.",
+    "Profile must establish supported areas, units, actual access, ranges, enum subsets and permissions; flagged APIs remain conditional.",
+    "Out-of-scope and unavailable cases will be defined in Phase 1.3, not fabricated as API records."
+  ]
+}

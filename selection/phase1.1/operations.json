@@ -1,0 +1,4812 @@
+{
+  "source_commit": "cd10ce47d4b7ec0f1d870fcea20987893901106e",
+  "summary": {
+    "property_inventory": 281,
+    "selected_properties": 58,
+    "selected_operations": 91,
+    "operation_counts": {
+      "read": 58,
+      "write": 33
+    },
+    "domain_counts": {
+      "body": 15,
+      "climate": 32,
+      "energy": 10,
+      "lighting": 12,
+      "seat_comfort": 4,
+      "settings": 12,
+      "vehicle_status": 6
+    },
+    "property_disposition": {
+      "deferred": 208,
+      "excluded": 15,
+      "selected": 58
+    },
+    "excluded_deferred_reasons": {
+      "deprecated_source": 13,
+      "driving_safety_or_perception_context": 45,
+      "exterior_light_safety_control": 6,
+      "motion_safety_or_context_dependent": 61,
+      "outside_initial_task_coverage": 62,
+      "permission_evidence_missing_or_internal": 17,
+      "privacy_or_system_metadata": 3,
+      "quarantined_source_conflict": 2,
+      "source_only_definition": 14
+    },
+    "audio_extension_candidates": 4,
+    "flagged_property_count": 8
+  },
+  "operations": [
+    {
+      "id": "aaos.property.1120030b.read",
+      "source_id": "aaos.property.1120030b",
+      "symbol": "EV_CHARGE_PORT_CONNECTED",
+      "numeric_id": 287310603,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_CHARGE_PORT_CONNECTED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY_PORTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY_PORTS",
+                  "value": "android.car.permission.CAR_ENERGY_PORTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11200405.read",
+      "source_id": "aaos.property.11200405",
+      "symbol": "FUEL_LEVEL_LOW",
+      "numeric_id": 287310853,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "FUEL_LEVEL_LOW",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11200b45.read",
+      "source_id": "aaos.property.11200b45",
+      "symbol": "MIRROR_FOLD",
+      "numeric_id": 287312709,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "MIRROR_FOLD",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.11200b45.write",
+      "source_id": "aaos.property.11200b45",
+      "symbol": "MIRROR_FOLD",
+      "numeric_id": 287312709,
+      "domain": "body",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "MIRROR_FOLD",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only",
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.11400303.read",
+      "source_id": "aaos.property.11400303",
+      "symbol": "ENGINE_OIL_LEVEL",
+      "numeric_id": 289407747,
+      "domain": "vehicle_status",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleOilLevel"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "ENGINE_OIL_LEVEL",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_CAR_ENGINE_DETAILED))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CAR_ENGINE_DETAILED",
+                  "value": "android.car.permission.CAR_ENGINE_DETAILED"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.1140050d.read",
+      "source_id": "aaos.property.1140050d",
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "numeric_id": 289408269,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_STEERING_WHEEL_HEAT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1140050d.write",
+      "source_id": "aaos.property.1140050d",
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "numeric_id": 289408269,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_STEERING_WHEEL_HEAT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1140050e.read",
+      "source_id": "aaos.property.1140050e",
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "numeric_id": 289408270,
+      "domain": "settings",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_READ_DISPLAY_UNITS, Car.PERMISSION_CONTROL_CAR_CLIMATE}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.1140050e.write",
+      "source_id": "aaos.property.1140050e",
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "numeric_id": 289408270,
+      "domain": "settings",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_READ_DISPLAY_UNITS, Car.PERMISSION_CONTROL_CAR_CLIMATE}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400600.read",
+      "source_id": "aaos.property.11400600",
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "numeric_id": 289408512,
+      "domain": "settings",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "DISTANCE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400600.write",
+      "source_id": "aaos.property.11400600",
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "numeric_id": 289408512,
+      "domain": "settings",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "DISTANCE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400601.read",
+      "source_id": "aaos.property.11400601",
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "numeric_id": 289408513,
+      "domain": "settings",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400601.write",
+      "source_id": "aaos.property.11400601",
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "numeric_id": 289408513,
+      "domain": "settings",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400602.read",
+      "source_id": "aaos.property.11400602",
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "numeric_id": 289408514,
+      "domain": "settings",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400602.write",
+      "source_id": "aaos.property.11400602",
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "numeric_id": 289408514,
+      "domain": "settings",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400603.read",
+      "source_id": "aaos.property.11400603",
+      "symbol": "EV_BATTERY_DISPLAY_UNITS",
+      "numeric_id": 289408515,
+      "domain": "settings",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_BATTERY_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400603.write",
+      "source_id": "aaos.property.11400603",
+      "symbol": "EV_BATTERY_DISPLAY_UNITS",
+      "numeric_id": 289408515,
+      "domain": "settings",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleUnit"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_BATTERY_DISPLAY_UNITS",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_READ_DISPLAY_UNITS))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_DISPLAY_UNITS",
+                  "value": "android.car.permission.READ_CAR_DISPLAY_UNITS"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(allOf = {Car.PERMISSION_CONTROL_DISPLAY_UNITS, Car.PERMISSION_VENDOR_EXTENSION}))",
+              "operator": "allOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_DISPLAY_UNITS",
+                  "value": "android.car.permission.CONTROL_CAR_DISPLAY_UNITS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_VENDOR_EXTENSION",
+                  "value": "android.car.permission.CAR_VENDOR_EXTENSION"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400e00.read",
+      "source_id": "aaos.property.11400e00",
+      "symbol": "HEADLIGHTS_STATE",
+      "numeric_id": 289410560,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HEADLIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_EXTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_EXTERIOR_LIGHTS",
+                  "value": "android.car.permission.CAR_EXTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.11400e01.read",
+      "source_id": "aaos.property.11400e01",
+      "symbol": "HIGH_BEAM_LIGHTS_STATE",
+      "numeric_id": 289410561,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HIGH_BEAM_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_EXTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_EXTERIOR_LIGHTS",
+                  "value": "android.car.permission.CAR_EXTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.11400e03.read",
+      "source_id": "aaos.property.11400e03",
+      "symbol": "HAZARD_LIGHTS_STATE",
+      "numeric_id": 289410563,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HAZARD_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_EXTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_EXTERIOR_LIGHTS",
+                  "value": "android.car.permission.CAR_EXTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.11400f01.read",
+      "source_id": "aaos.property.11400f01",
+      "symbol": "CABIN_LIGHTS_STATE",
+      "numeric_id": 289410817,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "CABIN_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_READ_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.READ_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.11400f02.read",
+      "source_id": "aaos.property.11400f02",
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "numeric_id": 289410818,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "CABIN_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.11400f02.write",
+      "source_id": "aaos.property.11400f02",
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "numeric_id": 289410818,
+      "domain": "lighting",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "CABIN_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.11400f41.read",
+      "source_id": "aaos.property.11400f41",
+      "symbol": "EV_CHARGE_STATE",
+      "numeric_id": 289410881,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [
+        "EvChargeState"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_CHARGE_STATE",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_ENERGY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11400f43.read",
+      "source_id": "aaos.property.11400f43",
+      "symbol": "EV_CHARGE_TIME_REMAINING",
+      "numeric_id": 289410883,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.SECS"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_CHARGE_TIME_REMAINING",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(Car.PERMISSION_ENERGY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11600204.read",
+      "source_id": "aaos.property.11600204",
+      "symbol": "PERF_ODOMETER",
+      "numeric_id": 291504644,
+      "domain": "vehicle_status",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.KILOMETER"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "PERF_ODOMETER",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_MILEAGE_3P, Car.PERMISSION_MILEAGE}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_MILEAGE_3P",
+                  "value": "android.car.permission.CAR_MILEAGE_3P"
+                },
+                {
+                  "symbol": "Car.PERMISSION_MILEAGE",
+                  "value": "android.car.permission.CAR_MILEAGE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11600207.read",
+      "source_id": "aaos.property.11600207",
+      "symbol": "PERF_VEHICLE_SPEED",
+      "numeric_id": 291504647,
+      "domain": "vehicle_status",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.METER_PER_SEC"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "PERF_VEHICLE_SPEED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_SPEED)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_SPEED",
+                  "value": "android.car.permission.CAR_SPEED"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11600301.read",
+      "source_id": "aaos.property.11600301",
+      "symbol": "ENGINE_COOLANT_TEMP",
+      "numeric_id": 291504897,
+      "domain": "vehicle_status",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "ENGINE_COOLANT_TEMP",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CAR_ENGINE_DETAILED)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CAR_ENGINE_DETAILED",
+                  "value": "android.car.permission.CAR_ENGINE_DETAILED"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11600307.read",
+      "source_id": "aaos.property.11600307",
+      "symbol": "FUEL_LEVEL",
+      "numeric_id": 291504903,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.MILLILITER"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "FUEL_LEVEL",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11600308.read",
+      "source_id": "aaos.property.11600308",
+      "symbol": "RANGE_REMAINING",
+      "numeric_id": 291504904,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.METER"
+      ],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "RANGE_REMAINING",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_ENERGY, Car.PERMISSION_ADJUST_RANGE_REMAINING}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                },
+                {
+                  "symbol": "Car.PERMISSION_ADJUST_RANGE_REMAINING",
+                  "value": "android.car.permission.ADJUST_RANGE_REMAINING"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_ADJUST_RANGE_REMAINING))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ADJUST_RANGE_REMAINING",
+                  "value": "android.car.permission.ADJUST_RANGE_REMAINING"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11600309.read",
+      "source_id": "aaos.property.11600309",
+      "symbol": "EV_BATTERY_LEVEL",
+      "numeric_id": 291504905,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.WATT_HOUR"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_BATTERY_LEVEL",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.1160030d.read",
+      "source_id": "aaos.property.1160030d",
+      "symbol": "EV_CURRENT_BATTERY_CAPACITY",
+      "numeric_id": 291504909,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.WATT_HOUR"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_CURRENT_BATTERY_CAPACITY",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_ENERGY)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11600703.read",
+      "source_id": "aaos.property.11600703",
+      "symbol": "ENV_OUTSIDE_TEMPERATURE",
+      "numeric_id": 291505923,
+      "domain": "vehicle_status",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "ENV_OUTSIDE_TEMPERATURE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_EXTERIOR_ENVIRONMENT)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_EXTERIOR_ENVIRONMENT",
+                  "value": "android.car.permission.CAR_EXTERIOR_ENVIRONMENT"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11600f40.read",
+      "source_id": "aaos.property.11600f40",
+      "symbol": "EV_CHARGE_PERCENT_LIMIT",
+      "numeric_id": 291508032,
+      "domain": "energy",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_CHARGE_PERCENT_LIMIT",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_ENERGY, Car.PERMISSION_CONTROL_CAR_ENERGY}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_ENERGY",
+                  "value": "android.car.permission.CONTROL_CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_CAR_ENERGY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_ENERGY",
+                  "value": "android.car.permission.CONTROL_CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Absolute EV charging threshold; no charging workflow."
+    },
+    {
+      "id": "aaos.property.11600f40.write",
+      "source_id": "aaos.property.11600f40",
+      "symbol": "EV_CHARGE_PERCENT_LIMIT",
+      "numeric_id": 291508032,
+      "domain": "energy",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "GLOBAL",
+      "area_enum_ref": null,
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": true
+      },
+      "java_permissions": [
+        {
+          "symbol": "EV_CHARGE_PERCENT_LIMIT",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_ENERGY, Car.PERMISSION_CONTROL_CAR_ENERGY}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_ENERGY",
+                  "value": "android.car.permission.CAR_ENERGY"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_ENERGY",
+                  "value": "android.car.permission.CONTROL_CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_CAR_ENERGY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_ENERGY",
+                  "value": "android.car.permission.CONTROL_CAR_ENERGY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Absolute EV charging threshold; no charging workflow."
+    },
+    {
+      "id": "aaos.property.13200504.read",
+      "source_id": "aaos.property.13200504",
+      "symbol": "HVAC_DEFROSTER",
+      "numeric_id": 320865540,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_DEFROSTER",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.13200504.write",
+      "source_id": "aaos.property.13200504",
+      "symbol": "HVAC_DEFROSTER",
+      "numeric_id": 320865540,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_DEFROSTER",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.13200514.read",
+      "source_id": "aaos.property.13200514",
+      "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+      "numeric_id": 320865556,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.13200514.write",
+      "source_id": "aaos.property.13200514",
+      "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+      "numeric_id": 320865556,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.13200bc4.read",
+      "source_id": "aaos.property.13200bc4",
+      "symbol": "WINDOW_LOCK",
+      "numeric_id": 320867268,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "WINDOW_LOCK",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_WINDOWS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_WINDOWS",
+                  "value": "android.car.permission.CONTROL_CAR_WINDOWS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.13200bc4.write",
+      "source_id": "aaos.property.13200bc4",
+      "symbol": "WINDOW_LOCK",
+      "numeric_id": 320867268,
+      "domain": "body",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "WINDOW_LOCK",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_WINDOWS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_WINDOWS",
+                  "value": "android.car.permission.CONTROL_CAR_WINDOWS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only",
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.13400bc0.read",
+      "source_id": "aaos.property.13400bc0",
+      "symbol": "WINDOW_POS",
+      "numeric_id": 322964416,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "WINDOW_POS",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_WINDOWS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_WINDOWS",
+                  "value": "android.car.permission.CONTROL_CAR_WINDOWS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.13400bc0.write",
+      "source_id": "aaos.property.13400bc0",
+      "symbol": "WINDOW_POS",
+      "numeric_id": 322964416,
+      "domain": "body",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "WINDOW_POS",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_WINDOWS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_WINDOWS",
+                  "value": "android.car.permission.CONTROL_CAR_WINDOWS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only",
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.13400bc6.read",
+      "source_id": "aaos.property.13400bc6",
+      "symbol": "WINDSHIELD_WIPERS_STATE",
+      "numeric_id": 322964422,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "WINDOW",
+      "area_enum_ref": "VehicleAreaWindow",
+      "value_enum_refs": [
+        "WindshieldWipersState"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "WINDSHIELD_WIPERS_STATE",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_READ_WINDSHIELD_WIPERS_3P, Car.PERMISSION_READ_WINDSHIELD_WIPERS}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_WINDSHIELD_WIPERS_3P",
+                  "value": "android.car.permission.READ_WINDSHIELD_WIPERS_3P"
+                },
+                {
+                  "symbol": "Car.PERMISSION_READ_WINDSHIELD_WIPERS",
+                  "value": "android.car.permission.READ_WINDSHIELD_WIPERS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct position, lock or wiper state query; motion and child-lock writes deferred."
+    },
+    {
+      "id": "aaos.property.14200b46.read",
+      "source_id": "aaos.property.14200b46",
+      "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+      "numeric_id": 337644358,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.14200b46.write",
+      "source_id": "aaos.property.14200b46",
+      "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+      "numeric_id": 337644358,
+      "domain": "body",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only",
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.14200b47.read",
+      "source_id": "aaos.property.14200b47",
+      "symbol": "MIRROR_AUTO_TILT_ENABLED",
+      "numeric_id": 337644359,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "MIRROR_AUTO_TILT_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.14200b47.write",
+      "source_id": "aaos.property.14200b47",
+      "symbol": "MIRROR_AUTO_TILT_ENABLED",
+      "numeric_id": 337644359,
+      "domain": "body",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "MIRROR_AUTO_TILT_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_MIRRORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_MIRRORS",
+                  "value": "android.car.permission.CONTROL_CAR_MIRRORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only",
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.1440050c.read",
+      "source_id": "aaos.property.1440050c",
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "numeric_id": 339739916,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_SIDE_MIRROR_HEAT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1440050c.write",
+      "source_id": "aaos.property.1440050c",
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "numeric_id": 339739916,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "MIRROR",
+      "area_enum_ref": "VehicleAreaMirror",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_SIDE_MIRROR_HEAT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200505.read",
+      "source_id": "aaos.property.15200505",
+      "symbol": "HVAC_AC_ON",
+      "numeric_id": 354419973,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_AC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200505.write",
+      "source_id": "aaos.property.15200505",
+      "symbol": "HVAC_AC_ON",
+      "numeric_id": 354419973,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_AC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200506.read",
+      "source_id": "aaos.property.15200506",
+      "symbol": "HVAC_MAX_AC_ON",
+      "numeric_id": 354419974,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_MAX_AC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200506.write",
+      "source_id": "aaos.property.15200506",
+      "symbol": "HVAC_MAX_AC_ON",
+      "numeric_id": 354419974,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_MAX_AC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200507.read",
+      "source_id": "aaos.property.15200507",
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "numeric_id": 354419975,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_MAX_DEFROST_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200507.write",
+      "source_id": "aaos.property.15200507",
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "numeric_id": 354419975,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_MAX_DEFROST_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200508.read",
+      "source_id": "aaos.property.15200508",
+      "symbol": "HVAC_RECIRC_ON",
+      "numeric_id": 354419976,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_RECIRC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200508.write",
+      "source_id": "aaos.property.15200508",
+      "symbol": "HVAC_RECIRC_ON",
+      "numeric_id": 354419976,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_RECIRC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200509.read",
+      "source_id": "aaos.property.15200509",
+      "symbol": "HVAC_DUAL_ON",
+      "numeric_id": 354419977,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_DUAL_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200509.write",
+      "source_id": "aaos.property.15200509",
+      "symbol": "HVAC_DUAL_ON",
+      "numeric_id": 354419977,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_DUAL_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1520050a.read",
+      "source_id": "aaos.property.1520050a",
+      "symbol": "HVAC_AUTO_ON",
+      "numeric_id": 354419978,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_AUTO_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1520050a.write",
+      "source_id": "aaos.property.1520050a",
+      "symbol": "HVAC_AUTO_ON",
+      "numeric_id": 354419978,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_AUTO_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200510.read",
+      "source_id": "aaos.property.15200510",
+      "symbol": "HVAC_POWER_ON",
+      "numeric_id": 354419984,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_POWER_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200510.write",
+      "source_id": "aaos.property.15200510",
+      "symbol": "HVAC_POWER_ON",
+      "numeric_id": 354419984,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_POWER_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200512.read",
+      "source_id": "aaos.property.15200512",
+      "symbol": "HVAC_AUTO_RECIRC_ON",
+      "numeric_id": 354419986,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_AUTO_RECIRC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200512.write",
+      "source_id": "aaos.property.15200512",
+      "symbol": "HVAC_AUTO_RECIRC_ON",
+      "numeric_id": 354419986,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_AUTO_RECIRC_ON",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200a06.read",
+      "source_id": "aaos.property.15200a06",
+      "symbol": "HEAD_UP_DISPLAY_ENABLED",
+      "numeric_id": 354421254,
+      "domain": "settings",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HEAD_UP_DISPLAY_ENABLED",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission( anyOf = {Car.PERMISSION_READ_HEAD_UP_DISPLAY_STATUS, Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_HEAD_UP_DISPLAY_STATUS",
+                  "value": "android.car.permission.READ_HEAD_UP_DISPLAY_STATUS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY",
+                  "value": "android.car.permission.CONTROL_HEAD_UP_DISPLAY"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY",
+                  "value": "android.car.permission.CONTROL_HEAD_UP_DISPLAY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.15200a06.write",
+      "source_id": "aaos.property.15200a06",
+      "symbol": "HEAD_UP_DISPLAY_ENABLED",
+      "numeric_id": 354421254,
+      "domain": "settings",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HEAD_UP_DISPLAY_ENABLED",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission( anyOf = {Car.PERMISSION_READ_HEAD_UP_DISPLAY_STATUS, Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_HEAD_UP_DISPLAY_STATUS",
+                  "value": "android.car.permission.READ_HEAD_UP_DISPLAY_STATUS"
+                },
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY",
+                  "value": "android.car.permission.CONTROL_HEAD_UP_DISPLAY"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "scope": "write",
+              "annotation": "@RequiresPermission.Write(@RequiresPermission(Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY))",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_HEAD_UP_DISPLAY",
+                  "value": "android.car.permission.CONTROL_HEAD_UP_DISPLAY"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.15400500.read",
+      "source_id": "aaos.property.15400500",
+      "symbol": "HVAC_FAN_SPEED",
+      "numeric_id": 356517120,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_FAN_SPEED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15400500.write",
+      "source_id": "aaos.property.15400500",
+      "symbol": "HVAC_FAN_SPEED",
+      "numeric_id": 356517120,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_FAN_SPEED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15400501.read",
+      "source_id": "aaos.property.15400501",
+      "symbol": "HVAC_FAN_DIRECTION",
+      "numeric_id": 356517121,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleHvacFanDirection"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_FAN_DIRECTION",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15400501.write",
+      "source_id": "aaos.property.15400501",
+      "symbol": "HVAC_FAN_DIRECTION",
+      "numeric_id": 356517121,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleHvacFanDirection"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_FAN_DIRECTION",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1540050b.read",
+      "source_id": "aaos.property.1540050b",
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "numeric_id": 356517131,
+      "domain": "seat_comfort",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_SEAT_TEMPERATURE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct seat heating/cooling or ventilation level; profile supplies ranges."
+    },
+    {
+      "id": "aaos.property.1540050b.write",
+      "source_id": "aaos.property.1540050b",
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "numeric_id": 356517131,
+      "domain": "seat_comfort",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_SEAT_TEMPERATURE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct seat heating/cooling or ventilation level; profile supplies ranges."
+    },
+    {
+      "id": "aaos.property.15400513.read",
+      "source_id": "aaos.property.15400513",
+      "symbol": "HVAC_SEAT_VENTILATION",
+      "numeric_id": 356517139,
+      "domain": "seat_comfort",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_SEAT_VENTILATION",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct seat heating/cooling or ventilation level; profile supplies ranges."
+    },
+    {
+      "id": "aaos.property.15400513.write",
+      "source_id": "aaos.property.15400513",
+      "symbol": "HVAC_SEAT_VENTILATION",
+      "numeric_id": 356517139,
+      "domain": "seat_comfort",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_SEAT_VENTILATION",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct seat heating/cooling or ventilation level; profile supplies ranges."
+    },
+    {
+      "id": "aaos.property.15400b9b.read",
+      "source_id": "aaos.property.15400b9b",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_STATE",
+      "numeric_id": 356518811,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "SEAT_FOOTWELL_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_READ_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.READ_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.15400b9c.read",
+      "source_id": "aaos.property.15400b9c",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+      "numeric_id": 356518812,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.15400b9c.write",
+      "source_id": "aaos.property.15400b9c",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+      "numeric_id": 356518812,
+      "domain": "lighting",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.15400f03.read",
+      "source_id": "aaos.property.15400f03",
+      "symbol": "READING_LIGHTS_STATE",
+      "numeric_id": 356519683,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightState"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "READING_LIGHTS_STATE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_READ_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_READ_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.READ_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.15400f04.read",
+      "source_id": "aaos.property.15400f04",
+      "symbol": "READING_LIGHTS_SWITCH",
+      "numeric_id": 356519684,
+      "domain": "lighting",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "READING_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.15400f04.write",
+      "source_id": "aaos.property.15400f04",
+      "symbol": "READING_LIGHTS_SWITCH",
+      "numeric_id": 356519684,
+      "domain": "lighting",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleLightSwitch"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": true,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "READING_LIGHTS_SWITCH",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_INTERIOR_LIGHTS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_INTERIOR_LIGHTS",
+                  "value": "android.car.permission.CONTROL_CAR_INTERIOR_LIGHTS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.15410511.read",
+      "source_id": "aaos.property.15410511",
+      "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+      "numeric_id": 356582673,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32_VEC",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [
+        "VehicleHvacFanDirection"
+      ],
+      "unit_refs": [],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct temperature or supported fan direction query."
+    },
+    {
+      "id": "aaos.property.15600502.read",
+      "source_id": "aaos.property.15600502",
+      "symbol": "HVAC_TEMPERATURE_CURRENT",
+      "numeric_id": 358614274,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_CURRENT",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct temperature or supported fan direction query."
+    },
+    {
+      "id": "aaos.property.15600503.read",
+      "source_id": "aaos.property.15600503",
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "numeric_id": 358614275,
+      "domain": "climate",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_SET",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15600503.write",
+      "source_id": "aaos.property.15600503",
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "numeric_id": 358614275,
+      "domain": "climate",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "SEAT",
+      "area_enum_ref": "VehicleAreaSeat",
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.CELSIUS"
+      ],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "HVAC_TEMPERATURE_SET",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_CLIMATE)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_CLIMATE",
+                  "value": "android.car.permission.CONTROL_CAR_CLIMATE"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_profile_validation_required",
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.16200b02.read",
+      "source_id": "aaos.property.16200b02",
+      "symbol": "DOOR_LOCK",
+      "numeric_id": 371198722,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "DOOR_LOCK",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_DOORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_DOORS",
+                  "value": "android.car.permission.CONTROL_CAR_DOORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.16200b02.write",
+      "source_id": "aaos.property.16200b02",
+      "symbol": "DOOR_LOCK",
+      "numeric_id": 371198722,
+      "domain": "body",
+      "operation": "write",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "DOOR_LOCK",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_DOORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_DOORS",
+                  "value": "android.car.permission.CONTROL_CAR_DOORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": "simulated_parked_profile_only",
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.16200b03.read",
+      "source_id": "aaos.property.16200b03",
+      "symbol": "DOOR_CHILD_LOCK_ENABLED",
+      "numeric_id": 371198723,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "BOOLEAN",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": false,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "DOOR_CHILD_LOCK_ENABLED",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_DOORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_DOORS",
+                  "value": "android.car.permission.CONTROL_CAR_DOORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct position, lock or wiper state query; motion and child-lock writes deferred."
+    },
+    {
+      "id": "aaos.property.16400b00.read",
+      "source_id": "aaos.property.16400b00",
+      "symbol": "DOOR_POS",
+      "numeric_id": 373295872,
+      "domain": "body",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "INT32",
+      "area_type": "DOOR",
+      "area_enum_ref": "VehicleAreaDoor",
+      "value_enum_refs": [],
+      "unit_refs": [],
+      "access_modes": [
+        "READ_WRITE",
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "DOOR_POS",
+          "annotations": [
+            {
+              "scope": "unspecified",
+              "annotation": "@RequiresPermission(Car.PERMISSION_CONTROL_CAR_DOORS)",
+              "operator": "single",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_CONTROL_CAR_DOORS",
+                  "value": "android.car.permission.CONTROL_CAR_DOORS"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": false,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct position, lock or wiper state query; motion and child-lock writes deferred."
+    },
+    {
+      "id": "aaos.property.17600309.read",
+      "source_id": "aaos.property.17600309",
+      "symbol": "TIRE_PRESSURE",
+      "numeric_id": 392168201,
+      "domain": "vehicle_status",
+      "operation": "read",
+      "source_kind": "aaos_property",
+      "data_type": "FLOAT",
+      "area_type": "WHEEL",
+      "area_enum_ref": "VehicleAreaWheel",
+      "value_enum_refs": [],
+      "unit_refs": [
+        "VehicleUnit.KILOPASCAL"
+      ],
+      "access_modes": [
+        "READ"
+      ],
+      "standard_constraints": {
+        "requires_supported_values_list": false,
+        "requires_min_max_supported_value": true,
+        "legacy_supported_values_in_config": false
+      },
+      "java_permissions": [
+        {
+          "symbol": "TIRE_PRESSURE",
+          "annotations": [
+            {
+              "scope": "read",
+              "annotation": "@RequiresPermission.Read(@RequiresPermission(anyOf = {Car.PERMISSION_TIRES_3P, Car.PERMISSION_TIRES}))",
+              "operator": "anyOf",
+              "permissions": [
+                {
+                  "symbol": "Car.PERMISSION_TIRES_3P",
+                  "value": "android.car.permission.CAR_TIRES_3P"
+                },
+                {
+                  "symbol": "Car.PERMISSION_TIRES",
+                  "value": "android.car.permission.CAR_TIRES"
+                }
+              ],
+              "complete": true
+            }
+          ],
+          "flagged_api": true,
+          "system_api": false,
+          "hidden_documented": false
+        }
+      ],
+      "availability": "profile_required",
+      "execution": "simulation_only",
+      "write_policy": null,
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    }
+  ]
+}

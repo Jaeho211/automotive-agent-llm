@@ -1,0 +1,28 @@
+{
+  "repository": "Jaeho211/automotive-api-catalog",
+  "tag": "v0.1.0",
+  "commit": "cd10ce47d4b7ec0f1d870fcea20987893901106e",
+  "artifacts": [
+    {
+      "path": "catalog/manifest.json",
+      "git_blob_sha": "125bc5d84f2bd6b7a7dd767cb1279dfa20ef684d",
+      "sha256": null
+    },
+    {
+      "path": "catalog/frozen/v0.1.0/aaos-selection.json",
+      "git_blob_sha": "439c0ef6ffb462f5fe083c8b5253127c3d0aeb0a",
+      "sha256": "7803dd20aebe5ac1e05541b14fb6dac7186f6925bc47a3d02d95f861a436edb4"
+    },
+    {
+      "path": "reports/aaos/android-16.0.0_r1-integrated-catalog.json",
+      "git_blob_sha": "ea8507b1f484e4f88d1f3c23ae2b605d6f1786fa",
+      "sha256": "1b1e7163b7c9badb486090f462d4b7dd54e2d312645926c43798e23b8915f334"
+    },
+    {
+      "path": "reports/car-service/system.json",
+      "git_blob_sha": "abf295997e526102968ef96edea83b2b91570601",
+      "sha256": "54fc5d1b7e813d20fa38cb7b067bca2fe341e2bfdb0feb382dde086483193459"
+    }
+  ],
+  "notes": "Verify manifest-listed SHA-256 values and pinned Git blob hashes locally before downstream use."
+}

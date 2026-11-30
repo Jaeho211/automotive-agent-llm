@@ -1,0 +1,2056 @@
+{
+  "source_commit": "cd10ce47d4b7ec0f1d870fcea20987893901106e",
+  "summary": {
+    "property_inventory": 281,
+    "selected_properties": 58,
+    "selected_operations": 91,
+    "operation_counts": {
+      "read": 58,
+      "write": 33
+    },
+    "domain_counts": {
+      "body": 15,
+      "climate": 32,
+      "energy": 10,
+      "lighting": 12,
+      "seat_comfort": 4,
+      "settings": 12,
+      "vehicle_status": 6
+    },
+    "property_disposition": {
+      "deferred": 208,
+      "excluded": 15,
+      "selected": 58
+    },
+    "excluded_deferred_reasons": {
+      "deprecated_source": 13,
+      "driving_safety_or_perception_context": 45,
+      "exterior_light_safety_control": 6,
+      "motion_safety_or_context_dependent": 61,
+      "outside_initial_task_coverage": 62,
+      "permission_evidence_missing_or_internal": 17,
+      "privacy_or_system_metadata": 3,
+      "quarantined_source_conflict": 2,
+      "source_only_definition": 14
+    },
+    "audio_extension_candidates": 4,
+    "flagged_property_count": 8
+  },
+  "records": [
+    {
+      "id": "aaos.property.11100100",
+      "symbol": "INFO_VIN",
+      "decision": "deferred",
+      "reason_code": "privacy_or_system_metadata"
+    },
+    {
+      "id": "aaos.property.11100101",
+      "symbol": "INFO_MAKE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11100102",
+      "symbol": "INFO_MODEL",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1110010d",
+      "symbol": "INFO_MODEL_TRIM",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11100f06",
+      "symbol": "DISABLED_OPTIONAL_FEATURES",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11100f21",
+      "symbol": "POWER_POLICY_REQ",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11100f22",
+      "symbol": "POWER_POLICY_GROUP_REQ",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11100f23",
+      "symbol": "CURRENT_POWER_POLICY",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11200308",
+      "symbol": "FUEL_DOOR_OPEN",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1120030a",
+      "symbol": "EV_CHARGE_PORT_OPEN",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1120030b",
+      "symbol": "EV_CHARGE_PORT_CONNECTED",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11200312",
+      "symbol": "BRAKE_FLUID_LEVEL_LOW",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11200320",
+      "symbol": "ENGINE_IDLE_AUTO_STOP_ENABLED",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11200340",
+      "symbol": "VEHICLE_HORN_ENGAGED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11200402",
+      "symbol": "PARKING_BRAKE_ON",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11200403",
+      "symbol": "PARKING_BRAKE_AUTO_APPLY",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11200405",
+      "symbol": "FUEL_LEVEL_LOW",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11200407",
+      "symbol": "NIGHT_MODE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1120040a",
+      "symbol": "ABS_ACTIVE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1120040b",
+      "symbol": "TRACTION_CONTROL_ACTIVE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1120040e",
+      "symbol": "ELECTRONIC_STABILITY_CONTROL_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11200604",
+      "symbol": "FUEL_CONSUMPTION_UNITS_DISTANCE_OVER_VOLUME",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11200a05",
+      "symbol": "VALET_MODE_ENABLED",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11200b44",
+      "symbol": "MIRROR_LOCK",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11200b45",
+      "symbol": "MIRROR_FOLD",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.11200be4",
+      "symbol": "STEERING_WHEEL_THEFT_LOCK_ENABLED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11200be5",
+      "symbol": "STEERING_WHEEL_LOCKED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11200be6",
+      "symbol": "STEERING_WHEEL_EASY_ACCESS_ENABLED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11200f05",
+      "symbol": "SUPPORT_CUSTOMIZE_VENDOR_PERMISSION",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11200f42",
+      "symbol": "EV_CHARGE_SWITCH",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11200f4a",
+      "symbol": "VEHICLE_IN_USE",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11201000",
+      "symbol": "AUTOMATIC_EMERGENCY_BRAKING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201002",
+      "symbol": "FORWARD_COLLISION_WARNING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201004",
+      "symbol": "BLIND_SPOT_WARNING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201006",
+      "symbol": "LANE_DEPARTURE_WARNING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201008",
+      "symbol": "LANE_KEEP_ASSIST_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1120100a",
+      "symbol": "LANE_CENTERING_ASSIST_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1120100d",
+      "symbol": "EMERGENCY_LANE_KEEP_ASSIST_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1120100f",
+      "symbol": "CRUISE_CONTROL_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201016",
+      "symbol": "HANDS_ON_DETECTION_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201019",
+      "symbol": "DRIVER_DROWSINESS_ATTENTION_SYSTEM_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1120101b",
+      "symbol": "DRIVER_DROWSINESS_ATTENTION_WARNING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1120101d",
+      "symbol": "DRIVER_DISTRACTION_SYSTEM_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1120101f",
+      "symbol": "DRIVER_DISTRACTION_WARNING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201021",
+      "symbol": "LOW_SPEED_COLLISION_WARNING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201023",
+      "symbol": "CROSS_TRAFFIC_MONITORING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11201025",
+      "symbol": "LOW_SPEED_AUTOMATIC_EMERGENCY_BRAKING_ENABLED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11400103",
+      "symbol": "INFO_MODEL_YEAR",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400108",
+      "symbol": "INFO_FUEL_DOOR_LOCATION",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400109",
+      "symbol": "INFO_EV_PORT_LOCATION",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400303",
+      "symbol": "ENGINE_OIL_LEVEL",
+      "decision": "selected",
+      "reason_code": "vehicle_status",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11400330",
+      "symbol": "IMPACT_DETECTED",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400400",
+      "symbol": "GEAR_SELECTION",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400401",
+      "symbol": "CURRENT_GEAR",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400408",
+      "symbol": "TURN_SIGNAL_STATE",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11400409",
+      "symbol": "IGNITION_STATE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1140040c",
+      "symbol": "EV_BRAKE_REGENERATION_LEVEL",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.1140040d",
+      "symbol": "EV_STOPPING_MODE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.1140040f",
+      "symbol": "ELECTRONIC_STABILITY_CONTROL_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11400410",
+      "symbol": "TURN_SIGNAL_LIGHT_STATE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400411",
+      "symbol": "TURN_SIGNAL_SWITCH",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.1140050d",
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1140050e",
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "decision": "selected",
+      "reason_code": "settings",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400600",
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "decision": "selected",
+      "reason_code": "settings",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400601",
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "decision": "selected",
+      "reason_code": "settings",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400602",
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "decision": "selected",
+      "reason_code": "settings",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400603",
+      "symbol": "EV_BATTERY_DISPLAY_UNITS",
+      "decision": "selected",
+      "reason_code": "settings",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.11400604",
+      "symbol": "VEHICLE_SPEED_DISPLAY_UNITS",
+      "decision": "excluded",
+      "reason_code": "quarantined_source_conflict"
+    },
+    {
+      "id": "aaos.property.11400605",
+      "symbol": "VEHICLE_SPEED_DISPLAY_UNITS",
+      "decision": "excluded",
+      "reason_code": "quarantined_source_conflict"
+    },
+    {
+      "id": "aaos.property.11400a02",
+      "symbol": "AP_POWER_BOOTUP_REASON",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11400a03",
+      "symbol": "DISPLAY_BRIGHTNESS",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11400b95",
+      "symbol": "SEAT_HEADREST_HEIGHT_POS",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11400be0",
+      "symbol": "STEERING_WHEEL_DEPTH_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11400be1",
+      "symbol": "STEERING_WHEEL_DEPTH_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11400be2",
+      "symbol": "STEERING_WHEEL_HEIGHT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11400be3",
+      "symbol": "STEERING_WHEEL_HEIGHT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11400c10",
+      "symbol": "LOCATION_CHARACTERIZATION",
+      "decision": "deferred",
+      "reason_code": "privacy_or_system_metadata"
+    },
+    {
+      "id": "aaos.property.11400e00",
+      "symbol": "HEADLIGHTS_STATE",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.11400e01",
+      "symbol": "HIGH_BEAM_LIGHTS_STATE",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.11400e02",
+      "symbol": "FOG_LIGHTS_STATE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400e03",
+      "symbol": "HAZARD_LIGHTS_STATE",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.11400e10",
+      "symbol": "HEADLIGHTS_SWITCH",
+      "decision": "deferred",
+      "reason_code": "exterior_light_safety_control"
+    },
+    {
+      "id": "aaos.property.11400e11",
+      "symbol": "HIGH_BEAM_LIGHTS_SWITCH",
+      "decision": "deferred",
+      "reason_code": "exterior_light_safety_control"
+    },
+    {
+      "id": "aaos.property.11400e12",
+      "symbol": "FOG_LIGHTS_SWITCH",
+      "decision": "deferred",
+      "reason_code": "exterior_light_safety_control"
+    },
+    {
+      "id": "aaos.property.11400e13",
+      "symbol": "HAZARD_LIGHTS_SWITCH",
+      "decision": "deferred",
+      "reason_code": "exterior_light_safety_control"
+    },
+    {
+      "id": "aaos.property.11400f01",
+      "symbol": "CABIN_LIGHTS_STATE",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.11400f02",
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.11400f0c",
+      "symbol": "STEERING_WHEEL_LIGHTS_STATE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11400f0d",
+      "symbol": "STEERING_WHEEL_LIGHTS_SWITCH",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.11400f34",
+      "symbol": "CLUSTER_SWITCH_UI",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11400f37",
+      "symbol": "CLUSTER_REQUEST_DISPLAY",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11400f39",
+      "symbol": "ELECTRONIC_TOLL_COLLECTION_CARD_TYPE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400f3a",
+      "symbol": "ELECTRONIC_TOLL_COLLECTION_CARD_STATUS",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400f3b",
+      "symbol": "FRONT_FOG_LIGHTS_STATE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400f3c",
+      "symbol": "FRONT_FOG_LIGHTS_SWITCH",
+      "decision": "deferred",
+      "reason_code": "exterior_light_safety_control"
+    },
+    {
+      "id": "aaos.property.11400f3d",
+      "symbol": "REAR_FOG_LIGHTS_STATE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400f3e",
+      "symbol": "REAR_FOG_LIGHTS_SWITCH",
+      "decision": "deferred",
+      "reason_code": "exterior_light_safety_control"
+    },
+    {
+      "id": "aaos.property.11400f41",
+      "symbol": "EV_CHARGE_STATE",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11400f43",
+      "symbol": "EV_CHARGE_TIME_REMAINING",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11400f44",
+      "symbol": "EV_REGENERATIVE_BRAKING_STATE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400f45",
+      "symbol": "TRAILER_PRESENT",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400f46",
+      "symbol": "VEHICLE_CURB_WEIGHT",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400f47",
+      "symbol": "GENERAL_SAFETY_REGULATION_COMPLIANCE_REQUIREMENT",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11400f49",
+      "symbol": "SHUTDOWN_REQUEST",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11400f4c",
+      "symbol": "VEHICLE_DRIVING_AUTOMATION_CURRENT_LEVEL",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11400f4f",
+      "symbol": "VEHICLE_DRIVING_AUTOMATION_TARGET_LEVEL",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401001",
+      "symbol": "AUTOMATIC_EMERGENCY_BRAKING_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401003",
+      "symbol": "FORWARD_COLLISION_WARNING_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401007",
+      "symbol": "LANE_DEPARTURE_WARNING_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401009",
+      "symbol": "LANE_KEEP_ASSIST_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1140100b",
+      "symbol": "LANE_CENTERING_ASSIST_COMMAND",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1140100c",
+      "symbol": "LANE_CENTERING_ASSIST_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1140100e",
+      "symbol": "EMERGENCY_LANE_KEEP_ASSIST_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401010",
+      "symbol": "CRUISE_CONTROL_TYPE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401011",
+      "symbol": "CRUISE_CONTROL_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401012",
+      "symbol": "CRUISE_CONTROL_COMMAND",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401014",
+      "symbol": "ADAPTIVE_CRUISE_CONTROL_TARGET_TIME_GAP",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401015",
+      "symbol": "ADAPTIVE_CRUISE_CONTROL_LEAD_VEHICLE_MEASURED_DISTANCE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401017",
+      "symbol": "HANDS_ON_DETECTION_DRIVER_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401018",
+      "symbol": "HANDS_ON_DETECTION_WARNING",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1140101a",
+      "symbol": "DRIVER_DROWSINESS_ATTENTION_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1140101c",
+      "symbol": "DRIVER_DROWSINESS_ATTENTION_WARNING",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.1140101e",
+      "symbol": "DRIVER_DISTRACTION_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401020",
+      "symbol": "DRIVER_DISTRACTION_WARNING",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401022",
+      "symbol": "LOW_SPEED_COLLISION_WARNING_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401024",
+      "symbol": "CROSS_TRAFFIC_MONITORING_WARNING_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11401026",
+      "symbol": "LOW_SPEED_AUTOMATIC_EMERGENCY_BRAKING_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11410105",
+      "symbol": "INFO_FUEL_TYPE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11410107",
+      "symbol": "INFO_EV_CONNECTOR_TYPE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1141010b",
+      "symbol": "INFO_EXTERIOR_DIMENSIONS",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1141010c",
+      "symbol": "INFO_MULTI_EV_PORT_LOCATIONS",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1141010e",
+      "symbol": "INFO_VEHICLE_SIZE_CLASS",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11410a00",
+      "symbol": "AP_POWER_STATE_REQ",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11410a01",
+      "symbol": "AP_POWER_STATE_REPORT",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11410a04",
+      "symbol": "PER_DISPLAY_BRIGHTNESS",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11410a10",
+      "symbol": "HW_KEY_INPUT",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11410a20",
+      "symbol": "HW_ROTARY_INPUT",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11410a30",
+      "symbol": "HW_CUSTOM_INPUT",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11410f10",
+      "symbol": "EVS_SERVICE_REQUEST",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11410f35",
+      "symbol": "CLUSTER_DISPLAY_STATE",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11410f48",
+      "symbol": "SUPPORTED_PROPERTY_IDS",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11410f4d",
+      "symbol": "CAMERA_SERVICE_CURRENT_STATE",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11410f4e",
+      "symbol": "PER_DISPLAY_MAX_BRIGHTNESS",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11500606",
+      "symbol": "ANDROID_EPOCH_TIME",
+      "decision": "deferred",
+      "reason_code": "privacy_or_system_metadata"
+    },
+    {
+      "id": "aaos.property.11500608",
+      "symbol": "EXTERNAL_CAR_TIME",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11500f31",
+      "symbol": "WATCHDOG_ALIVE",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11500f33",
+      "symbol": "VHAL_HEARTBEAT",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11510306",
+      "symbol": "WHEEL_TICK",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600104",
+      "symbol": "INFO_FUEL_CAPACITY",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600106",
+      "symbol": "INFO_EV_BATTERY_CAPACITY",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600204",
+      "symbol": "PERF_ODOMETER",
+      "decision": "selected",
+      "reason_code": "vehicle_status",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11600207",
+      "symbol": "PERF_VEHICLE_SPEED",
+      "decision": "selected",
+      "reason_code": "vehicle_status",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11600208",
+      "symbol": "PERF_VEHICLE_SPEED_DISPLAY",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600209",
+      "symbol": "PERF_STEERING_ANGLE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600210",
+      "symbol": "PERF_REAR_STEERING_ANGLE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600211",
+      "symbol": "INSTANTANEOUS_FUEL_ECONOMY",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600212",
+      "symbol": "INSTANTANEOUS_EV_EFFICIENCY",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600301",
+      "symbol": "ENGINE_COOLANT_TEMP",
+      "decision": "selected",
+      "reason_code": "vehicle_status",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11600304",
+      "symbol": "ENGINE_OIL_TEMP",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600305",
+      "symbol": "ENGINE_RPM",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600307",
+      "symbol": "FUEL_LEVEL",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11600308",
+      "symbol": "RANGE_REMAINING",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [
+        "write"
+      ],
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.11600309",
+      "symbol": "EV_BATTERY_LEVEL",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.1160030c",
+      "symbol": "EV_BATTERY_INSTANTANEOUS_CHARGE_RATE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1160030d",
+      "symbol": "EV_CURRENT_BATTERY_CAPACITY",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct energy measurement or status; no inferred percentage or combined computation."
+    },
+    {
+      "id": "aaos.property.1160030e",
+      "symbol": "EV_BATTERY_AVERAGE_TEMPERATURE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.1160030f",
+      "symbol": "ACCELERATOR_PEDAL_COMPRESSION_PERCENTAGE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600310",
+      "symbol": "BRAKE_PEDAL_COMPRESSION_PERCENTAGE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600703",
+      "symbol": "ENV_OUTSIDE_TEMPERATURE",
+      "decision": "selected",
+      "reason_code": "vehicle_status",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.11600f3f",
+      "symbol": "EV_CHARGE_CURRENT_DRAW_LIMIT",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11600f40",
+      "symbol": "EV_CHARGE_PERCENT_LIMIT",
+      "decision": "selected",
+      "reason_code": "energy",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Absolute EV charging threshold; no charging workflow."
+    },
+    {
+      "id": "aaos.property.11601013",
+      "symbol": "CRUISE_CONTROL_TARGET_SPEED",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.11610515",
+      "symbol": "HVAC_TEMPERATURE_VALUE_SUGGESTION",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.11700607",
+      "symbol": "STORAGE_ENCRYPTION_BINDING_SEED",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.11700f38",
+      "symbol": "CLUSTER_NAVIGATION_STATE",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11e00c00",
+      "symbol": "VEHICLE_MAP_SERVICE",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11e00d00",
+      "symbol": "OBD2_LIVE_FRAME",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11e00d01",
+      "symbol": "OBD2_FREEZE_FRAME",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11e00d02",
+      "symbol": "OBD2_FREEZE_FRAME_INFO",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11e00d03",
+      "symbol": "OBD2_FREEZE_FRAME_CLEAR",
+      "decision": "excluded",
+      "reason_code": "deprecated_source"
+    },
+    {
+      "id": "aaos.property.11e00f07",
+      "symbol": "INITIAL_USER_INFO",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11e00f08",
+      "symbol": "SWITCH_USER",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11e00f09",
+      "symbol": "CREATE_USER",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11e00f0a",
+      "symbol": "REMOVE_USER",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11e00f0b",
+      "symbol": "USER_IDENTIFICATION_ASSOCIATION",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11e00f32",
+      "symbol": "WATCHDOG_TERMINATED_PROCESS",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11e00f36",
+      "symbol": "CLUSTER_REPORT_STATE",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.11e00f4b",
+      "symbol": "CLUSTER_HEARTBEAT",
+      "decision": "deferred",
+      "reason_code": "permission_evidence_missing_or_internal"
+    },
+    {
+      "id": "aaos.property.13200504",
+      "symbol": "HVAC_DEFROSTER",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.13200514",
+      "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.13200bc4",
+      "symbol": "WINDOW_LOCK",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.13400bc0",
+      "symbol": "WINDOW_POS",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.13400bc1",
+      "symbol": "WINDOW_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.13400bc5",
+      "symbol": "WINDSHIELD_WIPERS_PERIOD",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.13400bc6",
+      "symbol": "WINDSHIELD_WIPERS_STATE",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct position, lock or wiper state query; motion and child-lock writes deferred."
+    },
+    {
+      "id": "aaos.property.13400bc7",
+      "symbol": "WINDSHIELD_WIPERS_SWITCH",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.14200b46",
+      "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.14200b47",
+      "symbol": "MIRROR_AUTO_TILT_ENABLED",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.1440050c",
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.14400b40",
+      "symbol": "MIRROR_Z_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.14400b41",
+      "symbol": "MIRROR_Z_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.14400b42",
+      "symbol": "MIRROR_Y_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.14400b43",
+      "symbol": "MIRROR_Y_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.14401005",
+      "symbol": "BLIND_SPOT_WARNING_STATE",
+      "decision": "deferred",
+      "reason_code": "driving_safety_or_perception_context"
+    },
+    {
+      "id": "aaos.property.15200505",
+      "symbol": "HVAC_AC_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200506",
+      "symbol": "HVAC_MAX_AC_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200507",
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200508",
+      "symbol": "HVAC_RECIRC_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200509",
+      "symbol": "HVAC_DUAL_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1520050a",
+      "symbol": "HVAC_AUTO_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200510",
+      "symbol": "HVAC_POWER_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200512",
+      "symbol": "HVAC_AUTO_RECIRC_ON",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15200a06",
+      "symbol": "HEAD_UP_DISPLAY_ENABLED",
+      "decision": "selected",
+      "reason_code": "settings",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Absolute display preference; profile supplies allowed values."
+    },
+    {
+      "id": "aaos.property.15200b82",
+      "symbol": "SEAT_BELT_BUCKLED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15200b9d",
+      "symbol": "SEAT_EASY_ACCESS_ENABLED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15200b9e",
+      "symbol": "SEAT_AIRBAG_ENABLED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15200ba6",
+      "symbol": "SEAT_BELT_PRETENSIONER_DEPLOYED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15200bf1",
+      "symbol": "GLOVE_BOX_LOCKED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.1540010a",
+      "symbol": "INFO_DRIVER_SEAT",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.15400500",
+      "symbol": "HVAC_FAN_SPEED",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15400501",
+      "symbol": "HVAC_FAN_DIRECTION",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.1540050b",
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "decision": "selected",
+      "reason_code": "seat_comfort",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct seat heating/cooling or ventilation level; profile supplies ranges."
+    },
+    {
+      "id": "aaos.property.1540050f",
+      "symbol": "HVAC_ACTUAL_FAN_SPEED_RPM",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.15400513",
+      "symbol": "HVAC_SEAT_VENTILATION",
+      "decision": "selected",
+      "reason_code": "seat_comfort",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct seat heating/cooling or ventilation level; profile supplies ranges."
+    },
+    {
+      "id": "aaos.property.15400b80",
+      "symbol": "SEAT_MEMORY_SELECT",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b81",
+      "symbol": "SEAT_MEMORY_SET",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b83",
+      "symbol": "SEAT_BELT_HEIGHT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b84",
+      "symbol": "SEAT_BELT_HEIGHT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b85",
+      "symbol": "SEAT_FORE_AFT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b86",
+      "symbol": "SEAT_FORE_AFT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b87",
+      "symbol": "SEAT_BACKREST_ANGLE_1_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b88",
+      "symbol": "SEAT_BACKREST_ANGLE_1_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b89",
+      "symbol": "SEAT_BACKREST_ANGLE_2_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b8a",
+      "symbol": "SEAT_BACKREST_ANGLE_2_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b8b",
+      "symbol": "SEAT_HEIGHT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b8c",
+      "symbol": "SEAT_HEIGHT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b8d",
+      "symbol": "SEAT_DEPTH_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b8e",
+      "symbol": "SEAT_DEPTH_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b8f",
+      "symbol": "SEAT_TILT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b90",
+      "symbol": "SEAT_TILT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b91",
+      "symbol": "SEAT_LUMBAR_FORE_AFT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b92",
+      "symbol": "SEAT_LUMBAR_FORE_AFT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b93",
+      "symbol": "SEAT_LUMBAR_SIDE_SUPPORT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b94",
+      "symbol": "SEAT_LUMBAR_SIDE_SUPPORT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b96",
+      "symbol": "SEAT_HEADREST_HEIGHT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b97",
+      "symbol": "SEAT_HEADREST_ANGLE_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b98",
+      "symbol": "SEAT_HEADREST_ANGLE_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b99",
+      "symbol": "SEAT_HEADREST_FORE_AFT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b9a",
+      "symbol": "SEAT_HEADREST_FORE_AFT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400b9b",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_STATE",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.15400b9c",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.15400b9f",
+      "symbol": "SEAT_CUSHION_SIDE_SUPPORT_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400ba0",
+      "symbol": "SEAT_CUSHION_SIDE_SUPPORT_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400ba1",
+      "symbol": "SEAT_LUMBAR_VERTICAL_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400ba2",
+      "symbol": "SEAT_LUMBAR_VERTICAL_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400ba3",
+      "symbol": "SEAT_WALK_IN_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400ba4",
+      "symbol": "SEAT_HEADREST_HEIGHT_POS_V2",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400ba5",
+      "symbol": "SEAT_AIRBAGS_DEPLOYED",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400bb0",
+      "symbol": "SEAT_OCCUPANCY",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400bf0",
+      "symbol": "GLOVE_BOX_DOOR_POS",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.15400f03",
+      "symbol": "READING_LIGHTS_STATE",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Reported interior/exterior light state, not external-light control."
+    },
+    {
+      "id": "aaos.property.15400f04",
+      "symbol": "READING_LIGHTS_SWITCH",
+      "decision": "selected",
+      "reason_code": "lighting",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct interior light switch setting; profile supplies supported values."
+    },
+    {
+      "id": "aaos.property.15410511",
+      "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct temperature or supported fan direction query."
+    },
+    {
+      "id": "aaos.property.15600502",
+      "symbol": "HVAC_TEMPERATURE_CURRENT",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct temperature or supported fan direction query."
+    },
+    {
+      "id": "aaos.property.15600503",
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "decision": "selected",
+      "reason_code": "climate",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute HVAC configuration; a single property operation expresses the target."
+    },
+    {
+      "id": "aaos.property.15e00a11",
+      "symbol": "HW_KEY_INPUT_V2",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.15e00a12",
+      "symbol": "HW_MOTION_INPUT",
+      "decision": "deferred",
+      "reason_code": "source_only_definition"
+    },
+    {
+      "id": "aaos.property.16200b02",
+      "symbol": "DOOR_LOCK",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read",
+        "write"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct absolute body setting; simulated parked profile only, not live motion or access authorization."
+    },
+    {
+      "id": "aaos.property.16200b03",
+      "symbol": "DOOR_CHILD_LOCK_ENABLED",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [
+        "write"
+      ],
+      "reason": "Direct position, lock or wiper state query; motion and child-lock writes deferred."
+    },
+    {
+      "id": "aaos.property.16400b00",
+      "symbol": "DOOR_POS",
+      "decision": "selected",
+      "reason_code": "body",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [
+        "write"
+      ],
+      "reason": "Direct position, lock or wiper state query; motion and child-lock writes deferred."
+    },
+    {
+      "id": "aaos.property.16400b01",
+      "symbol": "DOOR_MOVE",
+      "decision": "deferred",
+      "reason_code": "motion_safety_or_context_dependent"
+    },
+    {
+      "id": "aaos.property.17400313",
+      "symbol": "VEHICLE_PASSIVE_SUSPENSION_HEIGHT",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.17600309",
+      "symbol": "TIRE_PRESSURE",
+      "decision": "selected",
+      "reason_code": "vehicle_status",
+      "selected_operations": [
+        "read"
+      ],
+      "unselected_operations": [],
+      "reason": "Direct vehicle measurement or status, not diagnostic conclusions."
+    },
+    {
+      "id": "aaos.property.1760030a",
+      "symbol": "CRITICALLY_LOW_TIRE_PRESSURE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.17600311",
+      "symbol": "BRAKE_PAD_WEAR_PERCENTAGE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.18410c20",
+      "symbol": "ULTRASONICS_SENSOR_POSITION",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.18410c22",
+      "symbol": "ULTRASONICS_SENSOR_FIELD_OF_VIEW",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.18410c23",
+      "symbol": "ULTRASONICS_SENSOR_DETECTION_RANGE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.18410c24",
+      "symbol": "ULTRASONICS_SENSOR_SUPPORTED_RANGES",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.18410c25",
+      "symbol": "ULTRASONICS_SENSOR_MEASURED_DISTANCE",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    },
+    {
+      "id": "aaos.property.18610c21",
+      "symbol": "ULTRASONICS_SENSOR_ORIENTATION",
+      "decision": "deferred",
+      "reason_code": "outside_initial_task_coverage"
+    }
+  ]
+}

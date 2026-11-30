@@ -1,0 +1,36 @@
+{
+  "property_inventory": 281,
+  "selected_properties": 58,
+  "selected_operations": 91,
+  "operation_counts": {
+    "read": 58,
+    "write": 33
+  },
+  "domain_counts": {
+    "body": 15,
+    "climate": 32,
+    "energy": 10,
+    "lighting": 12,
+    "seat_comfort": 4,
+    "settings": 12,
+    "vehicle_status": 6
+  },
+  "property_disposition": {
+    "deferred": 208,
+    "excluded": 15,
+    "selected": 58
+  },
+  "excluded_deferred_reasons": {
+    "deprecated_source": 13,
+    "driving_safety_or_perception_context": 45,
+    "exterior_light_safety_control": 6,
+    "motion_safety_or_context_dependent": 61,
+    "outside_initial_task_coverage": 62,
+    "permission_evidence_missing_or_internal": 17,
+    "privacy_or_system_metadata": 3,
+    "quarantined_source_conflict": 2,
+    "source_only_definition": 14
+  },
+  "audio_extension_candidates": 4,
+  "flagged_property_count": 8
+}
