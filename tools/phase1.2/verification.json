@@ -1,0 +1,9 @@
+{
+  "method": "in-session execution of committed buildSchemas and validateCall; same exercise function included in test file",
+  "regeneration": "all eight generated files identical by JSON content",
+  "positive_examples": 150,
+  "negative_examples": 663,
+  "assertions": 1021,
+  "regression_cases": "all passed",
+  "standalone_cli": "pending"
+}

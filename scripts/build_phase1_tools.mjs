@@ -114,6 +114,18 @@ export function validateCall(tools,name,args){
  }
  return true;
 }
+export function resolveCall(output,name,args,validateCall){
+ if(!validateCall(output.tools,name,args))throw Error("invalid or unavailable call");
+ const b=output.bindings[name];if(!b||b.execution!=="simulation_only")throw Error("invalid simulation binding");
+ const area=Object.hasOwn(args,"area")?args.area:"GLOBAL";
+ if(!Object.hasOwn(b.area_ids,area))throw Error("unknown area binding");
+ const result={operation:b.operation,property_id:b.numeric_property_id,area_id:b.area_ids[area],execution:"simulation_only"};
+ if(b.operation==="write"){
+  if(b.enum_value_map&&!Object.hasOwn(b.enum_value_map,args.value))throw Error("unknown enum binding");
+  result.value=b.enum_value_map?b.enum_value_map[args.value]:args.value;
+ }
+ return result;
+}
 const root=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const dir=resolve(root,"tools/phase1.2");
 const read=p=>JSON.parse(readFileSync(p,"utf8"));
