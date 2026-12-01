@@ -101,3 +101,7 @@ The target is no longer an ADAS-only vehicle. See [research target](docs/researc
 ## Phase 1.3 benchmark design
 
 [Benchmark contract](benchmarks/phase1.3/README.md): 99 tools in 29 semantic families, 69 seen / 11 dev-unseen / 19 test-unseen, separate source-only and expanded tracks. 284 bilingual pilot cases (130 families) cover all tools and controlled refusal/availability cases. Strict evaluator and candidate-list generator are included. Run `node scripts/phase1_benchmark.mjs --verify`, `node scripts/verify_phase1_pilot.mjs`, and `node scripts/evaluate_phase1.mjs self-test`. No model results or training dataset yet. Phase 1.4 is baseline model evaluation.
+
+## Phase 1.4 — pretrained baseline
+
+The owner selected Qwen3.5-0.8B as the primary model before benchmark inference. [Protocol and reference runner instructions](benchmarks/phase1.4/README.md). [Runner](scripts/run_phase1_qwen35.py) supports synthetic smoke and dev evaluation only. Source authored; local self-test, CUDA BF16 smoke and actual dev results pending. Existing Phase 1.3 benchmark and scorer are unchanged.
