@@ -1,0 +1,32 @@
+{"request_id":"train-20261201-000001","utterance":"지금 실내등이 켜져 있는지 알려줘."}
+{"request_id":"train-20261201-000002","utterance":"차 안에 불이 지금 켜져 있나 좀 봐줄래?"}
+{"request_id":"train-20261201-000003","utterance":"실내등 지금 켜져 있어?"}
+{"request_id":"train-20261201-000004","utterance":"차 안이 밝을지 궁금한데, 지금 실내등이 켜져 있는지 알고 싶어."}
+{"request_id":"train-20261201-000005","utterance":"Tell me whether the cabin lights are currently on."}
+{"request_id":"train-20261201-000006","utterance":"Could you check if the interior lights are lit right now?"}
+{"request_id":"train-20261201-000007","utterance":"Cabin lights on or off?"}
+{"request_id":"train-20261201-000008","utterance":"I want to know if the cabin is lit. Are the interior lights actually on right now?"}
+{"request_id":"train-20261201-000009","utterance":"실내등 스위치가 현재 어떤 모드로 설정돼 있는지 알려줘."}
+{"request_id":"train-20261201-000010","utterance":"실내등 스위치 지금 자동 모드인지 다른 모드인지 좀 확인해 줄래?"}
+{"request_id":"train-20261201-000011","utterance":"실내등 스위치 설정이 뭐야?"}
+{"request_id":"train-20261201-000012","utterance":"문을 열면 실내등이 어떻게 작동할지 궁금한데, 실내등 스위치가 지금 무슨 모드야?"}
+{"request_id":"train-20261201-000013","utterance":"Tell me the current setting of the interior light switch."}
+{"request_id":"train-20261201-000014","utterance":"Can you check what mode the cabin light switch is set to?"}
+{"request_id":"train-20261201-000015","utterance":"Interior light switch mode?"}
+{"request_id":"train-20261201-000016","utterance":"I’m wondering if the cabin lights are set to come on automatically. What mode is the switch in?"}
+{"request_id":"train-20261201-000017","utterance":"현재 차량의 거리 표시 단위가 무엇인지 알려줘."}
+{"request_id":"train-20261201-000018","utterance":"우리 차에서 거리를 지금 무슨 단위로 표시하는지 좀 알려줄래?"}
+{"request_id":"train-20261201-000019","utterance":"거리 표시 단위가 뭐야?"}
+{"request_id":"train-20261201-000020","utterance":"표시된 거리 숫자를 제대로 읽고 싶은데, 지금 거리 단위 설정이 어떻게 돼 있어?"}
+{"request_id":"train-20261201-000021","utterance":"Tell me which unit the vehicle is set to display distances in."}
+{"request_id":"train-20261201-000022","utterance":"Are we set up to display distances in miles or kilometers?"}
+{"request_id":"train-20261201-000023","utterance":"Distance display unit?"}
+{"request_id":"train-20261201-000024","utterance":"I want to make sure I’m reading the distance correctly. What unit is the display set to use?"}
+{"request_id":"train-20261201-000025","utterance":"오른쪽 뒷문 어린이 보호 잠금 기능이 켜져 있는지 알려줘."}
+{"request_id":"train-20261201-000026","utterance":"왼쪽 뒷문에 차일드락이 걸려 있는지 좀 확인해 줄래?"}
+{"request_id":"train-20261201-000027","utterance":"왼쪽 뒷문 차일드락 상태는?"}
+{"request_id":"train-20261201-000028","utterance":"아이들 안전이 신경 쓰이는데, 오른쪽 뒷문 차일드락이 설정돼 있는지 알고 싶어."}
+{"request_id":"train-20261201-000029","utterance":"Tell me whether the right rear door child lock is engaged."}
+{"request_id":"train-20261201-000030","utterance":"Could you check if the child lock on the left rear door is on?"}
+{"request_id":"train-20261201-000031","utterance":"Right rear door child lock on?"}
+{"request_id":"train-20261201-000032","utterance":"For the kids’ safety, I’d like to know whether the left rear door has its child lock engaged."}
