@@ -105,3 +105,7 @@ The target is no longer an ADAS-only vehicle. See [research target](docs/researc
 ## Phase 1.4 — pretrained baseline
 
 The owner selected Qwen3.5-0.8B as the primary model before benchmark inference. [Protocol and reference runner instructions](benchmarks/phase1.4/README.md). [Runner](scripts/run_phase1_qwen35.py) supports synthetic smoke and dev evaluation only. Source authored; local self-test, CUDA BF16 smoke and actual dev results pending. Existing Phase 1.3 benchmark and scorer are unchanged.
+
+## Research dashboard
+
+[Automotive Agent Lab](web/README.md) is a private local static dashboard for source selection, registry, profile schemas, planned data generation and aggregate pilot analytics. Build with `node web/build.mjs` and open `web/dist/index.html`. SFT data and measured model results are not yet present. Do not publish the dashboard or feed it into SFT/teacher prompts.

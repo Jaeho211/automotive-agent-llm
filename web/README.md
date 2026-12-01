@@ -1,0 +1,40 @@
+# Automotive Agent Lab — local research dashboard
+
+The project owner requested a web page showing how training data is composed. This initial dashboard reads actual checked-in registry, property review, capability schemas and pilot aggregate summary. There is no SFT corpus or measured model report in the repository at this revision. The training generation flow is explicitly planned, not completed.
+
+## Run
+
+From the repository root, with Node.js 20+:
+
+```sh
+node web/build.mjs
+# Open web/dist/index.html directly in a browser.
+# Or, for local HTTP only:
+python3 -m http.server 8080 --bind 127.0.0.1 --directory web/dist
+```
+
+Then open http://127.0.0.1:8080/ if using the server. No npm install, external assets, backend, or network service is required. The output is one self-contained HTML file and is gitignored. Rebuild after research artifacts change. The dashboard is private/local; do not upload to public GitHub Pages or share the output externally. Full registry schemas, including held-out definitions, are visible to research reviewers; **never use this dashboard or its build output as teacher/SFT input**.
+
+## Views
+
+- Overview: selected track, tool holdout and capability profiles.
+- API Catalog: 281 actual reviewed AAOS properties, decisions, selected operation details and pinned catalog revision. This is not the entire upstream catalog.
+- Tool Registry: all actual 99 tools, source/derived distinction, group, split, available profiles and exact profile schemas.
+- Data Pipeline: proposed label-first generation and one clearly marked illustrative sample using an actual seen tool schema.
+- Dataset Explorer: local JSONL preview with language, tool, domain, type, profile and search; inspect label and schema. No generated SFT samples committed yet.
+- Dataset Analytics: aggregate-only pilot statistics and imported training preview counts, target coverage and repeated normalized utterance count.
+- Evaluation: baseline protocol and explicit not-measured status.
+
+## Local training preview adapter
+
+Import only independently generated training JSONL, never evaluator exports or held-out benchmark cases. Expected fields: id (unique string), optional family_id, utterance, language (ko/en), profile, tool_calls (zero or one canonical call with name and arguments). Example:
+
+```json
+{"id":"example-001","family_id":"example-family","utterance":"운전석 온도를 23도로 맞춰줘.","language":"ko","profile":"synthetic_phev_v1","tool_calls":[{"name":"set_hvac_temperature_set","arguments":{"area":"ROW_1_LEFT","value":23}}]}
+```
+
+This is an illustrative adapter, not an existing SFT dataset schema. Import is limited to 25 MiB; file data stays in browser memory, not sent or persisted. The preview validates shape, ID uniqueness, seen positive target and profile availability only. It is not a training validation gate: duplicate JSON keys, argument constraints, actual candidate lists, teacher provenance and semantic/evaluation leakage need independent validation by the future generator. The web build does not read pilot-cases.jsonl, pilot-families.json, raw generations, reports with detail, or any evaluation utterance/label. Pilot summary is aggregate only. No automatic access to local SFT files.
+
+## Implementation
+
+Dependency-free static HTML/CSS/JavaScript, with a Node.js generator. This is a deliberate simpler alternative to React/Vite for the first local artifact; no API server or deployment. The generator joins registry and split rows, checks profile availability and aggregate counts, and embeds only allowed fields. No public deployment or physical vehicle operation is configured. Data extraction was exercised in-session against actual repository JSON; local Node build, browser rendering and end-to-end interaction have not been executed here.
