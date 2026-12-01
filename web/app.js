@@ -26,7 +26,7 @@ root.append(trackSelector(),add(el("div","cards"),card("Tool registry",t.total,"
 const a=panel("Tool schema holdout");a.append(stack({seen:t.partitions.seen,dev_unseen:t.partitions.dev_unseen,test_unseen:t.partitions.test_unseen}),el("p","muted","Dev/Test unseen schema는 primary SFT에서 제외합니다."));
 const b=panel("Vehicle capability profiles");b.append(bars(t.profiles),el("small","","프로필 전체 가용 Tool 수 · split 적용 전"));
 root.append(add(el("div","grid"),a,b));
-const p=panel("현재 연구 상태");p.append(table(["Milestone","상태"],[["1.1 API selection","Artifact available"],["1.2 Registry + AD extension","Artifact available"],["1.3 Pilot benchmark","Artifact available"],["1.4 Qwen3.5 baseline","Runner authored · results unavailable"],["1.5 SFT dataset","Not generated"],["1.6 SFT","Not started"]]));root.append(p,notice("이 페이지는 연구 artifact 탐색용입니다. 모든 차량 기능은 시뮬레이션 요청이며 실제 차량 제어·실행은 수행하지 않습니다."))}
+const p=panel("현재 연구 상태");p.append(table(["Milestone","상태"],[["1.1 API selection","Artifact available"],["1.2 Registry + AD extension","Artifact available"],["1.3 Pilot benchmark","Artifact available"],["1.4 Qwen3.5 baseline","Runner authored · results unavailable"],["1.5 SFT dataset","Specification defined · not generated"],["1.6 SFT","Not started"]]));root.append(p,notice("이 페이지는 연구 artifact 탐색용입니다. 모든 차량 기능은 시뮬레이션 요청이며 실제 차량 제어·실행은 수행하지 않습니다."))}
 function api(){title("SOURCE / API CATALOG","API Catalog","AAOS 원본 카탈로그의 Phase 1.1 선별 결과와 Tool 연결을 탐색합니다. AD 확장 출처는 Tool Registry에서 확인합니다.");
 const s=data.apiSummary;root.append(add(el("div","cards"),card("Properties",s.inventory,"원본 리뷰 범위"),card("Selected",s.dispositions.selected,"distinct properties"),card("Operations",s.operations,"Read + Write")));
 const a=panel("Selection disposition");a.append(bars(s.dispositions));const b=panel("Selected operations by domain");b.append(bars(s.domains));root.append(add(el("div","grid"),a,b));
@@ -40,12 +40,17 @@ function show(t){state.selectedTool=t.name;const profileIds=Object.keys(t.schema
 function draw(){const rows=data.tools.filter(t=>(state.track==="expanded"||t.kind==="source_backed")&&(partition==="all"||t.partition===partition)&&(domain==="all"||t.domain===domain)&&(profile==="all"||Object.hasOwn(t.schemas,profile))&&[t.name,t.symbol,t.description,t.source,t.group].join(" ").toLowerCase().includes(q));status.textContent=rows.length+" tools · profile availability is not split-filtered";list.replaceChildren(table(["Tool","Domain","Split","Profiles"],rows.map(t=>[btn(t.name,()=>show(t),"table-link"),t.domain,badge(t.partition,t.partition),Object.keys(t.schemas).length])));detail.replaceChildren();if(state.selectedTool&&rows.some(t=>t.name===state.selectedTool))show(toolsByName.get(state.selectedTool))}
 toolbar.append(trackSelector(),search("Tool / API / group",v=>{q=v;state.selectedTool=null;draw()}),field("Domain",[["all","All"],...domains],v=>{domain=v;state.selectedTool=null;draw()},"all")[0],field("Partition",[["all","All"],"seen","dev_unseen","test_unseen"],v=>{partition=v;state.selectedTool=null;draw()},"all")[0],field("Profile",[["all","All"],...data.profiles],v=>{profile=v;state.selectedTool=null;draw()},"all")[0]);p.append(toolbar,status,list,detail);root.append(p);draw()}
 function pipeline(){title("METHOD / LABEL-FIRST","Data Pipeline","현재 완료된 schema 및 benchmark와 향후 SFT 생성 계획을 구분합니다.");
+const spec=data.training.specification;
+const cfg=panel("Phase 1.5.1 · Dataset specification");
+cfg.append(table(["항목","정책"],[["Language","한국어 50% / English 50%"],["Positive styles",spec.positive_styles.join(" · ")],["Positive distribution","Uniform per seen tool / language / style"],["Teacher","ChatGPT chat UI · manual batch"],["ASR noise","Separate experiment"],["No-call ratio","20% · proposed"]]));
+cfg.append(table(["Tier","Positive","No-call","Total","Per language"],spec.tiers.map(t=>[t.id,t.positive,t.no_call,t.total,t.per_language])),el("small","","계획 수량이며 실제 생성된 데이터가 아닙니다. 생성 후 검증 결과와 분리해 표시합니다."));
+root.append(cfg);
 const p=panel("Label-first generation design · Phase 1.5 예정"),steps=el("div","steps");[
 ["API evidence","Pinned source catalog → property / operation review (완료)"],
 ["Tool schema","API와 1:1 중심, profile별 area / enum / range 제약 (완료)"],
 ["Train scope","Seen tool family만 선택; held-out schema는 distractor에도 노출 금지 (정책 정의)"],
 ["Intent & arguments","유효한 schema에서 정답 label을 먼저 만들고 profile별 제약 검증 (예정)"],
-["Utterance generation","Label을 조건으로 한국어·영어 발화와 독립 paraphrase family 생성 (예정)"],
+["Utterance generation","Seen-only label packet → ChatGPT 채팅창에서 발화만 생성 · ID 기반 결합 (예정)"],
 ["No-call generation","Unavailable / unsupported / clarification / OOS / multi-call 구분 (예정)"],
 ["Quality gate","Schema, label, family, exact/semantic leakage, 사람 검수 (예정)"],
 ["SFT serialization","SIP input + canonical tool_calls output; 학습 데이터와 evaluation 분리 (예정)"]].forEach(([a,b],i)=>steps.append(add(el("div","step"),el("div","step-no",i+1),add(el("div"),el("h3","",a),el("p","muted",b)))));p.append(steps);root.append(p,notice("학습 데이터 생성 방식은 계획이며 아직 생성/검증된 SFT corpus가 아닙니다."));

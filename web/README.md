@@ -42,3 +42,5 @@ Dependency-free static HTML/CSS/JavaScript, with a Node.js generator. This is a 
 ## GitHub Pages
 
 In Settings → Pages → Build and deployment, select **GitHub Actions** as the source. Run the **Deploy research dashboard** workflow from Actions (main), or push a commit to main. The workflow builds and checks the static artifact and publishes only `web/dist`. Expected project URL: https://jaeho211.github.io/automotive-agent-llm/ . Deployment success must be confirmed in Actions. Do not upload confidential training records to the public repository. The dashboard is not a source for teacher prompts or training data; it includes held-out tool definitions.
+
+Phase 1.5.1 Data Pipeline now shows the owner-approved dataset composition and proposed tier counts derived from the seen-tool count and training policy. No samples are embedded. See ../training/phase1.5/README.md for the generation and validation specification.

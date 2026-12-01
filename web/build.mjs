@@ -43,7 +43,16 @@ export function makeData(read) {
   const api=review.records.map(r=>({id:r.id,symbol:r.symbol,decision:r.decision,reason_code:r.reason_code,operations:operationBySymbol.get(r.symbol)||[]}));
   const dispositions=count(api,"decision");
   for(const [k,v] of Object.entries(review.summary.property_disposition))assert(dispositions[k]===v,"disposition mismatch");
-  const result={version:1,tools:rows,groups:new Set(rows.map(r=>r.group)).size,profiles:Object.keys(profileMap),tracks,api,apiSummary:{inventory:api.length,dispositions,operations:ops.operations.length,operationCounts:count(ops.operations,"operation"),domains:count(ops.operations,"domain")},catalog:{repository:lock.repository,tag:lock.tag,commit:lock.commit},pilot:{families:pilot.semantic_families,coverage:pilot.positive_tool_coverage},training:{status:"not_generated",samples:[]},evaluation:{status:"not_measured"}};
+  const spec=read("training/phase1.5/policy.json");
+  assert(spec.track==="expanded"&&spec.language_weights.ko===0.5&&spec.language_weights.en===0.5,"training language policy");
+  const tiers=spec.tiers.map(t=>{
+    const positive=tracks.expanded.partitions.seen*2*spec.positive_styles.length*t.slots_per_tool_language_style;
+    const total=Math.round(positive/(1-spec.no_call_fraction));
+    assert(total%2===0&&Math.abs((total-positive)/total-spec.no_call_fraction)<1e-9,"training tier balance");
+    return {id:t.id,positive,no_call:total-positive,total,per_language:total/2};
+  });
+  const trainingSpec={positive_styles:spec.positive_styles,tiers};
+  const result={version:1,tools:rows,groups:new Set(rows.map(r=>r.group)).size,profiles:Object.keys(profileMap),tracks,api,apiSummary:{inventory:api.length,dispositions,operations:ops.operations.length,operationCounts:count(ops.operations,"operation"),domains:count(ops.operations,"domain")},catalog:{repository:lock.repository,tag:lock.tag,commit:lock.commit},pilot:{families:pilot.semantic_families,coverage:pilot.positive_tool_coverage},training:{status:"not_generated",samples:[],specification:trainingSpec},evaluation:{status:"not_measured"}};
   assert(result.groups===split.summary.groups,"group mismatch");
   return result;
 }

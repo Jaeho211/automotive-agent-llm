@@ -109,3 +109,7 @@ The owner selected Qwen3.5-0.8B as the primary model before benchmark inference.
 ## Research dashboard
 
 [Automotive Agent Lab](web/README.md) is a static dashboard for source selection, registry, profile schemas, planned data generation and aggregate pilot analytics. Build with `node web/build.mjs` and open `web/dist/index.html`. SFT data and measured model results are not yet present. The GitHub Pages workflow publishes only the generated static dashboard: https://jaeho211.github.io/automotive-agent-llm/ (once Pages is enabled). Never feed dashboard content into SFT/teacher prompts. The public repository itself contains the existing pilot cases and labels; treat that pilot as publicly exposed and reserve a new private holdout for final evaluation.
+
+## Phase 1.5.1 — SFT dataset specification
+
+[Dataset specification](training/phase1.5/README.md), [machine-readable policy](training/phase1.5/policy.json), and [ChatGPT UI teacher template](training/phase1.5/teacher-prompt.md). Owner selected 50:50 Korean/English, four natural speech styles, uniform seen-tool positives and manual ChatGPT teacher. Proposed pilot/main sizes are 2,070/8,280 (20% no-call). Specification only; no samples or teacher batches generated. Phase 1.5.2 implements label-first planner; GPU baseline remains pending.

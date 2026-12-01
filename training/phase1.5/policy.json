@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "status": "specified_not_generated",
+  "track": "expanded",
+  "student": "Qwen/Qwen3.5-0.8B",
+  "teacher": {
+    "interface": "ChatGPT chat UI",
+    "mode": "manual_batches",
+    "output_fields": [
+      "request_id",
+      "utterance"
+    ],
+    "batch_size_suggested": 32
+  },
+  "language_weights": {
+    "ko": 0.5,
+    "en": 0.5
+  },
+  "positive_styles": [
+    "direct",
+    "conversational",
+    "short",
+    "indirect"
+  ],
+  "positive_distribution": "uniform_per_seen_tool_language_style",
+  "asr_noise": "separate_experiment",
+  "no_call_fraction": 0.2,
+  "no_call_categories": [
+    "unavailable_tool",
+    "unsupported_argument",
+    "needs_clarification",
+    "out_of_scope",
+    "multi_call_out_of_scope"
+  ],
+  "tiers": [
+    {
+      "id": "pilot",
+      "slots_per_tool_language_style": 3
+    },
+    {
+      "id": "main",
+      "slots_per_tool_language_style": 12
+    }
+  ],
+  "candidate_policy": "seen_only_profile_available_full_list",
+  "holdout": "new_private_final_evaluation_required"
+}

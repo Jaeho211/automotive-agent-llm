@@ -26,3 +26,7 @@ Before completing a milestone, inspect actual source, validate all references an
 ## Current milestone
 
 Phase 1.3 freezes the initial 99-tool benchmark in benchmarks/phase1.3. Respect the 29 grouped families and strict schema holdout: seen 69, dev-unseen 11, test-unseen 19; source-only 95. Never train on or prompt teachers with evaluation utterances/labels, or expose held-out schemas during primary SFT. Use dev for tuning; test only for locked evaluation. Keep derived-exclusive cases separate in source-only comparisons. The bilingual pilot is not a final independently reviewed benchmark. Phase 1.4 evaluates pretrained models before training. No live execution, planner/safety claim, or test-set optimization.
+
+## Phase 1.5.1 specification
+
+Follow training/phase1.5/policy.json and README.md. Owner choices: ko/en 50:50, direct/conversational/short/indirect, uniform seen positives, ChatGPT UI manual teacher. Only training-only packets may be sent to a fresh teacher chat; never provide full registry or public dashboard. Pilot/main counts and negative ratio are provisional. Public pilot is exposed; reserve independent private final evaluation. No training corpus or teacher batch exists yet.
