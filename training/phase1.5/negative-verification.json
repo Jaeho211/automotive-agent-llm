@@ -45,20 +45,20 @@
   },
   "validated": {
     "status": "structural_pass_only",
-    "rows": 1088,
-    "positive": 872,
-    "negative": 216,
+    "rows": 1216,
+    "positive": 976,
+    "negative": 240,
     "by_language": {
-      "ko": 544,
-      "en": 544
+      "ko": 608,
+      "en": 608
     },
     "by_category": {
-      "positive": 872,
-      "unavailable_tool": 44,
-      "unsupported_argument": 44,
-      "needs_clarification": 44,
-      "out_of_scope": 42,
-      "multi_call_out_of_scope": 42
+      "positive": 976,
+      "unavailable_tool": 48,
+      "unsupported_argument": 48,
+      "needs_clarification": 48,
+      "out_of_scope": 48,
+      "multi_call_out_of_scope": 48
     },
     "final_accepted": 0,
     "semantic_review": "separate_required",

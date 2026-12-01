@@ -1,0 +1,1481 @@
+{
+  "batch_id": "positive-0010",
+  "records": [
+    {
+      "request_id": "train-20261201-000859",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Seat footwell light switch setting, not actual illumination state.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000860",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Seat footwell light switch setting, not actual illumination state.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000865",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000866",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000867",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000868",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000871",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000872",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Window child lock for the specified window; true locked, false unlocked; not door lock.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000873",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000874",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000875",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000876",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000877",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000878",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000879",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000880",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000881",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000882",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000883",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000884",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000885",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000886",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000887",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000888",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Reported windshield wiper state; not the wiper switch or a motion command.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000889",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "SET_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "가람 광장",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000890",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "가람 광장",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "새봄 공원",
+            "푸른별 문화관"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000892",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "새봄 공원",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "푸른별 문화관",
+            "솔빛 도서관"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000893",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "SET_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "Willow Park",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "Cedar Library",
+            "Silverleaf Museum"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000894",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "Maple Plaza",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000895",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "Silverleaf Museum",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "Willow Park"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000896",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "Cedar Library",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "Silverleaf Museum",
+            "Willow Park"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000897",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 30,
+            "y": 40
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000898",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 10,
+            "y": 20
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 50,
+              "y": 60
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000899",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 30,
+            "y": 40
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 50,
+              "y": 60
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000900",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 50,
+            "y": 60
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 30,
+              "y": 40
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000901",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 30,
+            "y": 40
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 50,
+              "y": 60
+            },
+            {
+              "x": 10,
+              "y": 20
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000902",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 50,
+            "y": 60
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 10,
+              "y": 20
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000903",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 10,
+            "y": 20
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 30,
+              "y": 40
+            },
+            {
+              "x": 50,
+              "y": 60
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000904",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 50,
+            "y": 60
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000905",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "PULL_OVER",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000907",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_LEFT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000908",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_RIGHT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000909",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "FOLLOW",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000910",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_RIGHT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000911",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "PULL_OVER",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000912",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_LEFT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000913",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000914",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000915",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "RESUME_EXISTING_TRIP",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000916",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000917",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000918",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000919",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "RESUME_EXISTING_TRIP",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000920",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000921",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "AUTOMATIC",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000922",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "OFF",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000923",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "AUTOMATIC",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000924",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "ON",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000925",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "AUTOMATIC",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000926",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "ON",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000927",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "OFF",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000929",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000930",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "MILE",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000931",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000932",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000933",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "MILE",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000934",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000935",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "MILE",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000936",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000937",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000938",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000939",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000940",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000941",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000942",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000943",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000944",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000945",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000946",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000947",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000948",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000949",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000950",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000951",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000952",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000953",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 60,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000954",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 100,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000955",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 80,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000956",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 90,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000957",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 80,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000958",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 90,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000959",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 50,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000960",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 100,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000961",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Head-up display for the specified seat; true enabled, false disabled."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000962",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Head-up display for the specified seat; true enabled, false disabled."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000963",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Head-up display for the specified seat; true enabled, false disabled."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000964",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Head-up display for the specified seat; true enabled, false disabled."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000965",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Head-up display for the specified seat; true enabled, false disabled."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000966",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Head-up display for the specified seat; true enabled, false disabled."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000967",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Head-up display for the specified seat; true enabled, false disabled."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000968",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Head-up display for the specified seat; true enabled, false disabled."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000973",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Air conditioning compressor setting; true on, false off."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000974",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Air conditioning compressor setting; true on, false off."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000975",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Air conditioning compressor setting; true on, false off."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{"request_id":"train-20261201-000859","utterance":"조수석 발밑등 스위치 모드가 뭐야?"}
+{"request_id":"train-20261201-000860","utterance":"왼쪽 뒷자리 발밑등이 왜 이렇게 동작하는지 보고 싶어. 그쪽 조명 스위치가 어떤 모드로 설정돼 있어?"}
+{"request_id":"train-20261201-000865","utterance":"오른쪽 뒷창문의 어린이 보호 잠금 상태를 확인해 줘."}
+{"request_id":"train-20261201-000866","utterance":"왼쪽 뒷창문 버튼이 차일드락으로 잠겨 있나 알려 줄래?"}
+{"request_id":"train-20261201-000867","utterance":"왼쪽 뒷창문 조작 잠금 상태는?"}
+{"request_id":"train-20261201-000868","utterance":"오른쪽 뒤에 아이가 타 있어서 확인하려는데 그쪽 창문 차일드락이 걸려 있어?"}
+{"request_id":"train-20261201-000871","utterance":"Left rear window child lock engaged?"}
+{"request_id":"train-20261201-000872","utterance":"I want to prevent accidental operation of the right rear window; is its child lock currently engaged?"}
+{"request_id":"train-20261201-000873","utterance":"조수석 창문이 현재 얼마나 열려 있는지 알려 줘."}
+{"request_id":"train-20261201-000874","utterance":"오른쪽 뒷창문이 어느 정도 내려가 있는지 확인해 줄래?"}
+{"request_id":"train-20261201-000875","utterance":"운전석 창문 얼마나 열렸어?"}
+{"request_id":"train-20261201-000876","utterance":"왼쪽 뒤에서 바람이 들어오는데 그쪽 창문이 얼마나 내려가 있어?"}
+{"request_id":"train-20261201-000877","utterance":"Report how far the right rear window is open."}
+{"request_id":"train-20261201-000878","utterance":"Could you tell me the current opening position of the driver's window?"}
+{"request_id":"train-20261201-000879","utterance":"Left rear window opening position?"}
+{"request_id":"train-20261201-000880","utterance":"I'm feeling a draft by the front passenger seat; how far down is that window?"}
+{"request_id":"train-20261201-000881","utterance":"앞유리 와이퍼의 현재 작동 상태를 확인해 줘."}
+{"request_id":"train-20261201-000882","utterance":"뒤쪽 와이퍼가 지금 작동하는지 봐 줄래?"}
+{"request_id":"train-20261201-000883","utterance":"앞유리 와이퍼 상태가 어때?"}
+{"request_id":"train-20261201-000884","utterance":"뒤쪽 유리에 빗물이 많이 보이는데 뒷유리 와이퍼가 지금 작동 중이야?"}
+{"request_id":"train-20261201-000885","utterance":"Report the current state of the front windshield wipers."}
+{"request_id":"train-20261201-000886","utterance":"Can you tell me whether the rear windshield wiper is currently operating?"}
+{"request_id":"train-20261201-000887","utterance":"Front wipers operating?"}
+{"request_id":"train-20261201-000888","utterance":"There's water all over the rear glass; can you check the actual state of the rear wiper?"}
+{"request_id":"train-20261201-000889","utterance":"새 목적지를 가람 광장으로 설정해 줘."}
+{"request_id":"train-20261201-000890","utterance":"목적지를 가람 광장으로 바꾸고 새봄 공원과 푸른별 문화관 순서로 경유해 줄래?"}
+{"request_id":"train-20261201-000892","utterance":"일정이 바뀌었어. 푸른별 문화관, 솔빛 도서관 순서로 들렀다가 새봄 공원으로 가도록 목적지를 변경해 줘."}
+{"request_id":"train-20261201-000893","utterance":"Set a new destination at Willow Park via Cedar Library and then Silverleaf Museum."}
+{"request_id":"train-20261201-000894","utterance":"Could you change our current destination to Maple Plaza?"}
+{"request_id":"train-20261201-000895","utterance":"Change destination to Silverleaf Museum via Willow Park."}
+{"request_id":"train-20261201-000896","utterance":"I've changed my plans; make Cedar Library the new destination, passing through Silverleaf Museum and then Willow Park."}
+{"request_id":"train-20261201-000897","utterance":"엑스 30 와이 40 지점을 종점으로 새 경로를 잡아 줘."}
+{"request_id":"train-20261201-000898","utterance":"엑스 50 와이 60을 경유해서 엑스 10 와이 20으로 가는 새 경로를 요청해 줄래?"}
+{"request_id":"train-20261201-000899","utterance":"새 경로 종점 엑스 30 와이 40, 엑스 10 와이 20 다음 엑스 50 와이 60 경유."}
+{"request_id":"train-20261201-000900","utterance":"지도에서 엑스 50 와이 60 지점으로 이동하고 싶어. 엑스 30 와이 40을 거치는 새 경로를 잡아 줘."}
+{"request_id":"train-20261201-000901","utterance":"Plan a new route ending at x thirty y forty, via x fifty y sixty followed by x ten y twenty."}
+{"request_id":"train-20261201-000902","utterance":"Could you make a new route to x fifty y sixty, passing through x ten y twenty?"}
+{"request_id":"train-20261201-000903","utterance":"New route to x ten y twenty via x thirty y forty then x fifty y sixty."}
+{"request_id":"train-20261201-000904","utterance":"I'd like to reach the point at x fifty y sixty on the map; plan a new route there."}
+{"request_id":"train-20261201-000905","utterance":"안전한 갓길에 정차해 줘."}
+{"request_id":"train-20261201-000907","utterance":"왼쪽 차선으로 옮겨 줘."}
+{"request_id":"train-20261201-000908","utterance":"오른쪽 차선으로 가고 싶어. 안전하게 오른쪽으로 차선 변경을 요청해 줘."}
+{"request_id":"train-20261201-000909","utterance":"Keep the car in its current lane."}
+{"request_id":"train-20261201-000910","utterance":"Would you request a lane change to the right?"}
+{"request_id":"train-20261201-000911","utterance":"Pull over somewhere safe."}
+{"request_id":"train-20261201-000912","utterance":"I'd rather travel in the lane to our left; request a left lane change."}
+{"request_id":"train-20261201-000913","utterance":"안전한 곳에서 현재 여정을 일시 중지해 줘."}
+{"request_id":"train-20261201-000914","utterance":"안전하게 머물 수 있는 곳에서 잠깐 여정을 중단해 줄래?"}
+{"request_id":"train-20261201-000915","utterance":"멈췄던 여정 재개해 줘."}
+{"request_id":"train-20261201-000916","utterance":"잠깐 쉬어 가고 싶어. 안전한 장소에서 지금 여정을 일시 중지해 줘."}
+{"request_id":"train-20261201-000917","utterance":"Request a pause in our trip at a safe location."}
+{"request_id":"train-20261201-000918","utterance":"Could we pause our current trip somewhere safe?"}
+{"request_id":"train-20261201-000919","utterance":"Resume the paused trip."}
+{"request_id":"train-20261201-000920","utterance":"I need to take a short break; pause this trip when we reach a safe place."}
+{"request_id":"train-20261201-000921","utterance":"실내등 스위치 설정을 자동 모드로 변경해 줘."}
+{"request_id":"train-20261201-000922","utterance":"실내 조명 스위치를 꺼진 상태로 설정해 줄래?"}
+{"request_id":"train-20261201-000923","utterance":"실내등 자동 모드로."}
+{"request_id":"train-20261201-000924","utterance":"안에서 책을 읽고 싶으니 실내등 스위치를 켜짐 모드로 맞춰 줘."}
+{"request_id":"train-20261201-000925","utterance":"Select automatic mode on the interior light switch."}
+{"request_id":"train-20261201-000926","utterance":"Would you set the cabin light switch to its on position?"}
+{"request_id":"train-20261201-000927","utterance":"Cabin light switch off, please."}
+{"request_id":"train-20261201-000929","utterance":"거리 표시에 사용하는 단위를 킬로미터로 바꿔 줘."}
+{"request_id":"train-20261201-000930","utterance":"거리 숫자가 마일 단위로 표시되도록 맞춰 줄래?"}
+{"request_id":"train-20261201-000931","utterance":"거리 표시 km로 해 줘."}
+{"request_id":"train-20261201-000932","utterance":"킬로미터로 보는 게 편해. 거리 표시 설정을 킬로미터 단위로 변경해 줘."}
+{"request_id":"train-20261201-000933","utterance":"Select miles as the distance display unit."}
+{"request_id":"train-20261201-000934","utterance":"Would you change the car's distance display units to kilometers?"}
+{"request_id":"train-20261201-000935","utterance":"Use miles for distance display."}
+{"request_id":"train-20261201-000936","utterance":"I'm more comfortable with metric distances; switch the distance display to kilometers."}
+{"request_id":"train-20261201-000937","utterance":"오른쪽 뒷문 잠금장치를 해제해 줘."}
+{"request_id":"train-20261201-000938","utterance":"조수석 문 잠가 줄 수 있어?"}
+{"request_id":"train-20261201-000939","utterance":"운전석 문 잠금 풀어 줘."}
+{"request_id":"train-20261201-000940","utterance":"왼쪽 뒷문이 안 잠겼을까 봐 신경 쓰여. 그쪽 문을 잠가 줘."}
+{"request_id":"train-20261201-000941","utterance":"Release the lock on the front passenger door."}
+{"request_id":"train-20261201-000942","utterance":"Would you lock the door on the right side of the back seat?"}
+{"request_id":"train-20261201-000943","utterance":"Lock driver's door, please."}
+{"request_id":"train-20261201-000944","utterance":"Someone needs to get out on the left in the back; unlock that rear door."}
+{"request_id":"train-20261201-000945","utterance":"전기차 배터리 에너지 표시 단위를 와트시로 변경해 줘."}
+{"request_id":"train-20261201-000946","utterance":"배터리 에너지량이 킬로와트시로 나오게 맞춰 줄래?"}
+{"request_id":"train-20261201-000947","utterance":"배터리 에너지 표시 kWh로."}
+{"request_id":"train-20261201-000948","utterance":"배터리 에너지 수치를 작은 단위로 자세히 보고 싶어. 표시 단위를 와트시로 바꿔 줘."}
+{"request_id":"train-20261201-000949","utterance":"Select watt-hours for the battery energy display."}
+{"request_id":"train-20261201-000950","utterance":"Would you put the EV battery energy display in kilowatt-hours?"}
+{"request_id":"train-20261201-000951","utterance":"Battery energy display in Wh, please."}
+{"request_id":"train-20261201-000952","utterance":"I'd prefer to read the battery energy in larger units; switch its display unit to kilowatt-hours."}
+{"request_id":"train-20261201-000953","utterance":"배터리의 최대 충전 허용 비율을 60퍼센트로 맞춰 줘."}
+{"request_id":"train-20261201-000954","utterance":"배터리 충전 한도를 100퍼센트로 설정해 줄래?"}
+{"request_id":"train-20261201-000955","utterance":"충전 제한 80퍼센트로 설정해 줘."}
+{"request_id":"train-20261201-000956","utterance":"다음 주행에 쓸 에너지를 좀 더 확보하고 싶어. 최대 충전 한도를 90퍼센트로 맞춰 줘."}
+{"request_id":"train-20261201-000957","utterance":"Configure the maximum battery charging threshold to eighty percent."}
+{"request_id":"train-20261201-000958","utterance":"Would you set the charge limit to ninety percent?"}
+{"request_id":"train-20261201-000959","utterance":"Maximum charge threshold fifty percent."}
+{"request_id":"train-20261201-000960","utterance":"I have a long trip planned and want a full charge; set the charging limit to one hundred percent."}
+{"request_id":"train-20261201-000961","utterance":"운전석 헤드업 디스플레이 사용 설정을 켜 줘."}
+{"request_id":"train-20261201-000962","utterance":"운전석 헤드업 디스플레이를 비활성화해 줄래?"}
+{"request_id":"train-20261201-000963","utterance":"운전석 전방 HUD 표시 활성화."}
+{"request_id":"train-20261201-000964","utterance":"앞유리에 표시되는 정보 없이 보고 싶어. 운전석 HUD 기능을 꺼 줘."}
+{"request_id":"train-20261201-000965","utterance":"Disable the head-up display for the driver's seat."}
+{"request_id":"train-20261201-000966","utterance":"Would you enable the driver's head-up display?"}
+{"request_id":"train-20261201-000967","utterance":"Driver's HUD off, please."}
+{"request_id":"train-20261201-000968","utterance":"I'd like the driving information projected in front of me; enable the driver's HUD."}
+{"request_id":"train-20261201-000973","utterance":"Enable the air conditioning compressor setting for both front seats."}
+{"request_id":"train-20261201-000974","utterance":"Could you turn off the AC compressor setting for the driver and front passenger zones?"}
+{"request_id":"train-20261201-000975","utterance":"Both front zones' AC setting off, please."}
