@@ -1,0 +1,1013 @@
+{
+  "batch_id": "positive-0008",
+  "records": [
+    {
+      "request_id": "train-20261201-000651",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000652",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000657",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000658",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000659",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000660",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000663",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000664",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000665",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000666",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000667",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000668",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000669",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000670",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000671",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000672",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000673",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000674",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000675",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000676",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000677",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000678",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000679",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000680",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000681",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000682",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000683",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000684",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000685",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000686",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000687",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000688",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000689",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000690",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000691",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000692",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000693",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000694",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000695",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000696",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000697",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000698",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000699",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000700",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000701",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000702",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000703",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000704",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000705",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000706",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000707",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000708",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000709",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000710",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000711",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000712",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-000713",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000714",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000715",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000716",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000717",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000718",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000719",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000720",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000721",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000722",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000723",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000724",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000725",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000726",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000727",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000728",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000729",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000730",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000731",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000732",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000733",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000734",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000735",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000736",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000737",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000738",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000739",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000740",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000741",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000742",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000743",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000744",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000745",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000746",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000747",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000748",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000749",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000750",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000751",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000752",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Electric defroster for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "REAR_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000753",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000754",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000757",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000758",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000759",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000760",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000765",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Maximum air conditioning mode; true enables rapid cooling mode, false disables it.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-000766",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Maximum air conditioning mode; true enables rapid cooling mode, false disables it.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    }
+  ]
+}

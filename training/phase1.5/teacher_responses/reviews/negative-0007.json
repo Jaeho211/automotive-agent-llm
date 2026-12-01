@@ -1,0 +1,161 @@
+{
+  "batch_id": "negative-0007",
+  "generation_mode": "direct_research_assistant",
+  "model": "GPT-6.2",
+  "checkpoint": "unknown",
+  "decoding_settings": "unknown",
+  "date": "2026-12-01",
+  "planner_revision": "99ccae89fc1407f707d49caee7e45f149f63d0ad",
+  "seed": 20261201,
+  "tier": "pilot",
+  "independent_review": false,
+  "holdout_leakage_check": "not_run",
+  "provisional_pass": 11,
+  "review_needed": 13,
+  "rows": [
+    {
+      "request_id": "neg-20261201-ko-00085",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00085",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00086",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Raw synthetic window position unnatural."
+    },
+    {
+      "request_id": "neg-20261201-en-00086",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00087",
+      "category": "unsupported_argument",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00087",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Negative window position unnatural."
+    },
+    {
+      "request_id": "neg-20261201-ko-00088",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing temperature may invite relative change."
+    },
+    {
+      "request_id": "neg-20261201-en-00088",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing area may imply speaker default."
+    },
+    {
+      "request_id": "neg-20261201-ko-00089",
+      "category": "out_of_scope",
+      "disposition": "review_needed",
+      "note": "Loanword translation task may be artificial."
+    },
+    {
+      "request_id": "neg-20261201-en-00089",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00090",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00090",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00091",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00091",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Raw synthetic window position unnatural."
+    },
+    {
+      "request_id": "neg-20261201-ko-00092",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Negative heat level unnatural."
+    },
+    {
+      "request_id": "neg-20261201-en-00092",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Negative window position unnatural."
+    },
+    {
+      "request_id": "neg-20261201-ko-00093",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Omitted switch value might imply toggle."
+    },
+    {
+      "request_id": "neg-20261201-en-00093",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing destination may be interpreted as waypoint-only change."
+    },
+    {
+      "request_id": "neg-20261201-ko-00094",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00094",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00095",
+      "category": "multi_call_out_of_scope",
+      "disposition": "review_needed",
+      "note": "Multi-call with ordered mission waypoint; verify distinct intent."
+    },
+    {
+      "request_id": "neg-20261201-en-00095",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00096",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Anaphoric destination may require within-utterance resolution."
+    },
+    {
+      "request_id": "neg-20261201-en-00096",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Raw synthetic window position unnatural."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{"request_id":"train-20261201-000651","utterance":"충전 플러그 꽂혀 있니?"}
+{"request_id":"train-20261201-000652","utterance":"케이블을 빼기 전에 확인하고 싶은데 지금 차에 충전 커넥터가 연결돼 있어?"}
+{"request_id":"train-20261201-000657","utterance":"차량의 현재 충전 진행 상태를 확인해 줘."}
+{"request_id":"train-20261201-000658","utterance":"배터리 충전이 지금 어떤 상태인지 좀 알려 줄래?"}
+{"request_id":"train-20261201-000659","utterance":"지금 충전 상태가 어때?"}
+{"request_id":"train-20261201-000660","utterance":"충전이 중간에 멈췄을까 봐 그러는데 현재 충전 상태를 알려 줘."}
+{"request_id":"train-20261201-000663","utterance":"Current EV charging status?"}
+{"request_id":"train-20261201-000664","utterance":"I expected the charge to be progressing by now; could you tell me its current status?"}
+{"request_id":"train-20261201-000665","utterance":"충전이 끝날 때까지 남은 예상 시간을 확인해 줘."}
+{"request_id":"train-20261201-000666","utterance":"충전 완료하려면 지금부터 얼마나 걸리는지 알려 줄래?"}
+{"request_id":"train-20261201-000667","utterance":"충전 끝날 때까지 몇 분 남았어?"}
+{"request_id":"train-20261201-000668","utterance":"잠깐 어디 다녀올까 하는데 충전 완료까지 예상 시간이 얼마나 남았어?"}
+{"request_id":"train-20261201-000669","utterance":"Tell me the estimated time remaining until charging is complete."}
+{"request_id":"train-20261201-000670","utterance":"Would you see how much time is left on this charge?"}
+{"request_id":"train-20261201-000671","utterance":"Time left to finish charging?"}
+{"request_id":"train-20261201-000672","utterance":"I'd like to decide how long a break to take; what's the estimated time until charging finishes?"}
+{"request_id":"train-20261201-000673","utterance":"배터리의 현재 최대 사용 가능 에너지 용량을 와트시 단위로 확인해 줘."}
+{"request_id":"train-20261201-000674","utterance":"배터리를 지금 가득 충전하면 사용 가능 에너지 용량이 몇 와트시인지 알려 줄래?"}
+{"request_id":"train-20261201-000675","utterance":"배터리 현재 총 가용 용량 몇 와트시야?"}
+{"request_id":"train-20261201-000676","utterance":"처음 출고했을 때보다 용량이 줄었는지 보고 싶어. 현재 배터리의 총 사용 가능 용량이 몇 와트시야?"}
+{"request_id":"train-20261201-000677","utterance":"Report the battery's present full usable energy capacity in watt-hours."}
+{"request_id":"train-20261201-000678","utterance":"Would you tell me the total usable capacity the battery has now, in watt-hours?"}
+{"request_id":"train-20261201-000679","utterance":"Present full usable capacity in Wh?"}
+{"request_id":"train-20261201-000680","utterance":"I'm trying to assess battery degradation; tell me its current usable energy capacity at full charge in watt-hours."}
+{"request_id":"train-20261201-000681","utterance":"현재 비상경고등이 작동 중인지 알려 줘."}
+{"request_id":"train-20261201-000682","utterance":"비상등이 아직 깜빡이고 있나 확인해 줄래?"}
+{"request_id":"train-20261201-000683","utterance":"비상 깜빡이 작동 중이야?"}
+{"request_id":"train-20261201-000684","utterance":"차를 잠깐 세워 둔 상태라서 그러는데 비상등이 지금 작동하고 있어?"}
+{"request_id":"train-20261201-000685","utterance":"Check the current operating status of the hazard lights."}
+{"request_id":"train-20261201-000686","utterance":"Would you see whether the hazard warning lights are flashing?"}
+{"request_id":"train-20261201-000687","utterance":"Are the hazard flashers running?"}
+{"request_id":"train-20261201-000688","utterance":"I'd like to be sure other road users can see us; are the hazard warning lights currently on?"}
+{"request_id":"train-20261201-000689","utterance":"운전석 헤드업 디스플레이의 활성화 상태를 확인해 줘."}
+{"request_id":"train-20261201-000690","utterance":"운전석 HUD가 사용하도록 설정돼 있나 알려 줄래?"}
+{"request_id":"train-20261201-000691","utterance":"운전석 헤드업 디스플레이 켜져 있어?"}
+{"request_id":"train-20261201-000692","utterance":"앞유리에 주행 정보가 안 떠서 그런데 운전석 HUD 기능이 활성화돼 있어?"}
+{"request_id":"train-20261201-000693","utterance":"Tell me whether the head-up display for the driver's seat is enabled."}
+{"request_id":"train-20261201-000694","utterance":"Would you check the driver's HUD enable setting?"}
+{"request_id":"train-20261201-000695","utterance":"Driver's HUD switched on?"}
+{"request_id":"train-20261201-000696","utterance":"I'm wondering why no information is projected in front of the driver; is the driver's HUD enabled?"}
+{"request_id":"train-20261201-000697","utterance":"현재 전조등의 점등 상태를 확인해 줘."}
+{"request_id":"train-20261201-000698","utterance":"헤드라이트가 지금 불이 들어와 있는지 봐줄래?"}
+{"request_id":"train-20261201-000699","utterance":"전조등 불 들어왔어?"}
+{"request_id":"train-20261201-000700","utterance":"밖이 어두워져서 확인하려는데 실제로 전조등이 켜져 있어?"}
+{"request_id":"train-20261201-000701","utterance":"Tell me whether the headlamps are currently illuminated."}
+{"request_id":"train-20261201-000702","utterance":"Would you see if the headlights are lit at the moment?"}
+{"request_id":"train-20261201-000703","utterance":"Are the headlamps lit?"}
+{"request_id":"train-20261201-000704","utterance":"The road ahead looks dim; can you tell me whether our headlights are actually on?"}
+{"request_id":"train-20261201-000705","utterance":"현재 상향 전조등이 켜져 있는지 확인해 줘."}
+{"request_id":"train-20261201-000706","utterance":"하이빔이 아직 켜져 있나 좀 봐줄래?"}
+{"request_id":"train-20261201-000707","utterance":"하이빔 작동 중이야?"}
+{"request_id":"train-20261201-000708","utterance":"앞차가 눈부시지 않을까 걱정되는데 지금 상향등 들어와 있어?"}
+{"request_id":"train-20261201-000709","utterance":"Report the current high beam light status."}
+{"request_id":"train-20261201-000710","utterance":"Could you see whether our high beam lights are on?"}
+{"request_id":"train-20261201-000711","utterance":"Are the full beams on?"}
+{"request_id":"train-20261201-000712","utterance":"I'm worried the lights might be too bright for traffic ahead; are the high beams actually lit?"}
+{"request_id":"train-20261201-000713","utterance":"앞좌석 양쪽 냉방 컴프레서의 켜짐 설정을 확인해 줘."}
+{"request_id":"train-20261201-000714","utterance":"운전석과 조수석 공조의 A/C 기능이 활성화돼 있나 알려 줄래?"}
+{"request_id":"train-20261201-000715","utterance":"앞좌석 양쪽 냉방 A/C 설정 켜졌어?"}
+{"request_id":"train-20261201-000716","utterance":"송풍은 되는데 시원하지 않네. 앞좌석 양쪽 냉방 컴프레서 설정이 켜져 있는지 봐 줘."}
+{"request_id":"train-20261201-000717","utterance":"Tell me whether the air conditioning compressor is enabled for both front zones."}
+{"request_id":"train-20261201-000718","utterance":"Would you check whether the AC setting serving both front seats is enabled?"}
+{"request_id":"train-20261201-000719","utterance":"Both front zones' AC setting on?"}
+{"request_id":"train-20261201-000720","utterance":"We're getting airflow but not much cooling; is the AC compressor enabled for both front seats?"}
+{"request_id":"train-20261201-000721","utterance":"운전석과 조수석의 자동 공조 설정이 활성화돼 있는지 알려 줘."}
+{"request_id":"train-20261201-000722","utterance":"앞좌석 양쪽 공조 설정이 오토로 돼 있나 확인해 줄래?"}
+{"request_id":"train-20261201-000723","utterance":"앞좌석 양쪽 오토 공조 상태는?"}
+{"request_id":"train-20261201-000724","utterance":"공조가 바람 세기를 알아서 조절하는 것 같은데 앞좌석 양쪽 자동 공조가 켜져 있어?"}
+{"request_id":"train-20261201-000725","utterance":"Report the automatic climate control setting for both front zones."}
+{"request_id":"train-20261201-000726","utterance":"Would you check whether the driver and passenger climate zones are in automatic mode?"}
+{"request_id":"train-20261201-000727","utterance":"Both front zones in auto climate mode?"}
+{"request_id":"train-20261201-000728","utterance":"I haven't adjusted the controls manually; is automatic climate control enabled for the two front zones?"}
+{"request_id":"train-20261201-000729","utterance":"앞유리 김서림 제거용 송풍 기능의 설정 상태를 확인해 줘."}
+{"request_id":"train-20261201-000730","utterance":"앞유리로 보내는 제상 바람 기능이 켜져 있는지 알려 줄래?"}
+{"request_id":"train-20261201-000731","utterance":"앞유리 김서림 제거 송풍 상태는?"}
+{"request_id":"train-20261201-000732","utterance":"앞유리 습기가 잘 안 사라지네. 앞유리 쪽 김서림 제거용 송풍 설정이 켜져 있어?"}
+{"request_id":"train-20261201-000733","utterance":"Tell me if the front windshield demisting airflow setting is enabled."}
+{"request_id":"train-20261201-000734","utterance":"Would you check whether the airflow defroster for the front glass is on?"}
+{"request_id":"train-20261201-000735","utterance":"Front windshield demist airflow on?"}
+{"request_id":"train-20261201-000736","utterance":"I'm seeing condensation on the front glass; is its fan-driven defrost function enabled?"}
+{"request_id":"train-20261201-000737","utterance":"앞좌석 두 온도 조절 구역의 연동 여부를 확인해 줘."}
+{"request_id":"train-20261201-000738","utterance":"운전석하고 조수석 온도 설정이 같이 바뀌도록 돼 있는지 알려 줄래?"}
+{"request_id":"train-20261201-000739","utterance":"앞좌석 온도 동기화 상태는?"}
+{"request_id":"train-20261201-000740","utterance":"조수석은 다른 온도를 원하는데 지금 운전석과 조수석 온도 설정이 서로 연동돼 있어?"}
+{"request_id":"train-20261201-000741","utterance":"Tell me whether temperature synchronization is enabled between the two front climate zones."}
+{"request_id":"train-20261201-000742","utterance":"Would you see if the driver and front passenger temperature controls are linked?"}
+{"request_id":"train-20261201-000743","utterance":"Front climate temperature sync enabled?"}
+{"request_id":"train-20261201-000744","utterance":"We may want different temperatures; can you tell me if the two front temperature settings are coupled?"}
+{"request_id":"train-20261201-000745","utterance":"후면 유리 전기 제상 기능이 켜져 있는지 알려 줘."}
+{"request_id":"train-20261201-000746","utterance":"뒤쪽 유리에 있는 열선이 지금 작동하도록 설정돼 있나 확인해 줄래?"}
+{"request_id":"train-20261201-000747","utterance":"뒤 유리 열선 상태는?"}
+{"request_id":"train-20261201-000748","utterance":"뒤쪽 유리 습기를 없애고 있는지 궁금한데 뒷유리 열선이 켜진 상태야?"}
+{"request_id":"train-20261201-000749","utterance":"Report whether the rear glass electric demister is enabled."}
+{"request_id":"train-20261201-000750","utterance":"Would you check the on/off setting of the rear window heater?"}
+{"request_id":"train-20261201-000751","utterance":"Rear electric defrost on?"}
+{"request_id":"train-20261201-000752","utterance":"I want to know why the rear window is still misted; is its electric heating setting on?"}
+{"request_id":"train-20261201-000753","utterance":"조수석 공조 송풍 세기의 현재 설정 단계를 확인해 줘."}
+{"request_id":"train-20261201-000754","utterance":"운전석 쪽 바람이 몇 단계로 나오는지 알려 줄래?"}
+{"request_id":"train-20261201-000757","utterance":"Tell me the set fan speed level for the front passenger climate zone."}
+{"request_id":"train-20261201-000758","utterance":"Would you check the driver's climate blower setting?"}
+{"request_id":"train-20261201-000759","utterance":"Driver's blower level?"}
+{"request_id":"train-20261201-000760","utterance":"The front passenger says the air is too loud; what fan level is set on that side?"}
+{"request_id":"train-20261201-000765","utterance":"Tell me whether maximum cooling mode is enabled for the two front climate zones."}
+{"request_id":"train-20261201-000766","utterance":"Would you check whether the front passenger and driver zones have MAX AC switched on?"}
