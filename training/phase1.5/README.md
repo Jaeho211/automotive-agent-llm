@@ -66,3 +66,20 @@ The original public 284-case pilot is useful for regression/baseline only; the r
 ## Next milestone
 
 Phase 1.5.2 implements deterministic label/argument planning and teacher request packet export, with negative and leakage guard tests. Phase 1.5.3 generates a small manual teacher batch only after its seen-only packet is reviewed. Do not send any actual teacher batch in this specification commit. GPU baseline and final training choices remain pending.
+
+## Phase 1.5.2 — implemented positive planner
+
+`scripts/plan_phase1_training.mjs` consumes the frozen registry and profile schema exports through the Phase 1.3 hash-verified loader. It does not load evaluation cases. For each seen tool, enumerate valid discrete schema values, finite numeric grids, bounded fictional destination strings, optional waypoint presence/length, and explicit map-pose alternatives. Reject unsupported schema constructs, repeated waypoint values and routes whose destination repeats a waypoint. Select candidates using deterministic coverage-weighted scoring and seeded tie breaks; prioritize unvisited profiles, enum/area values, numeric boundaries and label diversity. Profile counts are intentionally not uniform because availability differs. No candidate schema from either unseen split is included. Candidate names are alphabetically fixed per profile, independent of target; full schemas are reconstructed later for SFT. This is a specified training ordering, distinct from the pilot evaluator's per-family hashed ordering; the later serializer must document this difference and any order augmentation.
+
+Each round creates one slot per seen tool, language and style. Pilot 3 rounds; main 12 rounds, with pilot as exact prefix at the same seed. Label-family IDs group identical tool+canonical argument values across styles and profiles, not guaranteed independent semantic intents. Fictional place strings are language-specific. Marginal feature coverage is computed against the finite candidate bank, not against the entire space of possible natural-language inputs or all joint arguments. Numeric boundary tags merge across profiles; do not claim each profile-specific boundary or each language is independently fully covered. Teacher packets expose one seen intent description and exact supplied values only, not the candidate list, gold call name, unseen schema or evaluation data. Teacher must express every required value naturally and avoid extra actions; packet semantics still require review. The planner is not the semantic utterance validator.
+
+```sh
+node scripts/plan_phase1_training.mjs self-test
+node scripts/plan_phase1_training.mjs pilot /tmp/automotive-pilot-plan-v1
+# Optional larger positive plan, same seed:
+node scripts/plan_phase1_training.mjs main /tmp/automotive-main-plan-v1
+```
+
+Use a new directory outside the repository with an existing parent, clean tracked sources, and Node.js 20+. Optional third positional argument sets a nonnegative integer seed (default 20261201). Files: plan.jsonl (positive slots, fixed labels, candidate names and sampling tags), summary.json (counts and uncovered marginal features), teacher_batches/positive-NNNN.json, teacher-prompt.md, manifest.json (hashes and revision). Do not upload these to the public repo or use the public dashboard as teacher context. A fresh teacher chat receives the reviewed prompt template and one packet, not plan.jsonl.
+
+In-session execution of the pure planner and self-tests against actual frozen registry/profile JSON passed; see planner-verification.json. Local CLI, Git hash-verified loader execution, and CI are separate gates. The positive plan has 1,656 slots and 52 suggested 32-row batches for the pilot; main has 6,624 slots. No teacher utterances, accepted samples, training serialization, or negative labels were generated. The 414/1,656 negative counts remain provisional targets. The next step is a small reviewed teacher batch and negative scenario planner, followed by strict ingestion and semantic validation. Do not initiate bulk generation or SFT until GPU baseline and pilot gates are reviewed.

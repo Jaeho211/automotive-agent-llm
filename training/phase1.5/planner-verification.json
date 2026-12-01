@@ -1,0 +1,85 @@
+{
+  "status": "in_session_actual_registry_self_test_pass",
+  "pilot": {
+    "tier": "pilot",
+    "positive": 1656,
+    "no_call_planned": 414,
+    "by_language": {
+      "ko": 828,
+      "en": 828
+    },
+    "by_style": {
+      "direct": 414,
+      "conversational": 414,
+      "short": 414,
+      "indirect": 414
+    },
+    "by_profile": {
+      "synthetic_phev_v1": 294,
+      "mission_active_v1": 292,
+      "mission_paused_v1": 282,
+      "mission_parked_v1": 328,
+      "synthetic_ice_restricted_v1": 171,
+      "mission_restricted_v1": 289
+    },
+    "unique_label_families": 260,
+    "profile_coverage": [
+      367,
+      367
+    ],
+    "boundary_coverage": [
+      16,
+      16
+    ],
+    "argument_value_coverage": [
+      190,
+      287
+    ],
+    "label_coverage": [
+      260,
+      807
+    ]
+  },
+  "main": {
+    "tier": "main",
+    "positive": 6624,
+    "no_call_planned": 1656,
+    "by_language": {
+      "ko": 3312,
+      "en": 3312
+    },
+    "by_style": {
+      "direct": 1656,
+      "conversational": 1656,
+      "short": 1656,
+      "indirect": 1656
+    },
+    "by_profile": {
+      "synthetic_phev_v1": 1188,
+      "mission_active_v1": 1160,
+      "mission_paused_v1": 1116,
+      "mission_parked_v1": 1317,
+      "synthetic_ice_restricted_v1": 686,
+      "mission_restricted_v1": 1157
+    },
+    "unique_label_families": 434,
+    "profile_coverage": [
+      367,
+      367
+    ],
+    "boundary_coverage": [
+      16,
+      16
+    ],
+    "argument_value_coverage": [
+      272,
+      287
+    ],
+    "label_coverage": [
+      434,
+      807
+    ]
+  },
+  "pilot_teacher_batches": 52,
+  "teacher_utterances": 0
+}

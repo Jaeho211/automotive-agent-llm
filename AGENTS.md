@@ -30,3 +30,5 @@ Phase 1.3 freezes the initial 99-tool benchmark in benchmarks/phase1.3. Respect 
 ## Phase 1.5.1 specification
 
 Follow training/phase1.5/policy.json and README.md. Owner choices: ko/en 50:50, direct/conversational/short/indirect, uniform seen positives, ChatGPT UI manual teacher. Only training-only packets may be sent to a fresh teacher chat; never provide full registry or public dashboard. Pilot/main counts and negative ratio are provisional. Public pilot is exposed; reserve independent private final evaluation. No training corpus or teacher batch exists yet.
+
+Phase 1.5.2 implements positive-only deterministic planning and seen-only teacher packet export. `node scripts/plan_phase1_training.mjs self-test` is the local gate. No teacher prompts have been submitted and no corpus exists. Negative slots remain planned counts, not generated labels. Keep plan, packet and accepted rows outside public sources. Review pilot teacher batches before bulk generation.

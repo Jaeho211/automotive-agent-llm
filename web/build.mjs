@@ -51,7 +51,10 @@ export function makeData(read) {
     assert(total%2===0&&Math.abs((total-positive)/total-spec.no_call_fraction)<1e-9,"training tier balance");
     return {id:t.id,positive,no_call:total-positive,total,per_language:total/2};
   });
-  const trainingSpec={positive_styles:spec.positive_styles,tiers};
+  const verified=read("training/phase1.5/planner-verification.json");
+  assert(verified.teacher_utterances===0&&verified.pilot.positive===tiers.find(t=>t.id==="pilot").positive&&verified.main.positive===tiers.find(t=>t.id==="main").positive,"planner verification count mismatch");
+  const planner=Object.fromEntries(["pilot","main"].map(id=>{const t=verified[id];return [id,{positive:t.positive,unique_label_families:t.unique_label_families,profile_coverage:t.profile_coverage,boundary_coverage:t.boundary_coverage,argument_value_coverage:t.argument_value_coverage}]}));
+  const trainingSpec={positive_styles:spec.positive_styles,tiers,planner,pilot_teacher_batches:verified.pilot_teacher_batches};
   const result={version:1,tools:rows,groups:new Set(rows.map(r=>r.group)).size,profiles:Object.keys(profileMap),tracks,api,apiSummary:{inventory:api.length,dispositions,operations:ops.operations.length,operationCounts:count(ops.operations,"operation"),domains:count(ops.operations,"domain")},catalog:{repository:lock.repository,tag:lock.tag,commit:lock.commit},pilot:{families:pilot.semantic_families,coverage:pilot.positive_tool_coverage},training:{status:"not_generated",samples:[],specification:trainingSpec},evaluation:{status:"not_measured"}};
   assert(result.groups===split.summary.groups,"group mismatch");
   return result;
