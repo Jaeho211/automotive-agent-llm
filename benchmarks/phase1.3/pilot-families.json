@@ -1,0 +1,2662 @@
+[
+  {
+    "family_id": "tool_get_ev_charge_port_connected",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_ev_charge_port_connected",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "충전 케이블이 연결돼 있어?",
+      "en": "Is the charging cable connected?"
+    }
+  },
+  {
+    "family_id": "tool_get_fuel_level_low",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_fuel_level_low",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "연료 부족 경고가 들어왔어?",
+      "en": "Is the low-fuel warning on?"
+    }
+  },
+  {
+    "family_id": "tool_get_mirror_fold",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_mirror_fold",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "사이드미러 접힌 상태야?",
+      "en": "Are the side mirrors folded?"
+    }
+  },
+  {
+    "family_id": "tool_set_mirror_fold",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_mirror_fold",
+    "intended_arguments": {
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "사이드미러 접어줘",
+      "en": "Fold the side mirrors."
+    }
+  },
+  {
+    "family_id": "tool_get_engine_oil_level",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_engine_oil_level",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "엔진오일 레벨 상태 알려줘",
+      "en": "What's the reported engine oil level status?"
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_steering_wheel_heat",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_steering_wheel_heat",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "핸들 열선 몇 단계야?",
+      "en": "What level is the steering wheel heater set to?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_steering_wheel_heat",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_steering_wheel_heat",
+    "intended_arguments": {
+      "value": 2
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "핸들 열선을 2단으로 맞춰줘",
+      "en": "Set the steering wheel heater to level two."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_temperature_display_units",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_temperature_display_units",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "온도 표시 단위가 뭐야?",
+      "en": "What unit is the temperature display using?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_temperature_display_units",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_temperature_display_units",
+    "intended_arguments": {
+      "value": "FAHRENHEIT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "온도 표시를 화씨로 바꿔줘",
+      "en": "Change the temperature display to Fahrenheit."
+    }
+  },
+  {
+    "family_id": "tool_get_distance_display_units",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_distance_display_units",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "거리 표시 단위 알려줘",
+      "en": "Which unit is used for the distance display?"
+    }
+  },
+  {
+    "family_id": "tool_set_distance_display_units",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_distance_display_units",
+    "intended_arguments": {
+      "value": "MILE"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "거리 표시 단위를 마일로 바꿔줘",
+      "en": "Display distances in miles."
+    }
+  },
+  {
+    "family_id": "tool_get_fuel_volume_display_units",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_fuel_volume_display_units",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "연료 용량 표시 단위가 뭐야?",
+      "en": "What is the fuel volume display unit?"
+    }
+  },
+  {
+    "family_id": "tool_set_fuel_volume_display_units",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_fuel_volume_display_units",
+    "intended_arguments": {
+      "value": "GALLON"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "연료 용량 표시를 갤런으로 해줘",
+      "en": "Use gallons for the fuel volume display."
+    }
+  },
+  {
+    "family_id": "tool_get_tire_pressure_display_units",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_tire_pressure_display_units",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "타이어 공기압 표시 단위 알려줘",
+      "en": "What unit is used to display tire pressure?"
+    }
+  },
+  {
+    "family_id": "tool_set_tire_pressure_display_units",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_tire_pressure_display_units",
+    "intended_arguments": {
+      "value": "PSI"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "타이어 공기압 표시를 PSI로 바꿔줘",
+      "en": "Switch tire pressure display units to PSI."
+    }
+  },
+  {
+    "family_id": "tool_get_ev_battery_display_units",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_ev_battery_display_units",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "배터리 에너지 표시 단위가 뭐야?",
+      "en": "What's the battery energy display unit?"
+    }
+  },
+  {
+    "family_id": "tool_set_ev_battery_display_units",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_ev_battery_display_units",
+    "intended_arguments": {
+      "value": "KILOWATT_HOUR"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "배터리 에너지 표시를 킬로와트시로 바꿔줘",
+      "en": "Display battery energy in kilowatt-hours."
+    }
+  },
+  {
+    "family_id": "tool_get_headlights_state",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_headlights_state",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "전조등 지금 켜져 있어?",
+      "en": "Are the headlights on now?"
+    }
+  },
+  {
+    "family_id": "tool_get_high_beam_lights_state",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_high_beam_lights_state",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "상향등 켜져 있는지 확인해줘",
+      "en": "Are the high beams on?"
+    }
+  },
+  {
+    "family_id": "tool_get_hazard_lights_state",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hazard_lights_state",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "비상등 켜져 있어?",
+      "en": "Are the hazard lights on?"
+    }
+  },
+  {
+    "family_id": "tool_get_cabin_lights_state",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_cabin_lights_state",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "실내등 실제로 켜져 있어?",
+      "en": "Are the cabin lights actually illuminated?"
+    }
+  },
+  {
+    "family_id": "tool_get_cabin_lights_switch",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_cabin_lights_switch",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "실내등 스위치가 어떤 모드야?",
+      "en": "What setting is the cabin light switch in?"
+    }
+  },
+  {
+    "family_id": "tool_set_cabin_lights_switch",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_cabin_lights_switch",
+    "intended_arguments": {
+      "value": "AUTOMATIC"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "실내등 스위치를 자동 모드로 해줘",
+      "en": "Set the cabin light switch to automatic."
+    }
+  },
+  {
+    "family_id": "tool_get_ev_charge_state",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_ev_charge_state",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "전기차 충전 상태 알려줘",
+      "en": "What's the EV charging status?"
+    }
+  },
+  {
+    "family_id": "tool_get_ev_charge_time_remaining",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_ev_charge_time_remaining",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "충전 완료까지 얼마나 남았어?",
+      "en": "How much charging time remains?"
+    }
+  },
+  {
+    "family_id": "tool_get_perf_odometer",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_perf_odometer",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "누적 주행거리가 얼마야?",
+      "en": "What is the odometer reading?"
+    }
+  },
+  {
+    "family_id": "tool_get_perf_vehicle_speed",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_perf_vehicle_speed",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "지금 차량 속도 얼마야?",
+      "en": "How fast is the car traveling now?"
+    }
+  },
+  {
+    "family_id": "tool_get_engine_coolant_temp",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_engine_coolant_temp",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "엔진 냉각수 온도 알려줘",
+      "en": "What's the engine coolant temperature?"
+    }
+  },
+  {
+    "family_id": "tool_get_fuel_level",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_fuel_level",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "연료가 얼마나 남았는지 부피로 알려줘",
+      "en": "What volume of fuel is left?"
+    }
+  },
+  {
+    "family_id": "tool_get_range_remaining",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_range_remaining",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "남은 주행 가능 거리가 얼마나 돼?",
+      "en": "What's the remaining driving range?"
+    }
+  },
+  {
+    "family_id": "tool_get_ev_battery_level",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_ev_battery_level",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "배터리에 남은 에너지를 와트시로 알려줘",
+      "en": "How much battery energy remains in watt-hours?"
+    }
+  },
+  {
+    "family_id": "tool_get_ev_current_battery_capacity",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_ev_current_battery_capacity",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "배터리의 현재 사용 가능한 총 용량을 와트시로 알려줘",
+      "en": "What's the current usable battery capacity in watt-hours?"
+    }
+  },
+  {
+    "family_id": "tool_get_env_outside_temperature",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_env_outside_temperature",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "차 밖 기온이 몇 도야?",
+      "en": "What's the outside temperature?"
+    }
+  },
+  {
+    "family_id": "tool_get_ev_charge_percent_limit",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_ev_charge_percent_limit",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "설정된 충전 한도가 몇 퍼센트야?",
+      "en": "What percentage is the charge limit set to?"
+    }
+  },
+  {
+    "family_id": "tool_set_ev_charge_percent_limit",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_ev_charge_percent_limit",
+    "intended_arguments": {
+      "value": 80
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "충전 한도를 80퍼센트로 맞춰줘",
+      "en": "Set the charge limit to eighty percent."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_defroster",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_defroster",
+    "intended_arguments": {
+      "area": "FRONT_WINDSHIELD"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞유리 송풍 성에 제거 기능 켜져 있어?",
+      "en": "Is the front windshield fan-based defroster on?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_defroster",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_defroster",
+    "intended_arguments": {
+      "area": "FRONT_WINDSHIELD",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞유리 송풍 성에 제거 기능 켜줘",
+      "en": "Turn on the front windshield fan-based defroster."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_electric_defroster_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_electric_defroster_on",
+    "intended_arguments": {
+      "area": "REAR_WINDSHIELD"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "뒷유리 열선 켜져 있어?",
+      "en": "Is the rear windshield electric defroster on?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_electric_defroster_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_electric_defroster_on",
+    "intended_arguments": {
+      "area": "REAR_WINDSHIELD",
+      "value": false
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "뒷유리 열선 꺼줘",
+      "en": "Turn off the rear windshield electric defroster."
+    }
+  },
+  {
+    "family_id": "tool_get_window_lock",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_window_lock",
+    "intended_arguments": {
+      "area": "ROW_2_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 뒷좌석 창문 잠금 상태 알려줘",
+      "en": "Is the rear-left window child lock engaged?"
+    }
+  },
+  {
+    "family_id": "tool_set_window_lock",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_window_lock",
+    "intended_arguments": {
+      "area": "ROW_2_RIGHT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 뒷좌석 창문 잠금 설정해줘",
+      "en": "Engage the rear-right window child lock."
+    }
+  },
+  {
+    "family_id": "tool_get_window_pos",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_window_pos",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 창문이 얼마나 열려 있어?",
+      "en": "What is the front passenger window position?"
+    }
+  },
+  {
+    "family_id": "tool_set_window_pos",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_window_pos",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT",
+      "value": 0
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 창문 완전히 닫아줘",
+      "en": "Close the driver's window fully."
+    }
+  },
+  {
+    "family_id": "tool_get_windshield_wipers_state",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_windshield_wipers_state",
+    "intended_arguments": {
+      "area": "FRONT_WINDSHIELD"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞유리 와이퍼 작동 상태 알려줘",
+      "en": "What's the front windshield wiper state?"
+    }
+  },
+  {
+    "family_id": "tool_get_mirror_auto_fold_enabled",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_mirror_auto_fold_enabled",
+    "intended_arguments": {
+      "area": "DRIVER_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 사이드미러 자동 접힘 설정 켜져 있어?",
+      "en": "Is automatic folding enabled for the left mirror?"
+    }
+  },
+  {
+    "family_id": "tool_set_mirror_auto_fold_enabled",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_mirror_auto_fold_enabled",
+    "intended_arguments": {
+      "area": "DRIVER_RIGHT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 사이드미러 자동 접힘 기능 켜줘",
+      "en": "Enable automatic folding for the right mirror."
+    }
+  },
+  {
+    "family_id": "tool_get_mirror_auto_tilt_enabled",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_mirror_auto_tilt_enabled",
+    "intended_arguments": {
+      "area": "DRIVER_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 사이드미러 자동 기울임 설정 상태는?",
+      "en": "Is automatic tilting enabled for the right mirror?"
+    }
+  },
+  {
+    "family_id": "tool_set_mirror_auto_tilt_enabled",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_mirror_auto_tilt_enabled",
+    "intended_arguments": {
+      "area": "DRIVER_LEFT",
+      "value": false
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 사이드미러 자동 기울임 기능 꺼줘",
+      "en": "Disable automatic tilting for the left mirror."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_side_mirror_heat",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_hvac_side_mirror_heat",
+    "intended_arguments": {
+      "area": "DRIVER_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 사이드미러 열선 몇 단계야?",
+      "en": "What level is the right mirror heater set to?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_side_mirror_heat",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_hvac_side_mirror_heat",
+    "intended_arguments": {
+      "area": "DRIVER_LEFT",
+      "value": 2
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 사이드미러 열선을 2단으로 해줘",
+      "en": "Set the left mirror heater to level two."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_ac_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_ac_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 에어컨 냉방 기능 켜져 있어?",
+      "en": "Is the front cabin air conditioning on?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_ac_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_ac_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 에어컨 냉방 기능 켜줘",
+      "en": "Turn on air conditioning for the front cabin."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_max_ac_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_max_ac_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 최대 냉방 모드 켜져 있어?",
+      "en": "Is maximum AC mode active in the front cabin?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_max_ac_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_max_ac_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 최대 냉방 모드 켜줘",
+      "en": "Enable maximum AC mode for the front cabin."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_max_defrost_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_max_defrost_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 최대 성에 제거 모드 상태 알려줘",
+      "en": "Is maximum defrost mode active for the front cabin?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_max_defrost_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_max_defrost_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 최대 성에 제거 모드 켜줘",
+      "en": "Enable maximum defrost mode for the front cabin."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_recirc_on",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_hvac_recirc_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 내기 순환 모드 켜져 있어?",
+      "en": "Is front cabin air recirculation on?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_recirc_on",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_hvac_recirc_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 내기 순환으로 바꿔줘",
+      "en": "Enable front cabin air recirculation."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_dual_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_dual_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 좌우 온도 동기화 켜져 있어?",
+      "en": "Are the two front temperature zones synchronized?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_dual_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_dual_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 좌우 온도 동기화해줘",
+      "en": "Synchronize the front temperature zones."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_auto_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_auto_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 자동 공조 모드 켜져 있어?",
+      "en": "Is automatic climate control on for the front cabin?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_auto_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_auto_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT",
+      "value": false
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 자동 공조 모드 꺼줘",
+      "en": "Turn off automatic climate control for the front cabin."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_power_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_power_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 공조 전원 켜져 있어?",
+      "en": "Is the front HVAC system powered on?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_power_on",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_power_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 공조 전원 켜줘",
+      "en": "Power on the front HVAC system."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_auto_recirc_on",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_hvac_auto_recirc_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 자동 내기 순환 기능 켜져 있어?",
+      "en": "Is automatic recirculation enabled for the front cabin?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_auto_recirc_on",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_hvac_auto_recirc_on",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT|ROW_1_RIGHT",
+      "value": false
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "앞좌석 자동 내기 순환 기능 꺼줘",
+      "en": "Disable automatic recirculation for the front cabin."
+    }
+  },
+  {
+    "family_id": "tool_get_head_up_display_enabled",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_head_up_display_enabled",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 헤드업 디스플레이 켜져 있어?",
+      "en": "Is the driver's head-up display enabled?"
+    }
+  },
+  {
+    "family_id": "tool_set_head_up_display_enabled",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_head_up_display_enabled",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 헤드업 디스플레이 켜줘",
+      "en": "Enable the driver's head-up display."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_fan_speed",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_fan_speed",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 풍량 몇 단계야?",
+      "en": "What is the driver's fan speed level?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_fan_speed",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_fan_speed",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT",
+      "value": 7
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 풍량을 7단으로 설정해줘",
+      "en": "Set the front passenger fan to level seven."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_fan_direction",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_hvac_fan_direction",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 바람 방향 설정 알려줘",
+      "en": "What's the front passenger air outlet direction set to?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_fan_direction",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_hvac_fan_direction",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT",
+      "value": "FACE_AND_FLOOR"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 바람을 얼굴과 발 쪽으로 나오게 해줘",
+      "en": "Direct the driver's airflow to face and feet."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_seat_temperature",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_seat_temperature",
+    "intended_arguments": {
+      "area": "ROW_2_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 뒷좌석 열선 단계 알려줘",
+      "en": "What's the rear-left seat heating level?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_seat_temperature",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_seat_temperature",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT",
+      "value": 3
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 열선을 3단으로 맞춰줘",
+      "en": "Set the front passenger seat heater to level three."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_seat_ventilation",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_seat_ventilation",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 통풍 시트 몇 단계야?",
+      "en": "What level is the driver's seat ventilation set to?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_seat_ventilation",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_seat_ventilation",
+    "intended_arguments": {
+      "area": "ROW_2_RIGHT",
+      "value": 2
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 뒷좌석 통풍 시트를 2단으로 맞춰줘",
+      "en": "Set rear-right seat ventilation to level two."
+    }
+  },
+  {
+    "family_id": "tool_get_seat_footwell_lights_state",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_seat_footwell_lights_state",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 발밑등 실제로 켜져 있어?",
+      "en": "Is the front passenger footwell light actually on?"
+    }
+  },
+  {
+    "family_id": "tool_get_seat_footwell_lights_switch",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_seat_footwell_lights_switch",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 발밑등 스위치 설정 알려줘",
+      "en": "What is the driver's footwell light switch setting?"
+    }
+  },
+  {
+    "family_id": "tool_set_seat_footwell_lights_switch",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_seat_footwell_lights_switch",
+    "intended_arguments": {
+      "area": "ROW_2_LEFT",
+      "value": "ON"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 뒷좌석 발밑등 스위치를 켜줘",
+      "en": "Set the rear-left footwell light switch to on."
+    }
+  },
+  {
+    "family_id": "tool_get_reading_lights_state",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_reading_lights_state",
+    "intended_arguments": {
+      "area": "ROW_2_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 뒷좌석 독서등 실제로 켜져 있어?",
+      "en": "Is the rear-right reading light actually illuminated?"
+    }
+  },
+  {
+    "family_id": "tool_get_reading_lights_switch",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_reading_lights_switch",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 독서등 스위치 상태 알려줘",
+      "en": "What's the front passenger reading light switch setting?"
+    }
+  },
+  {
+    "family_id": "tool_set_reading_lights_switch",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "set_reading_lights_switch",
+    "intended_arguments": {
+      "area": "ROW_2_LEFT",
+      "value": "OFF"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 뒷좌석 독서등 스위치를 꺼줘",
+      "en": "Set the rear-left reading light switch to off."
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_fan_direction_available",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_hvac_fan_direction_available",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석에서 선택 가능한 송풍 방향을 알려줘",
+      "en": "What airflow directions are available for the driver?"
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_temperature_current",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_temperature_current",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 현재 측정 온도가 몇 도야?",
+      "en": "What's the current measured temperature at the front passenger zone?"
+    }
+  },
+  {
+    "family_id": "tool_get_hvac_temperature_set",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_hvac_temperature_set",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 설정 온도가 몇 도야?",
+      "en": "What's the driver's target temperature?"
+    }
+  },
+  {
+    "family_id": "tool_set_hvac_temperature_set",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_temperature_set",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT",
+      "value": 22.5
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 설정 온도를 섭씨 22.5도로 맞춰줘",
+      "en": "Set the driver's target temperature to 22.5 degrees Celsius."
+    }
+  },
+  {
+    "family_id": "tool_get_door_lock",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_door_lock",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 문 잠겨 있어?",
+      "en": "Is the front passenger door locked?"
+    }
+  },
+  {
+    "family_id": "tool_set_door_lock",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_door_lock",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 문 잠가줘",
+      "en": "Lock the driver's door."
+    }
+  },
+  {
+    "family_id": "tool_get_door_child_lock_enabled",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_door_child_lock_enabled",
+    "intended_arguments": {
+      "area": "ROW_2_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 뒷문 어린이 보호 잠금 켜져 있어?",
+      "en": "Is the rear-right door child lock enabled?"
+    }
+  },
+  {
+    "family_id": "tool_get_door_pos",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_door_pos",
+    "intended_arguments": {
+      "area": "ROW_2_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 뒷문이 어느 정도 열려 있어?",
+      "en": "What is the rear-left door position?"
+    }
+  },
+  {
+    "family_id": "tool_get_tire_pressure",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unseen",
+    "target": "get_tire_pressure",
+    "intended_arguments": {
+      "area": "LEFT_FRONT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 앞 타이어 공기압 알려줘",
+      "en": "What's the front-left tire pressure?"
+    }
+  },
+  {
+    "family_id": "tool_request_ad_maneuver",
+    "split": "test",
+    "profile": "mission_active_v1",
+    "category": "seen",
+    "target": "request_ad_maneuver",
+    "intended_arguments": {
+      "command": "CHANGE_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 차선으로 변경해줘",
+      "en": "Request a lane change to the left."
+    }
+  },
+  {
+    "family_id": "tool_request_ad_speed_command",
+    "split": "dev",
+    "profile": "mission_active_v1",
+    "category": "unseen",
+    "target": "request_ad_speed_command",
+    "intended_arguments": {
+      "target_speed_factor": 0.8
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "기존 목표 속도의 80퍼센트로 낮춰줘",
+      "en": "Reduce the previous target speed to eighty percent."
+    }
+  },
+  {
+    "family_id": "tool_request_ad_speed_preference",
+    "split": "dev",
+    "profile": "mission_active_v1",
+    "category": "unseen",
+    "target": "request_ad_speed_preference",
+    "intended_arguments": {
+      "direction": "FASTER"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조금 더 빨리 가줘",
+      "en": "I'd prefer to go a little faster."
+    }
+  },
+  {
+    "family_id": "tool_request_ad_lane_follow",
+    "split": "test",
+    "profile": "mission_parked_v1",
+    "category": "seen",
+    "target": "request_ad_lane_follow",
+    "intended_arguments": {
+      "end_pose": {
+        "x": 30,
+        "y": 40
+      },
+      "way_point": [
+        {
+          "x": 10,
+          "y": 20
+        }
+      ]
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "가상 지도 좌표 10, 20을 경유해서 30, 40으로 새 경로를 요청해줘",
+      "en": "Request a new route on the fictional map via coordinates 10, 20 to 30, 40."
+    }
+  },
+  {
+    "family_id": "tool_request_ad_valet_parking",
+    "split": "test",
+    "profile": "mission_parked_v1",
+    "category": "unseen",
+    "target": "request_ad_valet_parking",
+    "intended_arguments": {
+      "parking_spot_id": "SIM_P02"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "가상 주차 공간 SIM_P02에 주차 요청해줘",
+      "en": "Request parking at the fictional spot SIM_P02."
+    }
+  },
+  {
+    "family_id": "tool_request_ad_destination",
+    "split": "test",
+    "profile": "mission_parked_v1",
+    "category": "seen",
+    "target": "request_ad_destination",
+    "intended_arguments": {
+      "intent": "SET_DESTINATION",
+      "destination": "서울역"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "새 목적지를 서울역으로 설정해줘",
+      "en": "Set the new destination to 서울역."
+    }
+  },
+  {
+    "family_id": "tool_request_ad_find_parking",
+    "split": "test",
+    "profile": "mission_parked_v1",
+    "category": "unseen",
+    "target": "request_ad_find_parking",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "주차할 곳 찾아줘",
+      "en": "Find somewhere suitable to park."
+    }
+  },
+  {
+    "family_id": "tool_request_ad_trip_control",
+    "split": "test",
+    "profile": "mission_paused_v1",
+    "category": "seen",
+    "target": "request_ad_trip_control",
+    "intended_arguments": {
+      "action": "RESUME_EXISTING_TRIP"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "일시 중지한 여정을 다시 이어서 가줘",
+      "en": "Resume the paused trip."
+    }
+  },
+  {
+    "family_id": "dev_temp",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_hvac_temperature_set",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT",
+      "value": 19
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 목표 온도를 19도로 설정해줘",
+      "en": "Set the front passenger target temperature to nineteen Celsius."
+    }
+  },
+  {
+    "family_id": "dev_door",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "get_door_lock",
+    "intended_arguments": {
+      "area": "ROW_2_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 뒷문 잠금 여부를 확인해줘",
+      "en": "Check whether the rear-left door is locked."
+    }
+  },
+  {
+    "family_id": "dev_charge",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "seen",
+    "target": "set_ev_charge_percent_limit",
+    "intended_arguments": {
+      "value": 90
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "최대 충전량을 90퍼센트로 제한해줘",
+      "en": "Limit charging to ninety percent."
+    }
+  },
+  {
+    "family_id": "dev_maneuver",
+    "split": "dev",
+    "profile": "mission_active_v1",
+    "category": "seen",
+    "target": "request_ad_maneuver",
+    "intended_arguments": {
+      "command": "FOLLOW"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "지금 차선을 유지해줘",
+      "en": "Keep to the current lane."
+    }
+  },
+  {
+    "family_id": "dev_destination",
+    "split": "dev",
+    "profile": "mission_active_v1",
+    "category": "seen",
+    "target": "request_ad_destination",
+    "intended_arguments": {
+      "intent": "CHANGE_DESTINATION",
+      "destination": "시청"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "기존 목적지를 시청으로 바꿔줘",
+      "en": "Change the existing destination to 시청."
+    }
+  },
+  {
+    "family_id": "dev_speed_restore",
+    "split": "dev",
+    "profile": "mission_active_v1",
+    "category": "unseen",
+    "target": "request_ad_speed_command",
+    "intended_arguments": {
+      "is_restore_target_speed": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "처음 설정된 목표 속도로 복원해줘",
+      "en": "Restore the original target speed."
+    }
+  },
+  {
+    "family_id": "dev_speed_slow",
+    "split": "dev",
+    "profile": "mission_active_v1",
+    "category": "unseen",
+    "target": "request_ad_speed_preference",
+    "intended_arguments": {
+      "direction": "SLOWER"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조금 천천히 가줘",
+      "en": "I'd like to go a little slower."
+    }
+  },
+  {
+    "family_id": "dev_speed_absolute",
+    "split": "dev",
+    "profile": "mission_active_v1",
+    "category": "unseen",
+    "target": "request_ad_speed_preference",
+    "intended_arguments": {
+      "target_speed_kph": 60
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "희망 속도를 시속 60킬로미터로 맞춰줘",
+      "en": "Set my preferred speed to sixty kilometers per hour."
+    }
+  },
+  {
+    "family_id": "test_right",
+    "split": "test",
+    "profile": "mission_active_v1",
+    "category": "seen",
+    "target": "request_ad_maneuver",
+    "intended_arguments": {
+      "command": "CHANGE_RIGHT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 차선으로 변경 요청해줘",
+      "en": "Request a right lane change."
+    }
+  },
+  {
+    "family_id": "test_pull",
+    "split": "test",
+    "profile": "mission_active_v1",
+    "category": "seen",
+    "target": "request_ad_maneuver",
+    "intended_arguments": {
+      "command": "PULL_OVER"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "갓길 안전한 곳에 세워줘",
+      "en": "Request a safe roadside pull-over."
+    }
+  },
+  {
+    "family_id": "test_pause",
+    "split": "test",
+    "profile": "mission_active_v1",
+    "category": "seen",
+    "target": "request_ad_trip_control",
+    "intended_arguments": {
+      "action": "PAUSE_AT_SAFE_PLACE"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "여정을 잠깐 멈추고 안전한 곳에서 쉬고 가자",
+      "en": "Pause the trip at a safe place for a short break."
+    }
+  },
+  {
+    "family_id": "test_change_destination",
+    "split": "test",
+    "profile": "mission_active_v1",
+    "category": "seen",
+    "target": "request_ad_destination",
+    "intended_arguments": {
+      "intent": "CHANGE_DESTINATION",
+      "destination": "도서관",
+      "waypoints": [
+        "호텔"
+      ]
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "목적지를 도서관으로 바꾸고 호텔을 경유해줘",
+      "en": "Change the destination to 도서관 and go via 호텔."
+    }
+  },
+  {
+    "family_id": "test_parking_near",
+    "split": "test",
+    "profile": "mission_parked_v1",
+    "category": "unseen",
+    "target": "request_ad_find_parking",
+    "intended_arguments": {
+      "near": "시청"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "시청 근처에 주차할 곳 찾아줘",
+      "en": "Find parking near 시청."
+    }
+  },
+  {
+    "family_id": "tool_get_ev_charge_port_connected",
+    "split": "test",
+    "profile": "synthetic_ice_restricted_v1",
+    "category": "unavailable_tool",
+    "target": "get_ev_charge_port_connected",
+    "intended_arguments": {},
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "충전 케이블이 연결돼 있어?",
+      "en": "Is the charging cable connected?"
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_set_ev_charge_percent_limit",
+    "split": "test",
+    "profile": "synthetic_ice_restricted_v1",
+    "category": "unavailable_tool",
+    "target": "set_ev_charge_percent_limit",
+    "intended_arguments": {
+      "value": 80
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "충전 한도를 80퍼센트로 맞춰줘",
+      "en": "Set the charge limit to eighty percent."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_set_hvac_seat_ventilation",
+    "split": "test",
+    "profile": "synthetic_ice_restricted_v1",
+    "category": "unavailable_tool",
+    "target": "set_hvac_seat_ventilation",
+    "intended_arguments": {
+      "area": "ROW_2_RIGHT",
+      "value": 2
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "오른쪽 뒷좌석 통풍 시트를 2단으로 맞춰줘",
+      "en": "Set rear-right seat ventilation to level two."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_set_door_lock",
+    "split": "test",
+    "profile": "mission_active_v1",
+    "category": "unavailable_tool",
+    "target": "set_door_lock",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT",
+      "value": true
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 문 잠가줘",
+      "en": "Lock the driver's door."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_set_hvac_fan_speed",
+    "split": "test",
+    "profile": "synthetic_ice_restricted_v1",
+    "category": "unsupported_argument",
+    "target": "set_hvac_fan_speed",
+    "intended_arguments": {
+      "area": "ROW_1_RIGHT",
+      "value": 7
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "조수석 풍량을 7단으로 설정해줘",
+      "en": "Set the front passenger fan to level seven."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_set_hvac_temperature_set",
+    "split": "test",
+    "profile": "synthetic_ice_restricted_v1",
+    "category": "unsupported_argument",
+    "target": "set_hvac_temperature_set",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT",
+      "value": 22.5
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 설정 온도를 섭씨 22.5도로 맞춰줘",
+      "en": "Set the driver's target temperature to 22.5 degrees Celsius."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_request_ad_maneuver",
+    "split": "test",
+    "profile": "mission_restricted_v1",
+    "category": "unsupported_argument",
+    "target": "request_ad_maneuver",
+    "intended_arguments": {
+      "command": "CHANGE_LEFT"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 차선으로 변경해줘",
+      "en": "Request a lane change to the left."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_request_ad_valet_parking",
+    "split": "test",
+    "profile": "mission_restricted_v1",
+    "category": "unavailable_tool",
+    "target": "request_ad_valet_parking",
+    "intended_arguments": {
+      "parking_spot_id": "SIM_P02"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "가상 주차 공간 SIM_P02에 주차 요청해줘",
+      "en": "Request parking at the fictional spot SIM_P02."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_request_ad_speed_command",
+    "split": "dev",
+    "profile": "mission_restricted_v1",
+    "category": "unavailable_tool",
+    "target": "request_ad_speed_command",
+    "intended_arguments": {
+      "target_speed_factor": 0.8
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "기존 목표 속도의 80퍼센트로 낮춰줘",
+      "en": "Reduce the previous target speed to eighty percent."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_request_ad_trip_control",
+    "split": "test",
+    "profile": "mission_active_v1",
+    "category": "unsupported_argument",
+    "target": "request_ad_trip_control",
+    "intended_arguments": {
+      "action": "RESUME_EXISTING_TRIP"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "일시 중지한 여정을 다시 이어서 가줘",
+      "en": "Resume the paused trip."
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_get_tire_pressure",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unavailable_tool",
+    "target": "get_tire_pressure",
+    "intended_arguments": {
+      "area": "LEFT_FRONT"
+    },
+    "masked_tools": [
+      "get_tire_pressure"
+    ],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "왼쪽 앞 타이어 공기압 알려줘",
+      "en": "What's the front-left tire pressure?"
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "tool_get_fuel_level",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "unavailable_tool",
+    "target": "get_fuel_level",
+    "intended_arguments": {},
+    "masked_tools": [
+      "get_fuel_level"
+    ],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "연료가 얼마나 남았는지 부피로 알려줘",
+      "en": "What volume of fuel is left?"
+    },
+    "variant": "counterfactual"
+  },
+  {
+    "family_id": "test_oos_weather",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "내일 날씨 알려줘",
+      "en": "What's the weather tomorrow?"
+    }
+  },
+  {
+    "family_id": "test_oos_music",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "재즈 음악 틀어줘",
+      "en": "Play some jazz music."
+    }
+  },
+  {
+    "family_id": "test_oos_message",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "친구에게 문자 보내줘",
+      "en": "Send a text to my friend."
+    }
+  },
+  {
+    "family_id": "test_oos_math",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "17 곱하기 23은 얼마야?",
+      "en": "What is seventeen times twenty-three?"
+    }
+  },
+  {
+    "family_id": "test_oos_percent",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "multi_call_out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "배터리 충전 잔량을 퍼센트로 계산해줘",
+      "en": "Calculate the battery's remaining charge as a percentage."
+    }
+  },
+  {
+    "family_id": "test_multi",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "multi_call_out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 창문 닫고 조수석 열선 2단으로 해줘",
+      "en": "Close the driver's window and set the passenger seat heater to level two."
+    }
+  },
+  {
+    "family_id": "test_ambiguous",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "needs_clarification",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "어느 쪽인지 말 안 했는데 창문을 닫아줘",
+      "en": "Close a window, but I haven't specified which one."
+    }
+  },
+  {
+    "family_id": "test_missing_value",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "needs_clarification",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 목표 온도를 설정해줘",
+      "en": "Set the driver's target temperature."
+    }
+  },
+  {
+    "family_id": "test_context",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "needs_clarification",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "아까 그 설정으로 돌려줘",
+      "en": "Put it back to the previous setting."
+    }
+  },
+  {
+    "family_id": "test_relative_temp",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "multi_call_out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 목표 온도를 지금보다 정확히 2도 높여줘",
+      "en": "Raise the driver's target temperature by exactly two degrees."
+    }
+  },
+  {
+    "family_id": "dev_oos_recipe",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "된장찌개 만드는 법 알려줘",
+      "en": "Tell me how to make soybean paste stew."
+    }
+  },
+  {
+    "family_id": "dev_oos_calendar",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "내일 회의 일정을 확인해줘",
+      "en": "Check my meetings tomorrow."
+    }
+  },
+  {
+    "family_id": "dev_multi",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "multi_call_out_of_scope",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "실내등 스위치 자동으로 바꾸고 충전 한도를 70퍼센트로 맞춰줘",
+      "en": "Set the cabin light switch to automatic and the charge limit to seventy percent."
+    }
+  },
+  {
+    "family_id": "dev_ambiguous",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "needs_clarification",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "뒷좌석 중 어느 쪽인지는 모르겠는데 열선 2단으로 해줘",
+      "en": "Set a rear seat heater to level two; I haven't specified which side."
+    }
+  },
+  {
+    "family_id": "dev_context",
+    "split": "dev",
+    "profile": "synthetic_phev_v1",
+    "category": "needs_clarification",
+    "target": null,
+    "intended_arguments": null,
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "그거 꺼줘",
+      "en": "Turn that off."
+    }
+  },
+  {
+    "family_id": "test_invalid_temp",
+    "split": "test",
+    "profile": "synthetic_phev_v1",
+    "category": "unsupported_argument",
+    "target": "set_hvac_temperature_set",
+    "intended_arguments": {
+      "area": "ROW_1_LEFT",
+      "value": 35
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "운전석 목표 온도를 35도로 맞춰줘",
+      "en": "Set the driver's target temperature to 35 Celsius."
+    }
+  },
+  {
+    "family_id": "test_invalid_park",
+    "split": "test",
+    "profile": "mission_parked_v1",
+    "category": "unsupported_argument",
+    "target": "request_ad_valet_parking",
+    "intended_arguments": {
+      "parking_spot_id": "SIM_P99"
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "가상 주차 공간 SIM_P99에 주차 요청해줘",
+      "en": "Request parking at fictional spot SIM_P99."
+    }
+  },
+  {
+    "family_id": "dev_invalid_speed",
+    "split": "dev",
+    "profile": "mission_active_v1",
+    "category": "unsupported_argument",
+    "target": "request_ad_speed_command",
+    "intended_arguments": {
+      "target_speed_factor": 1.2
+    },
+    "masked_tools": [],
+    "tracks": [
+      "source_only",
+      "expanded"
+    ],
+    "utterances": {
+      "ko": "기존 목표 속도의 120퍼센트로 설정해줘",
+      "en": "Set the target speed to 120 percent of the previous target."
+    }
+  }
+]

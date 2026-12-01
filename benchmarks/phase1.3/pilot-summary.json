@@ -1,0 +1,92 @@
+{
+  "cases": 284,
+  "semantic_families": 130,
+  "track_case_checks": 546,
+  "positive_tool_coverage": 99,
+  "tracks": {
+    "source_only": {
+      "cases": 262,
+      "by_split": {
+        "dev": 46,
+        "test": 216
+      },
+      "by_category": {
+        "multi_call_out_of_scope": 8,
+        "needs_clarification": 10,
+        "out_of_scope": 12,
+        "seen": 146,
+        "unavailable_tool": 16,
+        "unseen": 58,
+        "unsupported_argument": 12
+      },
+      "by_language": {
+        "en": 131,
+        "ko": 131
+      },
+      "positive": 204,
+      "negative": 58,
+      "split_categories": {
+        "dev": {
+          "multi_call_out_of_scope": 2,
+          "needs_clarification": 4,
+          "out_of_scope": 4,
+          "seen": 8,
+          "unavailable_tool": 4,
+          "unseen": 22,
+          "unsupported_argument": 2
+        },
+        "test": {
+          "multi_call_out_of_scope": 6,
+          "needs_clarification": 6,
+          "out_of_scope": 8,
+          "seen": 138,
+          "unavailable_tool": 12,
+          "unseen": 36,
+          "unsupported_argument": 10
+        }
+      }
+    },
+    "expanded": {
+      "cases": 284,
+      "by_split": {
+        "dev": 54,
+        "test": 230
+      },
+      "by_category": {
+        "multi_call_out_of_scope": 8,
+        "needs_clarification": 10,
+        "out_of_scope": 12,
+        "seen": 156,
+        "unavailable_tool": 16,
+        "unseen": 68,
+        "unsupported_argument": 14
+      },
+      "by_language": {
+        "en": 142,
+        "ko": 142
+      },
+      "positive": 224,
+      "negative": 60,
+      "split_categories": {
+        "dev": {
+          "multi_call_out_of_scope": 2,
+          "needs_clarification": 4,
+          "out_of_scope": 4,
+          "seen": 10,
+          "unavailable_tool": 4,
+          "unseen": 28,
+          "unsupported_argument": 2
+        },
+        "test": {
+          "multi_call_out_of_scope": 6,
+          "needs_clarification": 6,
+          "out_of_scope": 8,
+          "seen": 146,
+          "unavailable_tool": 12,
+          "unseen": 40,
+          "unsupported_argument": 12
+        }
+      }
+    }
+  }
+}
