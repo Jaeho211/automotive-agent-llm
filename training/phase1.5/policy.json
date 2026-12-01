@@ -12,7 +12,9 @@
     ],
     "batch_size_suggested": 32,
     "independent_review_required_for_final_acceptance": true,
-    "context_isolation_guaranteed": false
+    "context_isolation_guaranteed": false,
+    "request_source": "frozen_requests_v1",
+    "official_validation": "candidate_branch_ci_before_main"
   },
   "language_weights": {
     "ko": 0.5,

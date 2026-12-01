@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "seed": 20261201,
+  "tier": "pilot",
+  "base_commit": "58a1ff31c552bc857dfb3a2c084f74bd71051a14",
+  "base_batch_count": 26,
+  "base_completed": 1600,
+  "remaining": {
+    "positive": 374,
+    "negative": 96,
+    "ko": 235,
+    "en": 235
+  },
+  "packets": [
+    {
+      "file": "positive-frozen-001.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-002.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-003.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-004.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-005.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-006.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-007.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-008.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-009.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-010.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-011.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-frozen-012.json",
+      "kind": "positive",
+      "count": 22
+    },
+    {
+      "file": "negative-frozen-001.json",
+      "kind": "negative",
+      "count": 32
+    },
+    {
+      "file": "negative-frozen-002.json",
+      "kind": "negative",
+      "count": 32
+    },
+    {
+      "file": "negative-frozen-003.json",
+      "kind": "negative",
+      "count": 32
+    }
+  ],
+  "source": {
+    "planner_sha": "59ef1ab6f5130e953ceee483da202685e2584b18",
+    "benchmark_sha": "e207280a74a60d4cf6eae487e12d096962fb270e",
+    "split_sha": "2e10631cf693a60d603bc29944472f68067e0eca"
+  },
+  "status": "frozen_seen_only_requests_pending_ci"
+}

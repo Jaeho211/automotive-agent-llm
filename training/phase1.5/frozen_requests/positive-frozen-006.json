@@ -1,0 +1,575 @@
+{
+  "packet_id": "positive-frozen-006",
+  "records": [
+    {
+      "request_id": "train-20261201-001441",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "SET_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "푸른별 문화관",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "솔빛 도서관",
+            "가람 광장"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001442",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "SET_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "솔빛 도서관",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "가람 광장",
+            "푸른별 문화관"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001443",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "가람 광장",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "솔빛 도서관",
+            "새봄 공원"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001444",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "새봄 공원",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "푸른별 문화관"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001445",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "SET_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "Willow Park",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "Maple Plaza",
+            "Silverleaf Museum"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001446",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "Silverleaf Museum",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "Willow Park",
+            "Maple Plaza"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001447",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "SET_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "Maple Plaza",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "Silverleaf Museum",
+            "Cedar Library"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001448",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+      "arguments": {
+        "intent": {
+          "value": "CHANGE_DESTINATION",
+          "meaning": "intent"
+        },
+        "destination": {
+          "value": "Cedar Library",
+          "meaning": "Explicitly spoken nonempty place text, no inferred location."
+        },
+        "waypoints": {
+          "value": [
+            "Maple Plaza"
+          ],
+          "meaning": "waypoints"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001449",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 10,
+            "y": 20
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 50,
+              "y": 60
+            },
+            {
+              "x": 30,
+              "y": 40
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001450",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 10,
+            "y": 20
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 30,
+              "y": 40
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001451",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 30,
+            "y": 40
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 50,
+              "y": 60
+            },
+            {
+              "x": 10,
+              "y": 20
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001453",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 30,
+            "y": 40
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 50,
+              "y": 60
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001454",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 50,
+            "y": 60
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 30,
+              "y": 40
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001455",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 10,
+            "y": 20
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 30,
+              "y": 40
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001456",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 30,
+            "y": 40
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 50,
+              "y": 60
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001457",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "PULL_OVER",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001458",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "FOLLOW",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001459",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_RIGHT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001460",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_LEFT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001461",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "FOLLOW",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001462",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_LEFT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001463",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "PULL_OVER",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001464",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_RIGHT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001465",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "RESUME_EXISTING_TRIP",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001466",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001467",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "RESUME_EXISTING_TRIP",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001468",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001469",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "RESUME_EXISTING_TRIP",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001470",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001471",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001472",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "RESUME_EXISTING_TRIP",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001473",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "OFF",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "packet_id": "positive-frozen-007",
+  "records": [
+    {
+      "request_id": "train-20261201-001474",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "AUTOMATIC",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001475",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "OFF",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001476",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "ON",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001477",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "AUTOMATIC",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001478",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "AUTOMATIC",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001479",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "ON",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001480",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "OFF",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001481",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "MILE",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001482",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "MILE",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001483",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001484",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "MILE",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001485",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001486",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "MILE",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001487",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001488",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001489",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001490",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001491",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001492",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001493",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001494",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001495",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001496",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001497",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001498",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001499",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001500",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001501",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001502",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001503",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001504",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001505",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 70,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    }
+  ]
+}

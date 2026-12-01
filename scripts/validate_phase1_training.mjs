@@ -3,7 +3,7 @@ import {resolve,dirname,relative,sep,isAbsolute} from "node:path";
 import {fileURLToPath} from "node:url";
 import {createHash} from "node:crypto";
 import {load,validSchema} from "./phase1_benchmark.mjs";
-import {makePlan,domain,validatePlanRow} from "./plan_phase1_training.mjs";
+import {makePlan,domain,validatePlanRow,teacherRecord} from "./plan_phase1_training.mjs";
 const STYLES=["direct","conversational","short","indirect"];
 const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==="object"?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
 const key=x=>JSON.stringify(canonical(x));
@@ -198,13 +198,46 @@ function knownInputs(){
  const manifest=parse(dir+"batch-index.json");
  return manifest.batches.map(b=>({batch_id:b.batch_id,text:read(dir+b.raw_path),expected_ids:b.expected_ids}));
 }
+
+// Operational snapshot contains only the allowlisted teacher projections of slots
+// missing at the checkpoint. This check uses the original frozen plan in CI.
+function verifyFrozenRequests(plan,negative){
+ const dir="training/phase1.5/frozen_requests/";
+ const manifest=parse(dir+"manifest.json"), index=parse("training/phase1.5/teacher_responses/batch-index.json");
+ check(manifest.version===1&&manifest.seed===plan.summary.seed&&manifest.tier==="pilot","frozen request manifest");
+ check(Number.isInteger(manifest.base_batch_count)&&manifest.base_batch_count>0&&manifest.base_batch_count<=index.batches.length,"frozen base batch count");
+ const baseIds=index.batches.slice(0,manifest.base_batch_count).flatMap(b=>b.expected_ids);
+ const used=new Set(baseIds),all=[...plan.rows,...negative.rows],allIds=new Set(all.map(r=>r.request_id));
+ check(used.size===baseIds.length&&used.size===manifest.base_completed&&baseIds.every(id=>allIds.has(id)),"frozen base IDs");
+ const remaining=all.filter(r=>!used.has(r.request_id));
+ const expected=new Map(remaining.map(r=>[r.request_id,r]));
+ const counts={positive:remaining.filter(r=>r.category==="positive").length,negative:remaining.filter(r=>r.category!=="positive").length,ko:remaining.filter(r=>r.language==="ko").length,en:remaining.filter(r=>r.language==="en").length};
+ check(stable(counts)===stable(manifest.remaining),"frozen quota mismatch");
+ const found=new Set(),files=new Set();
+ for(const p of manifest.packets){
+  check(/^(positive|negative)-frozen-\d{3}\.json$/.test(p.file)&&!files.has(p.file),"invalid frozen packet path");files.add(p.file);
+  const packet=parse(dir+p.file);
+  check(packet.packet_id===p.file.slice(0,-5)&&Array.isArray(packet.records)&&packet.records.length===p.count&&p.count>0&&p.count<=32,"frozen packet metadata");
+  for(const record of packet.records){
+   const row=expected.get(record.request_id);
+   check(row&&!found.has(record.request_id),"unknown or duplicate frozen request "+record.request_id);
+   check(p.kind===(row.category==="positive"?"positive":"negative"),"wrong frozen packet kind");
+   const projection=row.category==="positive"?teacherRecord(row,plan.ctx):negativePacket(row,plan.ctx);
+   check(stable(record)===stable(projection),"frozen request projection mismatch "+record.request_id);
+   found.add(record.request_id);
+  }
+ }
+ check(found.size===expected.size,"incomplete frozen request coverage");
+ console.log("Frozen request snapshot verified: "+found.size+" records.");
+}
+
 function main(){
  const [cmd,tier="pilot",out]=process.argv.slice(2);
  const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
  if(cmd==="self-test"){const r=negativeSelfTest(split,profiles,policy,knownInputs());delete r.first_packet;console.log(JSON.stringify(r,null,2));return}
  check(["pilot","main"].includes(tier),"bad tier");
  const plan=makePlan(split,profiles,policy,tier),bank=tier==="main"?plan:makePlan(split,profiles,policy,"main"),negative=buildNegatives(plan,bank,policy);
- if(cmd==="verify-raw"){const r=validateResponses(plan,negative,knownInputs());console.log(JSON.stringify(r.summary,null,2));return}
+ if(cmd==="verify-raw"){if(tier==="pilot"&&policy.teacher.request_source==="frozen_requests_v1")verifyFrozenRequests(plan,negative);const r=validateResponses(plan,negative,knownInputs());console.log(JSON.stringify(r.summary,null,2));return}
  check(cmd==="plan"&&out,"Usage: self-test | verify-raw [pilot|main] | plan pilot|main NEW_OUTSIDE_REPO_DIR");
  const dest=resolve(realpathSync(dirname(resolve(out))),resolve(out).split(sep).at(-1)),rel=relative(realpathSync(root),dest);
  check(rel===".."||rel.startsWith(".."+sep)||isAbsolute(rel),"output must be outside repository");

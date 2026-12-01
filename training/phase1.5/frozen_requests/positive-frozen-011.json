@@ -1,0 +1,453 @@
+{
+  "packet_id": "positive-frozen-011",
+  "records": [
+    {
+      "request_id": "train-20261201-001603",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 1,
+          "meaning": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001604",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 2,
+          "meaning": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001605",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 0,
+          "meaning": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001606",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 3,
+          "meaning": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001607",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 1,
+          "meaning": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001608",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 2,
+          "meaning": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001609",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "arguments": {
+        "value": {
+          "value": 3,
+          "meaning": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001610",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "arguments": {
+        "value": {
+          "value": 0,
+          "meaning": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001611",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "arguments": {
+        "value": {
+          "value": 2,
+          "meaning": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001612",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "arguments": {
+        "value": {
+          "value": 1,
+          "meaning": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001613",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "arguments": {
+        "value": {
+          "value": 0,
+          "meaning": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001614",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "arguments": {
+        "value": {
+          "value": 3,
+          "meaning": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001615",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "arguments": {
+        "value": {
+          "value": 0,
+          "meaning": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001616",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+      "arguments": {
+        "value": {
+          "value": 3,
+          "meaning": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001617",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "arguments": {
+        "value": {
+          "value": "CELSIUS",
+          "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001618",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "arguments": {
+        "value": {
+          "value": "FAHRENHEIT",
+          "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001619",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "arguments": {
+        "value": {
+          "value": "CELSIUS",
+          "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001620",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "arguments": {
+        "value": {
+          "value": "FAHRENHEIT",
+          "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001621",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "arguments": {
+        "value": {
+          "value": "FAHRENHEIT",
+          "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001622",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "arguments": {
+        "value": {
+          "value": "CELSIUS",
+          "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001623",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "arguments": {
+        "value": {
+          "value": "FAHRENHEIT",
+          "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001624",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+      "arguments": {
+        "value": {
+          "value": "CELSIUS",
+          "meaning": "Display temperature unit only; does not change target temperature or its internal Celsius unit."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001625",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 19,
+          "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001626",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 21,
+          "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001627",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 25.5,
+          "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001628",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 17.5,
+          "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001629",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 20,
+          "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001630",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 20.5,
+          "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001631",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 19.5,
+          "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001632",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": 23.5,
+          "meaning": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001633",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Set Seat footwell light switch setting, not actual illumination state.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": "OFF",
+          "meaning": "Seat footwell light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001634",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Set Seat footwell light switch setting, not actual illumination state.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": "ON",
+          "meaning": "Seat footwell light switch setting, not actual illumination state."
+        }
+      }
+    }
+  ]
+}
