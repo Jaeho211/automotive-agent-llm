@@ -1,0 +1,839 @@
+{
+  "batch_id": "positive-0013",
+  "records": [
+    {
+      "request_id": "train-20261201-001177",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Display EV energy unit only; does not convert battery readings.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001178",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Display EV energy unit only; does not convert battery readings.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001179",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Display EV energy unit only; does not convert battery readings.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001180",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Display EV energy unit only; does not convert battery readings.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001183",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Display EV energy unit only; does not convert battery readings.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001184",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Display EV energy unit only; does not convert battery readings.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001185",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001186",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001187",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001188",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001189",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001190",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001191",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001192",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Current usable EV or hybrid battery energy in watt-hours (Wh); not state-of-charge percent.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001193",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001194",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001195",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001196",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001197",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001198",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001199",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001200",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001201",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001202",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001203",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001204",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001205",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001206",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001207",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001208",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Whether the EV charging connector is connected.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001209",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001210",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001211",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001212",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001213",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001214",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001215",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001216",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Reported EV charging state, not a start/stop charging command.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001217",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001218",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001219",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001220",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001221",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001222",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001223",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001224",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Estimated charge time remaining in seconds.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001225",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001226",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001227",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001228",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001229",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001230",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001231",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001232",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Current usable EV or hybrid battery capacity in watt-hours (Wh), not remaining energy or nominal new capacity.",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001233",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001234",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001235",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001236",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001237",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001238",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001239",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001240",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Hazard light status",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001241",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001242",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001243",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001244",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001245",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001246",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001247",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001248",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Head-up display for the specified seat; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001249",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001250",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001251",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001252",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001253",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001254",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001255",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001256",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Headlights State",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001257",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001258",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001259",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001260",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001261",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001262",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001263",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001264",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read High beam lights state",
+      "arguments": {}
+    },
+    {
+      "request_id": "train-20261201-001265",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001266",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001267",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001268",
+      "language": "ko",
+      "style": "indirect",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001269",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001270",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001271",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001272",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Air conditioning compressor setting; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001273",
+      "language": "ko",
+      "style": "direct",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001274",
+      "language": "ko",
+      "style": "conversational",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001275",
+      "language": "ko",
+      "style": "short",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001277",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001278",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001279",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001280",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Read Automatic climate control mode; true enabled, false disabled.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT|ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001285",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Read Fan-based defrost for the specified windshield; true on, false off.",
+      "arguments": {
+        "area": {
+          "value": "FRONT_WINDSHIELD",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        }
+      }
+    }
+  ]
+}

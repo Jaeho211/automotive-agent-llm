@@ -1,0 +1,173 @@
+{
+  "batch_id": "negative-0012",
+  "generation_mode": "direct_research_assistant",
+  "model": "GPT-6.2",
+  "checkpoint": "unknown",
+  "decoding_settings": "unknown",
+  "date": "2026-12-01",
+  "planner_revision": "610507ceccf5d3dd2dd879cfe3f3a07eab7755b1",
+  "seed": 20261201,
+  "tier": "pilot",
+  "independent_review": false,
+  "holdout_leakage_check": "not_run",
+  "provisional_pass": 11,
+  "review_needed": 15,
+  "rows": [
+    {
+      "request_id": "neg-20261201-ko-00147",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Negative heat value may be interpreted as ventilation."
+    },
+    {
+      "request_id": "neg-20261201-en-00147",
+      "category": "unsupported_argument",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00148",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing Boolean may imply toggling temperature coupling."
+    },
+    {
+      "request_id": "neg-20261201-en-00148",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing switch mode may imply toggle."
+    },
+    {
+      "request_id": "neg-20261201-ko-00149",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00149",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00150",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00150",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00151",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Synthetic raw position value."
+    },
+    {
+      "request_id": "neg-20261201-en-00151",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Elliptical state query may be interpreted as a wiper command."
+    },
+    {
+      "request_id": "neg-20261201-ko-00152",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Synthetic negative raw window value."
+    },
+    {
+      "request_id": "neg-20261201-en-00152",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Elliptical command may depend on ASR prosody."
+    },
+    {
+      "request_id": "neg-20261201-ko-00153",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Omitted absolute level could imply relative adjustment."
+    },
+    {
+      "request_id": "neg-20261201-en-00153",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing area could imply driver's window."
+    },
+    {
+      "request_id": "neg-20261201-ko-00154",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00154",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00155",
+      "category": "multi_call_out_of_scope",
+      "disposition": "review_needed",
+      "note": "Two distinct settings; Celsius explicit."
+    },
+    {
+      "request_id": "neg-20261201-en-00155",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00156",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Synthetic raw window position."
+    },
+    {
+      "request_id": "neg-20261201-en-00156",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00157",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Synthetic raw out-of-range position."
+    },
+    {
+      "request_id": "neg-20261201-en-00157",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Negative ventilation value unnatural."
+    },
+    {
+      "request_id": "neg-20261201-ko-00158",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing area may imply both front zones."
+    },
+    {
+      "request_id": "neg-20261201-en-00158",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing switch mode may imply toggle."
+    },
+    {
+      "request_id": "neg-20261201-ko-00159",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00159",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    }
+  ]
+}
