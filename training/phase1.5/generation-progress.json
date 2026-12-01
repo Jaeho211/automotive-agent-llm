@@ -1,18 +1,18 @@
 {
-  "raw_positive_slots": 256,
+  "raw_positive_slots": 352,
   "stress_slots": 32,
   "stress_provisional_pass": 30,
   "stress_review_needed": 2,
   "final_accepted": 0,
   "independent_review": false,
   "holdout_leakage_checked": false,
-  "raw_negative_slots": 64,
-  "raw_total_slots": 320,
-  "structural_pass": 320,
-  "latest_batch_provisional_pass": 100,
-  "latest_batch_review_needed": 28,
+  "raw_negative_slots": 96,
+  "raw_total_slots": 448,
+  "structural_pass": 448,
+  "latest_batch_provisional_pass": 103,
+  "latest_batch_review_needed": 25,
   "positive_tool_coverage": {
-    "covered": 36,
+    "covered": 48,
     "total": 69
   }
 }

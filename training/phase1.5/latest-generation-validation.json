@@ -1,38 +1,38 @@
 {
   "validated": {
     "status": "structural_pass_only",
-    "rows": 320,
-    "positive": 256,
-    "negative": 64,
+    "rows": 448,
+    "positive": 352,
+    "negative": 96,
     "by_language": {
-      "ko": 160,
-      "en": 160
+      "ko": 224,
+      "en": 224
     },
     "by_category": {
-      "positive": 256,
-      "unavailable_tool": 14,
-      "unsupported_argument": 14,
-      "needs_clarification": 12,
-      "out_of_scope": 12,
-      "multi_call_out_of_scope": 12
+      "positive": 352,
+      "unavailable_tool": 20,
+      "unsupported_argument": 20,
+      "needs_clarification": 20,
+      "out_of_scope": 18,
+      "multi_call_out_of_scope": 18
     },
     "final_accepted": 0,
     "semantic_review": "separate_required",
     "holdout_leakage": "not_run"
   },
   "latest": {
-    "provisional": 100,
-    "reviewNeeded": 28
+    "provisional": 103,
+    "reviewNeeded": 25
   },
   "newNegativeCategories": {
-    "unsupported_argument": 8,
-    "needs_clarification": 6,
+    "needs_clarification": 8,
     "out_of_scope": 6,
     "multi_call_out_of_scope": 6,
-    "unavailable_tool": 6
+    "unavailable_tool": 6,
+    "unsupported_argument": 6
   },
   "positive_tool_coverage": {
-    "covered": 36,
+    "covered": 48,
     "total": 69
   }
 }
