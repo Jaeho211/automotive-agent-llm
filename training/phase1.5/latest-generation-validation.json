@@ -1,20 +1,20 @@
 {
   "validated": {
     "status": "structural_pass_only",
-    "rows": 960,
-    "positive": 768,
-    "negative": 192,
+    "rows": 1088,
+    "positive": 872,
+    "negative": 216,
     "by_language": {
-      "ko": 480,
-      "en": 480
+      "ko": 544,
+      "en": 544
     },
     "by_category": {
-      "positive": 768,
-      "unavailable_tool": 40,
-      "unsupported_argument": 38,
-      "needs_clarification": 38,
-      "out_of_scope": 38,
-      "multi_call_out_of_scope": 38
+      "positive": 872,
+      "unavailable_tool": 44,
+      "unsupported_argument": 44,
+      "needs_clarification": 44,
+      "out_of_scope": 42,
+      "multi_call_out_of_scope": 42
     },
     "final_accepted": 0,
     "semantic_review": "separate_required",
@@ -25,16 +25,16 @@
     "reviewNeeded": 31
   },
   "newNegativeCategories": {
-    "unavailable_tool": 6,
-    "unsupported_argument": 4,
-    "needs_clarification": 4,
+    "unavailable_tool": 4,
+    "unsupported_argument": 6,
+    "needs_clarification": 6,
     "out_of_scope": 4,
-    "multi_call_out_of_scope": 6
+    "multi_call_out_of_scope": 4
   },
   "positive_tool_coverage": {
     "covered": 69,
     "total": 69
   },
-  "validation_method": "Previous 832-row CI passed; actual frozen planner and validateResponses executed on 128 new rows; strict parser, ID and normalized duplicate checks replayed across 960 rows. Full new CLI/CI pending.",
+  "validation_method": "Previous 960-row CI passed; actual frozen planner and validateResponses executed on 128 new rows; strict parser, ID and normalized duplicate checks replayed across 1088 rows. Full new CLI/CI pending.",
   "prepublication_duplicate_rewrites": 0
 }

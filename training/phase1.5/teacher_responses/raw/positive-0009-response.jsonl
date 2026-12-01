@@ -1,0 +1,104 @@
+{"request_id":"train-20261201-000755","utterance":"조수석 공조 풍량 몇 단이야?"}
+{"request_id":"train-20261201-000756","utterance":"운전석 바람 소리가 좀 큰데 지금 송풍 세기가 몇 단으로 설정돼 있어?"}
+{"request_id":"train-20261201-000761","utterance":"앞좌석 두 구역의 최대 냉방 모드 활성화 여부를 알려 줘."}
+{"request_id":"train-20261201-000762","utterance":"운전석과 조수석 쪽 냉방이 MAX A/C 모드인지 확인해 줄래?"}
+{"request_id":"train-20261201-000763","utterance":"앞좌석 양쪽 급속 냉방 모드야?"}
+{"request_id":"train-20261201-000764","utterance":"차 안이 너무 빨리 차가워지는 것 같은데 앞좌석 양쪽 최대 냉방 모드가 켜져 있니?"}
+{"request_id":"train-20261201-000767","utterance":"Is MAX AC active across both front zones?"}
+{"request_id":"train-20261201-000768","utterance":"The cabin is cooling down quite quickly; is the MAX AC setting enabled for both front seats?"}
+{"request_id":"train-20261201-000769","utterance":"앞좌석 공조의 양쪽 급속 제상 모드 활성화 여부를 확인해 줘."}
+{"request_id":"train-20261201-000770","utterance":"운전석하고 조수석 공조가 최대 제상 모드에 있는지 봐 줄래?"}
+{"request_id":"train-20261201-000771","utterance":"앞좌석 양쪽 급속 제상 모드 상태는?"}
+{"request_id":"train-20261201-000772","utterance":"앞유리 김이 좀처럼 안 없어지는데 앞좌석 양쪽 최대 제상 모드가 켜져 있는지 궁금해."}
+{"request_id":"train-20261201-000773","utterance":"Check the MAX defrost mode status for the two front climate zones."}
+{"request_id":"train-20261201-000774","utterance":"Can you see if maximum defrost is enabled for both the driver and front passenger zones?"}
+{"request_id":"train-20261201-000775","utterance":"MAX defrost active for both front zones?"}
+{"request_id":"train-20261201-000776","utterance":"The windshield is taking a while to clear; is the rapid defrost mode enabled for both front seats?"}
+{"request_id":"train-20261201-000777","utterance":"운전석과 조수석을 담당하는 공조 장치의 전원 상태를 알려 줘."}
+{"request_id":"train-20261201-000778","utterance":"앞좌석 양쪽 공조 시스템이 전원 켜진 상태인지 봐 줄래?"}
+{"request_id":"train-20261201-000779","utterance":"앞좌석 양쪽 공조 전원 상태는?"}
+{"request_id":"train-20261201-000780","utterance":"송풍이 전혀 안 느껴져. 운전석과 조수석 공조 장치 전원이 들어와 있는지 확인해 줘."}
+{"request_id":"train-20261201-000781","utterance":"Report the HVAC power state for the system serving both front seats."}
+{"request_id":"train-20261201-000782","utterance":"Could you see if the climate control unit for the driver and front passenger is switched on?"}
+{"request_id":"train-20261201-000783","utterance":"Both front seats' HVAC power status?"}
+{"request_id":"train-20261201-000784","utterance":"I'm not feeling any air from the vents; is the HVAC system serving the two front seats powered on?"}
+{"request_id":"train-20261201-000785","utterance":"조수석 열선 시트의 현재 설정 단계를 알려 줘."}
+{"request_id":"train-20261201-000786","utterance":"왼쪽 뒷자리 시트 열선이 몇 단인지 좀 확인해 줄래?"}
+{"request_id":"train-20261201-000787","utterance":"운전석 열선 세기 몇 단이야?"}
+{"request_id":"train-20261201-000788","utterance":"오른쪽 뒷자리에서 시트가 뜨겁다고 하네. 그쪽 열선이 몇 단으로 설정돼 있어?"}
+{"request_id":"train-20261201-000789","utterance":"Report the heating level of the left rear seat."}
+{"request_id":"train-20261201-000790","utterance":"Can you check what level the right rear seat heater is set to?"}
+{"request_id":"train-20261201-000791","utterance":"Front passenger seat heating level?"}
+{"request_id":"train-20261201-000792","utterance":"My seat is getting quite warm; what heating level is the driver's seat set to?"}
+{"request_id":"train-20261201-000793","utterance":"오른쪽 뒷좌석 통풍 기능의 현재 설정 단계를 확인해 줘."}
+{"request_id":"train-20261201-000794","utterance":"왼쪽 뒷자리 통풍 시트가 몇 단으로 돼 있는지 알려 줄래?"}
+{"request_id":"train-20261201-000795","utterance":"조수석 시트 통풍 몇 단계야?"}
+{"request_id":"train-20261201-000796","utterance":"운전석 등 쪽 바람이 약한데 통풍 시트 설정이 지금 몇 단이야?"}
+{"request_id":"train-20261201-000797","utterance":"Tell me the current ventilation level for the front passenger seat."}
+{"request_id":"train-20261201-000798","utterance":"Can you see what level the right rear seat ventilation is running at?"}
+{"request_id":"train-20261201-000799","utterance":"Driver's seat ventilation level?"}
+{"request_id":"train-20261201-000800","utterance":"The left rear seat feels a bit stuffy; what ventilation level is selected for that seat?"}
+{"request_id":"train-20261201-000801","utterance":"스티어링 휠 열선의 현재 강도 설정을 알려 줘."}
+{"request_id":"train-20261201-000802","utterance":"핸들 열선이 지금 몇 단계로 돼 있는지 확인해 줄래?"}
+{"request_id":"train-20261201-000803","utterance":"핸들 열선 강도 몇 단이야?"}
+{"request_id":"train-20261201-000804","utterance":"핸들이 손에 좀 뜨겁게 느껴지는데 열선 설정이 몇 단계인지 알려 줘."}
+{"request_id":"train-20261201-000805","utterance":"Report the selected heating level of the steering wheel."}
+{"request_id":"train-20261201-000806","utterance":"Can you see what level the heated steering wheel is set to?"}
+{"request_id":"train-20261201-000807","utterance":"Heated steering wheel level?"}
+{"request_id":"train-20261201-000808","utterance":"The wheel feels warmer than I expected; what steering wheel heating level is selected?"}
+{"request_id":"train-20261201-000809","utterance":"운전석 공조 구역에서 측정한 현재 온도를 알려 줘."}
+{"request_id":"train-20261201-000810","utterance":"조수석 쪽 실제 공기 온도가 몇 도인지 확인해 줄래?"}
+{"request_id":"train-20261201-000811","utterance":"운전석 실제 측정 온도는?"}
+{"request_id":"train-20261201-000812","utterance":"조수석 쪽이 생각보다 서늘하네. 그쪽 공조 구역의 실측 온도가 몇 도야?"}
+{"request_id":"train-20261201-000813","utterance":"Tell me the measured air temperature in the front passenger climate zone."}
+{"request_id":"train-20261201-000814","utterance":"Can you check the current measured temperature around the driver's seat?"}
+{"request_id":"train-20261201-000815","utterance":"Passenger-side measured air temperature?"}
+{"request_id":"train-20261201-000816","utterance":"I'm feeling chilly in the driver's seat; what's the actual measured temperature in that climate zone?"}
+{"request_id":"train-20261201-000817","utterance":"공조 온도 화면에 설정된 표시 단위를 알려 줘."}
+{"request_id":"train-20261201-000818","utterance":"온도 숫자가 섭씨로 나오는지 화씨로 나오는지 봐 줄래?"}
+{"request_id":"train-20261201-000819","utterance":"설정된 온도 표시 단위는?"}
+{"request_id":"train-20261201-000820","utterance":"온도 표시 숫자가 평소랑 달라서 그러는데 지금 무슨 온도 단위로 표시돼?"}
+{"request_id":"train-20261201-000821","utterance":"Report the temperature unit selected for the climate display."}
+{"request_id":"train-20261201-000822","utterance":"Can you tell me which temperature scale the display is set to use?"}
+{"request_id":"train-20261201-000823","utterance":"Selected temperature display unit?"}
+{"request_id":"train-20261201-000824","utterance":"The temperature numbers look unfamiliar to me; is the display using Celsius or Fahrenheit?"}
+{"request_id":"train-20261201-000825","utterance":"운전석 공조의 현재 목표 온도를 알려 줘."}
+{"request_id":"train-20261201-000826","utterance":"조수석 온도가 몇 도로 설정돼 있는지 확인해 줄래?"}
+{"request_id":"train-20261201-000827","utterance":"운전석 목표 온도 몇 도야?"}
+{"request_id":"train-20261201-000828","utterance":"조수석이 덥다고 해서 설정을 살펴보려는데 그쪽 온도를 몇 도로 맞춰 놨어?"}
+{"request_id":"train-20261201-000829","utterance":"Report the selected climate target temperature for the front passenger zone."}
+{"request_id":"train-20261201-000830","utterance":"Would you check the driver's temperature setpoint for me?"}
+{"request_id":"train-20261201-000831","utterance":"Front passenger temperature setpoint?"}
+{"request_id":"train-20261201-000832","utterance":"Before I touch the climate controls, I'd like to know what temperature is set on the driver's side."}
+{"request_id":"train-20261201-000833","utterance":"현재 계기판의 차량 총 누적 주행거리를 알려 줘."}
+{"request_id":"train-20261201-000834","utterance":"이 차가 출고 후 지금까지 달린 총 거리가 얼마인지 확인해 줄래?"}
+{"request_id":"train-20261201-000835","utterance":"전체 누적 주행거리 얼마야?"}
+{"request_id":"train-20261201-000836","utterance":"소모품 교체 시기를 판단하려는데 차의 누적 주행거리가 지금 몇 킬로미터야?"}
+{"request_id":"train-20261201-000837","utterance":"Read the vehicle's total accumulated mileage from the odometer."}
+{"request_id":"train-20261201-000838","utterance":"Can you tell me the total distance recorded on the odometer?"}
+{"request_id":"train-20261201-000839","utterance":"Total odometer distance?"}
+{"request_id":"train-20261201-000840","utterance":"I'm checking when maintenance might be due; how far has the car traveled in total according to the odometer?"}
+{"request_id":"train-20261201-000841","utterance":"현재 차량이 에너지 보충 없이 더 주행할 수 있는 예상 거리를 알려 줘."}
+{"request_id":"train-20261201-000842","utterance":"지금 남은 에너지로 몇 킬로미터나 더 갈 수 있는지 봐 줄래?"}
+{"request_id":"train-20261201-000843","utterance":"잔여 주행 가능 거리 얼마야?"}
+{"request_id":"train-20261201-000844","utterance":"중간에 에너지 보충을 할지 고민 중이야. 현재 예상 주행 가능 거리가 얼마나 남았어?"}
+{"request_id":"train-20261201-000845","utterance":"Report the estimated driving range remaining on the vehicle's current energy supply."}
+{"request_id":"train-20261201-000846","utterance":"Can you tell me how far the car can still go before it needs more energy?"}
+{"request_id":"train-20261201-000847","utterance":"Driving range left?"}
+{"request_id":"train-20261201-000848","utterance":"I'd like to avoid running low on energy; how much driving range is still available?"}
+{"request_id":"train-20261201-000849","utterance":"오른쪽 뒷좌석 발밑 조명의 실제 점등 상태를 알려 줘."}
+{"request_id":"train-20261201-000850","utterance":"운전석 아래쪽 발밑등에 지금 불이 들어와 있나 확인해 줄래?"}
+{"request_id":"train-20261201-000851","utterance":"왼쪽 뒷자리 발밑등 켜졌어?"}
+{"request_id":"train-20261201-000852","utterance":"조수석 바닥에 뭘 떨어뜨렸는데 거기 발밑 조명이 지금 실제로 들어와 있어?"}
+{"request_id":"train-20261201-000853","utterance":"Report whether the driver's footwell light is currently illuminated."}
+{"request_id":"train-20261201-000854","utterance":"Can you see whether the footwell light by the right rear seat is actually lit?"}
+{"request_id":"train-20261201-000855","utterance":"Front passenger footwell light lit?"}
+{"request_id":"train-20261201-000856","utterance":"I'm looking for something on the floor at the left rear seat; is the footwell light there actually on?"}
+{"request_id":"train-20261201-000857","utterance":"운전석 발밑등 스위치의 현재 설정 모드를 알려 줘."}
+{"request_id":"train-20261201-000858","utterance":"오른쪽 뒷좌석 발밑 조명 스위치가 뭐로 설정돼 있는지 확인해 줄래?"}
+{"request_id":"train-20261201-000861","utterance":"Tell me the selected switch setting for the left rear footwell light."}
+{"request_id":"train-20261201-000862","utterance":"Can you check which mode the right rear footwell light switch is set to?"}
+{"request_id":"train-20261201-000863","utterance":"Driver's footwell light switch mode?"}
+{"request_id":"train-20261201-000864","utterance":"I'd like to understand how the light by the front passenger's feet is configured; what's its switch setting?"}
+{"request_id":"train-20261201-000869","utterance":"Report whether the child lock for the right rear window controls is engaged."}
+{"request_id":"train-20261201-000870","utterance":"Can you check if the left rear window child safety lock is enabled?"}
