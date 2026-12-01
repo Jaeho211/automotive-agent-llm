@@ -1,0 +1,37 @@
+{
+  "method": "in-session oracle and always-no-call scoring, not model evaluation",
+  "reports": [
+    {
+      "track": "source_only",
+      "phase": "dev",
+      "n": 46,
+      "oracle": 1,
+      "always_no_call": 0.34782608695652173,
+      "mean_candidates": 73.69565217391305
+    },
+    {
+      "track": "source_only",
+      "phase": "test",
+      "n": 216,
+      "oracle": 1,
+      "always_no_call": 0.19444444444444445,
+      "mean_candidates": 80.41666666666667
+    },
+    {
+      "track": "expanded",
+      "phase": "dev",
+      "n": 54,
+      "oracle": 1,
+      "always_no_call": 0.2962962962962963,
+      "mean_candidates": 74.5925925925926
+    },
+    {
+      "track": "expanded",
+      "phase": "test",
+      "n": 230,
+      "oracle": 1,
+      "always_no_call": 0.19130434782608696,
+      "mean_candidates": 80.74782608695652
+    }
+  ]
+}

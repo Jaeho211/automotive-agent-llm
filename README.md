@@ -97,3 +97,7 @@ The target is no longer an ADAS-only vehicle. See [research target](docs/researc
 ## Driving mission schema extension
 
 99 tools in the registry universe (95 source-backed, 4 derived). The 94-tool baseline is unchanged. Five mission tools cover explicit synthetic map pose/parking ID requests and derived named destination, parking assistance and ordinary trip pause/resume requests. See [mission contract](tools/driving-mission/README.md), [registry](tools/driving-mission/registry.json), [summary](tools/driving-mission/summary.json). Run `node scripts/build_mission_tools.mjs --verify`. No actual route, parking, geocoding or planner execution. Phase 1.3 benchmark design is the next milestone; infotainment and communication are not yet included.
+
+## Phase 1.3 benchmark design
+
+[Benchmark contract](benchmarks/phase1.3/README.md): 99 tools in 29 semantic families, 69 seen / 11 dev-unseen / 19 test-unseen, separate source-only and expanded tracks. 284 bilingual pilot cases (130 families) cover all tools and controlled refusal/availability cases. Strict evaluator and candidate-list generator are included. Run `node scripts/phase1_benchmark.mjs --verify`, `node scripts/verify_phase1_pilot.mjs`, and `node scripts/evaluate_phase1.mjs self-test`. No model results or training dataset yet. Phase 1.4 is baseline model evaluation.

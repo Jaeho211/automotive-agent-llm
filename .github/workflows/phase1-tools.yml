@@ -20,3 +20,8 @@ jobs:
       - run: node scripts/build_ad_tools.mjs --verify
 
       - run: node scripts/build_mission_tools.mjs --verify
+
+      - run: node scripts/phase1_benchmark.mjs --verify
+      - run: node scripts/verify_phase1_pilot.mjs
+      - run: node --test tests/phase1_benchmark.test.mjs
+      - run: node scripts/evaluate_phase1.mjs self-test
