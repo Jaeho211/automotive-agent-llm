@@ -1,0 +1,24 @@
+{"request_id":"neg-20261201-ko-00073","utterance":"실내등 스위치 모드 바꿔 줘."}
+{"request_id":"neg-20261201-en-00073","utterance":"Switch the seat heating off."}
+{"request_id":"neg-20261201-ko-00074","utterance":"분수 퀴즈 하나 내 줘."}
+{"request_id":"neg-20261201-en-00074","utterance":"Quiz me on paper folding."}
+{"request_id":"neg-20261201-ko-00075","utterance":"조수석 발밑등 스위치 설정이랑 왼쪽 뒷문 차일드락 상태 알려 줘."}
+{"request_id":"neg-20261201-en-00075","utterance":"Tell me whether the right rear door is locked and set its seat ventilation to level three."}
+{"request_id":"neg-20261201-ko-00076","utterance":"바람을 좀 많이 들이고 싶은데 오른쪽 뒷창문 위치를 98로 맞춰 줘."}
+{"request_id":"neg-20261201-en-00076","utterance":"The wind is bothering me in the back; close the right rear window completely."}
+{"request_id":"neg-20261201-ko-00077","utterance":"왼쪽 뒤에 앉은 사람이 추워하니까 그쪽 시트 열선을 4단으로 맞춰 줘."}
+{"request_id":"neg-20261201-en-00077","utterance":"It's still too warm on the driver's side; set that zone's temperature to 15.5 degrees Celsius."}
+{"request_id":"neg-20261201-ko-00078","utterance":"바람이 좀 더 필요하네. 공조 풍량을 6단으로 맞춰 줘."}
+{"request_id":"neg-20261201-en-00078","utterance":"I'd like to change how much the battery is allowed to charge; adjust the maximum charging limit."}
+{"request_id":"neg-20261201-ko-00079","utterance":"하늘에 구름이 모이는 걸 보고 궁금해졌는데 구름 형성이 무엇인지 설명해 줘."}
+{"request_id":"neg-20261201-en-00079","utterance":"I'd like to remember the constellations more easily; suggest a mnemonic for Orion's main stars."}
+{"request_id":"neg-20261201-ko-00080","utterance":"에너지 수치를 익숙한 단위로 보고 싶어. 배터리 표시 단위를 와트시로 바꾸고 조수석 설정 온도도 알려 줘."}
+{"request_id":"neg-20261201-en-00080","utterance":"It's getting warm inside; set the right rear window position to seventy-three and the front passenger temperature to sixteen degrees Celsius."}
+{"request_id":"neg-20261201-ko-00081","utterance":"오른쪽 뒷창문의 차일드락을 풀어 줘."}
+{"request_id":"neg-20261201-en-00081","utterance":"Tell me how much charging time remains."}
+{"request_id":"neg-20261201-ko-00082","utterance":"왼쪽 뒷좌석 통풍 단계를 마이너스 1로 설정해 줘."}
+{"request_id":"neg-20261201-en-00082","utterance":"Set the steering wheel heater to level minus one."}
+{"request_id":"neg-20261201-ko-00083","utterance":"운전석 창문 위치를 변경해 줘."}
+{"request_id":"neg-20261201-en-00083","utterance":"Unlock the door."}
+{"request_id":"neg-20261201-ko-00084","utterance":"무지개가 어떻게 생기는지 알려 줘."}
+{"request_id":"neg-20261201-en-00084","utterance":"Tell me a short fictional story about fractions."}
