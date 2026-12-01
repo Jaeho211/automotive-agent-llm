@@ -1,0 +1,58 @@
+{
+  "baseline": 94,
+  "existing_aaos": 91,
+  "source_backed_total": 95,
+  "derived_total": 4,
+  "total": 99,
+  "definitions": [
+    {
+      "name": "request_ad_lane_follow",
+      "kind": "source_backed_request",
+      "source": "apollo.external_command.LaneFollowCommand",
+      "description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed."
+    },
+    {
+      "name": "request_ad_valet_parking",
+      "kind": "source_backed_request",
+      "source": "apollo.external_command.ValetParkingCommand",
+      "description": "Request parking at an explicitly specified synthetic map parking spot ID. Do not guess an ID or infer that a space is free. No parking is executed."
+    },
+    {
+      "name": "request_ad_destination",
+      "kind": "derived_simulation_request",
+      "source": null,
+      "description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API."
+    },
+    {
+      "name": "request_ad_find_parking",
+      "kind": "derived_simulation_request",
+      "source": null,
+      "description": "Request assistance finding a suitable parking space, optionally near an explicitly named location. Do not invent a parking spot ID, assume occupancy, or execute parking."
+    },
+    {
+      "name": "request_ad_trip_control",
+      "kind": "derived_simulation_request",
+      "source": null,
+      "description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move."
+    }
+  ],
+  "source_evidence": {
+    "repository": "Jaeho211/automotive-api-catalog",
+    "commit": "eb09ed45d808aa3e3c9a6255cc02d2ea23f133b6",
+    "status": "v0.2.0-draft",
+    "artifacts": [
+      {
+        "path": "reports/autonomous-driving/apollo-catalog.json",
+        "git_blob_sha": "2f8882d4538b758c1f1513ce1d4bebbe66c4673e"
+      },
+      {
+        "path": "reports/autonomous-driving/mission-evidence.json",
+        "git_blob_sha": "7c8e5a71e338ea301a72f5a9e66b831176210870"
+      },
+      {
+        "path": "reports/autonomous-driving/autoware-catalog.json",
+        "git_blob_sha": "52f79d9630ce5f9c4dafc3417b6b479045a7db62"
+      }
+    ]
+  }
+}

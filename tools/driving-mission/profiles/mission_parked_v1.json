@@ -1,0 +1,18 @@
+{
+  "id": "mission_parked_v1",
+  "base": "parked",
+  "trip_state": "no_active_trip",
+  "raw_route": true,
+  "raw_parking": true,
+  "destination": [
+    "SET_DESTINATION"
+  ],
+  "find_parking": true,
+  "trip_control": [],
+  "assumption": "Static synthetic availability snapshots. Paused is not assumed parked: inherit active cabin filtering, remove existing maneuver/speed requests. Raw route restricted to no active trip because replacement behavior unverified. Pause/resume are abstract requests, not safety approval. Destination and parking strings are never resolved into coordinates or IDs.",
+  "available_count": 95,
+  "unavailable_count": 4,
+  "unavailable_mission_tools": [
+    "request_ad_trip_control"
+  ]
+}

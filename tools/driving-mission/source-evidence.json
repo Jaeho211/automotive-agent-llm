@@ -1,0 +1,559 @@
+{
+  "catalog": {
+    "repository": "Jaeho211/automotive-api-catalog",
+    "commit": "eb09ed45d808aa3e3c9a6255cc02d2ea23f133b6",
+    "status": "v0.2.0-draft",
+    "artifacts": [
+      {
+        "path": "reports/autonomous-driving/apollo-catalog.json",
+        "git_blob_sha": "2f8882d4538b758c1f1513ce1d4bebbe66c4673e"
+      },
+      {
+        "path": "reports/autonomous-driving/mission-evidence.json",
+        "git_blob_sha": "7c8e5a71e338ea301a72f5a9e66b831176210870"
+      },
+      {
+        "path": "reports/autonomous-driving/autoware-catalog.json",
+        "git_blob_sha": "52f79d9630ce5f9c4dafc3417b6b479045a7db62"
+      }
+    ]
+  },
+  "definitions": [
+    {
+      "id": "apollo.external_command.ActionCommandType",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/action_command.proto",
+        "git_blob_sha": "89bc1f7aefcdd303b5498b8a4db779389a560502",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/action_command.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/action_command.proto"
+      },
+      "kind": "enum",
+      "name": "ActionCommandType",
+      "line": 7,
+      "members": [
+        {
+          "name": "FOLLOW",
+          "value": 1,
+          "line": 9,
+          "description": "Follow the current lane."
+        },
+        {
+          "name": "CHANGE_LEFT",
+          "value": 2,
+          "line": 11,
+          "description": "Change to the laft lane."
+        },
+        {
+          "name": "CHANGE_RIGHT",
+          "value": 3,
+          "line": 13,
+          "description": "Change to the right lane."
+        },
+        {
+          "name": "PULL_OVER",
+          "value": 4,
+          "line": 15,
+          "description": "Pull over and stop driving."
+        },
+        {
+          "name": "STOP",
+          "value": 5,
+          "line": 17,
+          "description": "Stop driving smoothly in emergency case."
+        },
+        {
+          "name": "START",
+          "value": 6,
+          "line": 19,
+          "description": "Start driving after paused."
+        },
+        {
+          "name": "CLEAR_PLANNING",
+          "value": 7,
+          "line": 21,
+          "description": "Clear the input planning command to cancel planning."
+        },
+        {
+          "name": "SWITCH_TO_MANUAL",
+          "value": 50,
+          "line": 23,
+          "description": "Switch to manual drive mode."
+        },
+        {
+          "name": "SWITCH_TO_AUTO",
+          "value": 51,
+          "line": 25,
+          "description": "Switch to auto drive mode."
+        },
+        {
+          "name": "VIN_REQ",
+          "value": 52,
+          "line": 27,
+          "description": "Varify vin code of vehicle."
+        },
+        {
+          "name": "ENTER_MISSION",
+          "value": 53,
+          "line": 29,
+          "description": "Enter mission model"
+        },
+        {
+          "name": "EXIT_MISSION",
+          "value": 54,
+          "line": 31,
+          "description": "Exit mission model"
+        }
+      ]
+    },
+    {
+      "id": "apollo.external_command.LaneFollowCommand",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/lane_follow_command.proto",
+        "git_blob_sha": "cfe125b4966b4bf1258437fc198abc8f0859c95d",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/lane_follow_command.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/lane_follow_command.proto"
+      },
+      "kind": "message",
+      "name": "LaneFollowCommand",
+      "line": 9,
+      "members": [
+        {
+          "name": "header",
+          "type": "apollo.common.Header",
+          "number": 1,
+          "label": "optional",
+          "oneof": null,
+          "options": null,
+          "line": 10,
+          "description": ""
+        },
+        {
+          "name": "command_id",
+          "type": "int64",
+          "number": 2,
+          "label": "optional",
+          "oneof": null,
+          "options": "default = -1",
+          "line": 12,
+          "description": "Unique identification for command."
+        },
+        {
+          "name": "is_start_pose_set",
+          "type": "bool",
+          "number": 3,
+          "label": "optional",
+          "oneof": null,
+          "options": "default = false",
+          "line": 14,
+          "description": "If the start pose is set as the first point of \"way_point\"."
+        },
+        {
+          "name": "way_point",
+          "type": "Pose",
+          "number": 4,
+          "label": "repeated",
+          "oneof": null,
+          "options": null,
+          "line": 16,
+          "description": "The points between \"start_pose\" and \"end_pose\"."
+        },
+        {
+          "name": "end_pose",
+          "type": "Pose",
+          "number": 5,
+          "label": "required",
+          "oneof": null,
+          "options": null,
+          "line": 18,
+          "description": "End pose of the lane follow command, must be given."
+        },
+        {
+          "name": "blacklisted_lane",
+          "type": "LaneSegment",
+          "number": 6,
+          "label": "repeated",
+          "oneof": null,
+          "options": null,
+          "line": 20,
+          "description": "The lane segments which should not be passed by."
+        },
+        {
+          "name": "blacklisted_road",
+          "type": "string",
+          "number": 7,
+          "label": "repeated",
+          "oneof": null,
+          "options": null,
+          "line": 22,
+          "description": "The road which should not be passed by."
+        },
+        {
+          "name": "target_speed",
+          "type": "double",
+          "number": 8,
+          "label": "optional",
+          "oneof": null,
+          "options": null,
+          "line": 26,
+          "description": "Expected speed when executing this command. If \"target_speed\" > maximum speed of the vehicle, use maximum speed of the vehicle instead. If it is not given, the default target speed of system will be used."
+        }
+      ]
+    },
+    {
+      "id": "apollo.external_command.ValetParkingCommand",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/valet_parking_command.proto",
+        "git_blob_sha": "f04c67c9d4fd98373314bbcf98886ecd5a650c2f",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/valet_parking_command.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/valet_parking_command.proto"
+      },
+      "kind": "message",
+      "name": "ValetParkingCommand",
+      "line": 9,
+      "members": [
+        {
+          "name": "header",
+          "type": "apollo.common.Header",
+          "number": 1,
+          "label": "optional",
+          "oneof": null,
+          "options": null,
+          "line": 10,
+          "description": ""
+        },
+        {
+          "name": "command_id",
+          "type": "int64",
+          "number": 2,
+          "label": "optional",
+          "oneof": null,
+          "options": "default = -1",
+          "line": 12,
+          "description": "Unique identification for command."
+        },
+        {
+          "name": "is_start_pose_set",
+          "type": "bool",
+          "number": 3,
+          "label": "optional",
+          "oneof": null,
+          "options": "default = false",
+          "line": 14,
+          "description": "If the start pose is set as the first point of \"way_point\"."
+        },
+        {
+          "name": "way_point",
+          "type": "Pose",
+          "number": 4,
+          "label": "repeated",
+          "oneof": null,
+          "options": null,
+          "line": 16,
+          "description": "The points between \"start_pose\" and \"end_pose\"."
+        },
+        {
+          "name": "blacklisted_lane",
+          "type": "LaneSegment",
+          "number": 5,
+          "label": "repeated",
+          "oneof": null,
+          "options": null,
+          "line": 18,
+          "description": "The lane segments which should not be passed by."
+        },
+        {
+          "name": "blacklisted_road",
+          "type": "string",
+          "number": 6,
+          "label": "repeated",
+          "oneof": null,
+          "options": null,
+          "line": 20,
+          "description": "The road which should not be passed by."
+        },
+        {
+          "name": "parking_spot_id",
+          "type": "string",
+          "number": 7,
+          "label": "required",
+          "oneof": null,
+          "options": null,
+          "line": 22,
+          "description": "The id of the parking spot on the map."
+        },
+        {
+          "name": "target_speed",
+          "type": "double",
+          "number": 8,
+          "label": "optional",
+          "oneof": null,
+          "options": null,
+          "line": 26,
+          "description": "Expected speed when executing this command. If \"target_speed\" > maximum speed of the vehicle, use maximum speed of the vehicle instead. If it is not given, the default target speed of system will be used."
+        }
+      ]
+    },
+    {
+      "id": "apollo.external_command.Pose",
+      "source": {
+        "repository": "ApolloAuto/apollo",
+        "release": "v10.0.0",
+        "commit": "38ae4858ca3935820c29a32326b0bcaa87ace583",
+        "path": "modules/common_msgs/external_command_msgs/geometry.proto",
+        "git_blob_sha": "f530b87be9305cd4b11dae040bfd26ea9195b1be",
+        "local_path": "sources/autonomous-driving/apollo-v10.0.0/modules/common_msgs/external_command_msgs/geometry.proto",
+        "kind": "proto",
+        "url": "https://github.com/ApolloAuto/apollo/blob/38ae4858ca3935820c29a32326b0bcaa87ace583/modules/common_msgs/external_command_msgs/geometry.proto"
+      },
+      "kind": "message",
+      "name": "Pose",
+      "line": 12,
+      "members": [
+        {
+          "name": "x",
+          "type": "double",
+          "number": 1,
+          "label": "required",
+          "oneof": null,
+          "options": null,
+          "line": 14,
+          "description": "x coordinate."
+        },
+        {
+          "name": "y",
+          "type": "double",
+          "number": 2,
+          "label": "required",
+          "oneof": null,
+          "options": null,
+          "line": 16,
+          "description": "y coordinate."
+        },
+        {
+          "name": "heading",
+          "type": "double",
+          "number": 3,
+          "label": "optional",
+          "oneof": null,
+          "options": null,
+          "line": 18,
+          "description": "Rotation around z axis in Cartesian coordinate system."
+        }
+      ]
+    },
+    {
+      "id": "autoware.adapi_v1.AcceptStart",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/motion/srv/AcceptStart.srv",
+        "git_blob_sha": "88473abf066c0398887da7af5b0cb7490c0527a6",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/motion/srv/AcceptStart.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/motion/srv/AcceptStart.srv"
+      },
+      "name": "AcceptStart",
+      "kind": "ros_srv",
+      "members": [
+        {
+          "section": "response",
+          "type": "uint16",
+          "name": "ERROR_NOT_STARTING",
+          "constant": "1",
+          "line": 4,
+          "description": "Vehicle is not in STARTING state"
+        },
+        {
+          "section": "response",
+          "type": "autoware_adapi_v1_msgs/ResponseStatus",
+          "name": "status",
+          "constant": null,
+          "line": 5,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "autoware.adapi_v1.SetRoutePoints",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/routing/srv/SetRoutePoints.srv",
+        "git_blob_sha": "aa75acabaf7b9a367cf6ddc9305269e458d4fa7b",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/routing/srv/SetRoutePoints.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/routing/srv/SetRoutePoints.srv"
+      },
+      "name": "SetRoutePoints",
+      "kind": "ros_srv",
+      "members": [
+        {
+          "section": "request",
+          "type": "std_msgs/Header",
+          "name": "header",
+          "constant": null,
+          "line": 1,
+          "description": ""
+        },
+        {
+          "section": "request",
+          "type": "autoware_adapi_v1_msgs/RouteOption",
+          "name": "option",
+          "constant": null,
+          "line": 3,
+          "description": "Route planning options (e.g., allow_goal_modification)"
+        },
+        {
+          "section": "request",
+          "type": "geometry_msgs/Pose",
+          "name": "goal",
+          "constant": null,
+          "line": 5,
+          "description": "Goal pose in map frame"
+        },
+        {
+          "section": "request",
+          "type": "geometry_msgs/Pose[]",
+          "name": "waypoints",
+          "constant": null,
+          "line": 7,
+          "description": "Intermediate waypoints between current position and goal"
+        },
+        {
+          "section": "response",
+          "type": "uint16",
+          "name": "ERROR_ROUTE_EXISTS",
+          "constant": "1",
+          "line": 9,
+          "description": "Deprecated. Use ERROR_INVALID_STATE."
+        },
+        {
+          "section": "response",
+          "type": "uint16",
+          "name": "ERROR_INVALID_STATE",
+          "constant": "1",
+          "line": 10,
+          "description": "Route already exists or invalid state for setting route"
+        },
+        {
+          "section": "response",
+          "type": "uint16",
+          "name": "ERROR_PLANNER_UNREADY",
+          "constant": "2",
+          "line": 11,
+          "description": "Route planner is not ready"
+        },
+        {
+          "section": "response",
+          "type": "uint16",
+          "name": "ERROR_PLANNER_FAILED",
+          "constant": "3",
+          "line": 12,
+          "description": "Route planning failed"
+        },
+        {
+          "section": "response",
+          "type": "uint16",
+          "name": "ERROR_REROUTE_FAILED",
+          "constant": "4",
+          "line": 13,
+          "description": "Reroute operation failed"
+        },
+        {
+          "section": "response",
+          "type": "autoware_adapi_v1_msgs/ResponseStatus",
+          "name": "status",
+          "constant": null,
+          "line": 14,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "autoware.adapi_v1.ClearRoute",
+      "source": {
+        "repository": "autowarefoundation/autoware_adapi_msgs",
+        "release": "1.9.2",
+        "commit": "35a7aeb97dfbbbc363c49fc032ded0c8ba172e24",
+        "path": "autoware_adapi_v1_msgs/routing/srv/ClearRoute.srv",
+        "git_blob_sha": "301f78b52a03d4fe9be1d17a2614d4df65035cc3",
+        "local_path": "sources/autonomous-driving/autoware-adapi-1.9.2/autoware_adapi_v1_msgs/routing/srv/ClearRoute.srv",
+        "kind": "ros_srv",
+        "url": "https://github.com/autowarefoundation/autoware_adapi_msgs/blob/35a7aeb97dfbbbc363c49fc032ded0c8ba172e24/autoware_adapi_v1_msgs/routing/srv/ClearRoute.srv"
+      },
+      "name": "ClearRoute",
+      "kind": "ros_srv",
+      "members": [
+        {
+          "section": "response",
+          "type": "autoware_adapi_v1_msgs/ResponseStatus",
+          "name": "status",
+          "constant": null,
+          "line": 2,
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "implementation_review": [
+    {
+      "id": "apollo.mission.route",
+      "definition": "apollo.external_command.LaneFollowCommand",
+      "status": "declaration_and_processor_and_config_observed",
+      "evidence_files": [
+        0,
+        2,
+        3
+      ],
+      "meaning": "Requires an explicit map pose, optional waypoint poses. Conversion to routing waypoints can fail. No place-name resolution or runtime route acceptance tested. Same request type for new route; active-trip replacement semantics not independently established."
+    },
+    {
+      "id": "apollo.mission.parking",
+      "definition": "apollo.external_command.ValetParkingCommand",
+      "status": "declaration_and_processor_and_config_observed",
+      "evidence_files": [
+        1,
+        2,
+        4
+      ],
+      "meaning": "Requires map parking spot ID. Processor resolves parking lane waypoints and creates parking planning command. No autonomous discovery of empty spaces or actual parking success verified."
+    },
+    {
+      "id": "autoware.mission.resume",
+      "definition": "autoware.adapi_v1.AcceptStart",
+      "status": "declaration_only_precondition_STARTING",
+      "meaning": "Confirmation after motion state STARTING; not unconditional resume."
+    },
+    {
+      "id": "apollo.mission.stop_resume",
+      "definition": "apollo.external_command.ActionCommand",
+      "status": "not_selected_for_routine_pause_resume",
+      "meaning": "STOP is smooth emergency stop; START resumes after pause but completion status issue remains. CLEAR_PLANNING cancels planning, not safe stop. Routine trip pause/resume remains an explicitly derived occupant request."
+    },
+    {
+      "id": "autoware.mission.route",
+      "definition": "autoware.adapi_v1.SetRoutePoints",
+      "status": "declaration_only",
+      "meaning": "Map-frame goal pose and waypoints, not a text destination. ClearRoute is not a stop request."
+    }
+  ],
+  "limitations": [
+    "Static implementation review only. No runtime, map coordinate reference frame/unit validation, route replacement behavior, parking occupancy, planner acceptance or maneuver completion tested.",
+    "Do not invent a map pose or parking ID from an unresolved text destination.",
+    "Normal stop/resume distinct from emergency stop, MRM, planner cancellation and mode transitions."
+  ]
+}

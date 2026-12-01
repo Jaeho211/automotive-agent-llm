@@ -1,0 +1,14 @@
+{
+  "request_ad_destination": {
+    "kind": "derived_simulation_request",
+    "source": null,
+    "execution": "schema_only_no_actuation",
+    "mapping": "Unresolved research intent; no upstream payload."
+  },
+  "request_ad_trip_control": {
+    "kind": "derived_simulation_request",
+    "source": null,
+    "execution": "schema_only_no_actuation",
+    "mapping": "Unresolved research intent; no upstream payload."
+  }
+}

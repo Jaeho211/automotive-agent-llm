@@ -1,0 +1,26 @@
+{
+  "request_ad_valet_parking": {
+    "kind": "source_backed_request",
+    "source": "apollo.external_command.ValetParkingCommand",
+    "execution": "schema_only_no_actuation",
+    "mapping": "Selected request fields only; no serialization or endpoint call."
+  },
+  "request_ad_destination": {
+    "kind": "derived_simulation_request",
+    "source": null,
+    "execution": "schema_only_no_actuation",
+    "mapping": "Unresolved research intent; no upstream payload."
+  },
+  "request_ad_find_parking": {
+    "kind": "derived_simulation_request",
+    "source": null,
+    "execution": "schema_only_no_actuation",
+    "mapping": "Unresolved research intent; no upstream payload."
+  },
+  "request_ad_trip_control": {
+    "kind": "derived_simulation_request",
+    "source": null,
+    "execution": "schema_only_no_actuation",
+    "mapping": "Unresolved research intent; no upstream payload."
+  }
+}

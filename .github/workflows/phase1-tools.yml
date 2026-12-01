@@ -18,3 +18,5 @@ jobs:
       - run: node --test tests/phase1_tools.test.mjs
 
       - run: node scripts/build_ad_tools.mjs --verify
+
+      - run: node scripts/build_mission_tools.mjs --verify

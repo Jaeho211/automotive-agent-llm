@@ -478,5 +478,30 @@
     "derived": 1,
     "registry": "tools/autonomous-driving/registry.json",
     "deferred": "raw numeric target_speed, normal stop/resume, mission routing/parking and runtime endpoints"
+  },
+  "mission_extension": {
+    "registry": "tools/driving-mission/registry.json",
+    "source": {
+      "repository": "Jaeho211/automotive-api-catalog",
+      "commit": "eb09ed45d808aa3e3c9a6255cc02d2ea23f133b6",
+      "status": "v0.2.0-draft",
+      "artifacts": [
+        {
+          "path": "reports/autonomous-driving/apollo-catalog.json",
+          "git_blob_sha": "2f8882d4538b758c1f1513ce1d4bebbe66c4673e"
+        },
+        {
+          "path": "reports/autonomous-driving/mission-evidence.json",
+          "git_blob_sha": "7c8e5a71e338ea301a72f5a9e66b831176210870"
+        },
+        {
+          "path": "reports/autonomous-driving/autoware-catalog.json",
+          "git_blob_sha": "52f79d9630ce5f9c4dafc3417b6b479045a7db62"
+        }
+      ]
+    },
+    "source_backed": 2,
+    "derived": 3,
+    "scope": "initial schema subset; no runtime, geocoding, route replacement or motion execution"
   }
 }

@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "scope": "Inert single-turn request classification. No geocoding, route search, vehicle connection, planner calls or simulation of motion.",
+  "map_fixture": {
+    "id": "fictional_map_v1",
+    "note": "Completely invented Cartesian coordinates and parking identifiers for schema fixtures only. Not a real map; units/CRS not asserted. No place-name mapping.",
+    "poses": [
+      {
+        "x": 10,
+        "y": 20
+      },
+      {
+        "x": 30,
+        "y": 40
+      },
+      {
+        "x": 50,
+        "y": 60
+      }
+    ],
+    "parking_spot_ids": [
+      "SIM_P01",
+      "SIM_P02",
+      "SIM_P03"
+    ]
+  },
+  "profiles": [
+    {
+      "id": "mission_parked_v1",
+      "base": "parked",
+      "trip_state": "no_active_trip",
+      "raw_route": true,
+      "raw_parking": true,
+      "destination": [
+        "SET_DESTINATION"
+      ],
+      "find_parking": true,
+      "trip_control": []
+    },
+    {
+      "id": "mission_active_v1",
+      "base": "active",
+      "trip_state": "active",
+      "raw_route": false,
+      "raw_parking": true,
+      "destination": [
+        "CHANGE_DESTINATION"
+      ],
+      "find_parking": true,
+      "trip_control": [
+        "PAUSE_AT_SAFE_PLACE"
+      ]
+    },
+    {
+      "id": "mission_restricted_v1",
+      "base": "restricted",
+      "trip_state": "active",
+      "raw_route": false,
+      "raw_parking": false,
+      "destination": [
+        "CHANGE_DESTINATION"
+      ],
+      "find_parking": false,
+      "trip_control": [
+        "PAUSE_AT_SAFE_PLACE"
+      ]
+    },
+    {
+      "id": "mission_paused_v1",
+      "base": "active",
+      "trip_state": "paused",
+      "exclude_existing_ad": true,
+      "raw_route": false,
+      "raw_parking": false,
+      "destination": [
+        "CHANGE_DESTINATION"
+      ],
+      "find_parking": false,
+      "trip_control": [
+        "RESUME_EXISTING_TRIP"
+      ]
+    }
+  ],
+  "assumptions": "Static synthetic availability snapshots. Paused is not assumed parked: inherit active cabin filtering, remove existing maneuver/speed requests. Raw route restricted to no active trip because replacement behavior unverified. Pause/resume are abstract requests, not safety approval. Destination and parking strings are never resolved into coordinates or IDs."
+}

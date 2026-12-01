@@ -93,3 +93,7 @@ The target is no longer an ADAS-only vehicle. See [research target](docs/researc
 ## Initial AD schema extension
 
 94 tools in the registry universe: 91 unchanged AAOS tools, 2 source-backed AD requests and 1 derived speed preference. Source-only universe: 93. [AD contract](tools/autonomous-driving/README.md), [registry](tools/autonomous-driving/registry.json), [summary](tools/autonomous-driving/summary.json). Run `node scripts/build_ad_tools.mjs --verify`. Profile exports filter unavailable tools and parked-only writes. All AD requests are inert schema-classification records. No live execution or planner acceptance; routing, parking, normal stop/resume remain deferred.
+
+## Driving mission schema extension
+
+99 tools in the registry universe (95 source-backed, 4 derived). The 94-tool baseline is unchanged. Five mission tools cover explicit synthetic map pose/parking ID requests and derived named destination, parking assistance and ordinary trip pause/resume requests. See [mission contract](tools/driving-mission/README.md), [registry](tools/driving-mission/registry.json), [summary](tools/driving-mission/summary.json). Run `node scripts/build_mission_tools.mjs --verify`. No actual route, parking, geocoding or planner execution. Phase 1.3 benchmark design is the next milestone; infotainment and communication are not yet included.

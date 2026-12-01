@@ -1,0 +1,31 @@
+{
+  "registry_total": 99,
+  "source_backed_total": 95,
+  "derived_total": 4,
+  "profiles": {
+    "mission_parked_v1": {
+      "available": 95,
+      "source_only": 93,
+      "mission": 4,
+      "unavailable": 4
+    },
+    "mission_active_v1": {
+      "available": 92,
+      "source_only": 88,
+      "mission": 4,
+      "unavailable": 7
+    },
+    "mission_restricted_v1": {
+      "available": 89,
+      "source_only": 86,
+      "mission": 2,
+      "unavailable": 10
+    },
+    "mission_paused_v1": {
+      "available": 87,
+      "source_only": 85,
+      "mission": 2,
+      "unavailable": 12
+    }
+  }
+}
