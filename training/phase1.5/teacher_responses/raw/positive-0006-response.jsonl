@@ -1,0 +1,104 @@
+{"request_id":"train-20261201-000435","utterance":"앞유리 송풍 제상 꺼 줘."}
+{"request_id":"train-20261201-000436","utterance":"앞유리에 김이 서리네. 앞유리로 보내는 김서림 제거 바람을 켜 줘."}
+{"request_id":"train-20261201-000441","utterance":"운전석과 조수석 온도 연동 설정을 해제해 줘."}
+{"request_id":"train-20261201-000442","utterance":"앞좌석 두 쪽 온도가 같이 조절되도록 연동해 줄래?"}
+{"request_id":"train-20261201-000443","utterance":"앞좌석 온도 연동 풀어 줘."}
+{"request_id":"train-20261201-000444","utterance":"양쪽 온도를 따로 맞출 필요가 없으니 운전석과 조수석 온도 설정을 연동해 줘."}
+{"request_id":"train-20261201-000446","utterance":"Could you link the driver and front passenger temperature settings?"}
+{"request_id":"train-20261201-000447","utterance":"Unlink both front temperature zones."}
+{"request_id":"train-20261201-000448","utterance":"We prefer the same temperature, so enable synchronization between the two front climate zones."}
+{"request_id":"train-20261201-000449","utterance":"뒷유리 전기 열선을 켜 줘."}
+{"request_id":"train-20261201-000450","utterance":"뒷유리 열선 이제 꺼 줄래?"}
+{"request_id":"train-20261201-000451","utterance":"뒤 유리 열선 꺼 줘."}
+{"request_id":"train-20261201-000452","utterance":"뒤쪽 유리가 뿌옇게 보여. 뒷유리 김서림 제거 열선을 켜 줘."}
+{"request_id":"train-20261201-000453","utterance":"Enable the electric rear windshield defroster."}
+{"request_id":"train-20261201-000454","utterance":"Could you switch the heated rear window off?"}
+{"request_id":"train-20261201-000455","utterance":"Turn on rear window heating."}
+{"request_id":"train-20261201-000456","utterance":"The rear glass is clear now, so switch off its electric defroster."}
+{"request_id":"train-20261201-000457","utterance":"운전석 공조 송풍 세기를 7단으로 설정해 줘."}
+{"request_id":"train-20261201-000458","utterance":"조수석 쪽 바람을 1단으로 맞춰 줄래?"}
+{"request_id":"train-20261201-000459","utterance":"운전석 송풍 3단으로 해 줘."}
+{"request_id":"train-20261201-000460","utterance":"조수석 바람이 조금 더 필요해. 그쪽 공조 풍량을 4단으로 맞춰 줘."}
+{"request_id":"train-20261201-000461","utterance":"Set the driver's climate fan speed to level one."}
+{"request_id":"train-20261201-000462","utterance":"Could you put the front passenger fan on level seven?"}
+{"request_id":"train-20261201-000463","utterance":"Driver's fan to level four."}
+{"request_id":"train-20261201-000464","utterance":"The front passenger needs some airflow; set that side's fan to level five."}
+{"request_id":"train-20261201-000465","utterance":"앞좌석 양쪽 최대 냉방 모드를 켜 줘."}
+{"request_id":"train-20261201-000466","utterance":"운전석과 조수석 공조의 MAX A/C 모드를 해제해 줄래?"}
+{"request_id":"train-20261201-000467","utterance":"앞좌석 양쪽 맥스 에어컨 켜 줘."}
+{"request_id":"train-20261201-000468","utterance":"이제 충분히 시원해졌으니 앞좌석 양쪽 최대 냉방 모드는 꺼 줘."}
+{"request_id":"train-20261201-000469","utterance":"Disable maximum AC mode for both front climate zones."}
+{"request_id":"train-20261201-000470","utterance":"Could you switch on MAX AC for the driver and front passenger zones?"}
+{"request_id":"train-20261201-000471","utterance":"Turn off front MAX AC mode for both sides."}
+{"request_id":"train-20261201-000472","utterance":"It's quite hot in here; enable rapid cooling mode, MAX AC, for both front seats."}
+{"request_id":"train-20261201-000473","utterance":"앞좌석 양쪽 공조의 최대 제상 모드를 해제해 줘."}
+{"request_id":"train-20261201-000474","utterance":"운전석과 조수석 공조를 급속 제상 모드로 켜 줄래?"}
+{"request_id":"train-20261201-000475","utterance":"앞좌석 양쪽 MAX 제상 켜 줘."}
+{"request_id":"train-20261201-000476","utterance":"유리 습기가 다 없어졌어. 앞좌석 양쪽 공조의 급속 제상 모드를 꺼 줘."}
+{"request_id":"train-20261201-000477","utterance":"Enable maximum defrost for both front climate zones."}
+{"request_id":"train-20261201-000478","utterance":"Could you take both front zones out of MAX defrost mode?"}
+{"request_id":"train-20261201-000479","utterance":"Disable MAX defrost for both front zones."}
+{"request_id":"train-20261201-000480","utterance":"I'd like the glass cleared quickly; activate maximum defrost for both front climate zones."}
+{"request_id":"train-20261201-000481","utterance":"앞좌석 양쪽 공조 장치의 전원을 꺼 줘."}
+{"request_id":"train-20261201-000482","utterance":"운전석과 조수석 공조 장치를 켜 줄래?"}
+{"request_id":"train-20261201-000483","utterance":"앞좌석 공조 전원 켜 줘."}
+{"request_id":"train-20261201-000484","utterance":"바람이 필요 없으니 앞좌석 양쪽 공조 시스템 전원을 꺼 줘."}
+{"request_id":"train-20261201-000485","utterance":"Power on the climate control system serving both front seats."}
+{"request_id":"train-20261201-000486","utterance":"Would you switch off the climate control system for both front seats?"}
+{"request_id":"train-20261201-000487","utterance":"Power on HVAC for both front seats."}
+{"request_id":"train-20261201-000488","utterance":"The cabin feels comfortable without airflow; turn off the climate system serving the front seats."}
+{"request_id":"train-20261201-000490","utterance":"운전석 시트 열선 좀 꺼 줄래?"}
+{"request_id":"train-20261201-000492","utterance":"왼쪽 뒷자리가 춥다고 하네. 그쪽 시트 열선을 3단으로 맞춰 줘."}
+{"request_id":"train-20261201-000493","utterance":"Turn off the front passenger seat heater."}
+{"request_id":"train-20261201-000494","utterance":"Could you set the driver's seat heating to level three?"}
+{"request_id":"train-20261201-000495","utterance":"Right rear seat heat to level one."}
+{"request_id":"train-20261201-000497","utterance":"운전석 통풍 시트를 3단으로 설정해 줘."}
+{"request_id":"train-20261201-000498","utterance":"조수석 통풍 시트 이제 꺼 줄래?"}
+{"request_id":"train-20261201-000499","utterance":"왼쪽 뒷좌석 통풍 꺼 줘."}
+{"request_id":"train-20261201-000500","utterance":"오른쪽 뒷좌석이 답답하다고 하네. 그쪽 통풍 시트를 3단으로 켜 줘."}
+{"request_id":"train-20261201-000501","utterance":"Set the left rear seat ventilation to level three."}
+{"request_id":"train-20261201-000502","utterance":"Could you switch off the driver's seat ventilation?"}
+{"request_id":"train-20261201-000503","utterance":"Front passenger seat ventilation to level three."}
+{"request_id":"train-20261201-000504","utterance":"The airflow in the right rear seat is bothering me; turn that seat's ventilation off."}
+{"request_id":"train-20261201-000505","utterance":"스티어링 휠 열선을 꺼 줘."}
+{"request_id":"train-20261201-000506","utterance":"핸들 열선 3단으로 맞춰 줄래?"}
+{"request_id":"train-20261201-000507","utterance":"핸들 열선 3단으로."}
+{"request_id":"train-20261201-000508","utterance":"손이 충분히 따뜻해졌으니 핸들 열선을 꺼 줘."}
+{"request_id":"train-20261201-000509","utterance":"Switch off the steering wheel heater."}
+{"request_id":"train-20261201-000510","utterance":"Could you put the steering wheel heater on level three?"}
+{"request_id":"train-20261201-000511","utterance":"Steering wheel heat to level one."}
+{"request_id":"train-20261201-000512","utterance":"My hands feel a little cold; set the steering wheel heating to level two."}
+{"request_id":"train-20261201-000513","utterance":"온도 표시 단위를 화씨로 바꿔 줘."}
+{"request_id":"train-20261201-000514","utterance":"온도가 섭씨로 표시되게 설정해 줄래?"}
+{"request_id":"train-20261201-000515","utterance":"온도 표시 화씨로."}
+{"request_id":"train-20261201-000516","utterance":"섭씨가 더 익숙하니까 온도 표시 단위를 섭씨로 맞춰 줘."}
+{"request_id":"train-20261201-000517","utterance":"Set the temperature display unit to Fahrenheit."}
+{"request_id":"train-20261201-000518","utterance":"Could you change the displayed temperature units to Celsius?"}
+{"request_id":"train-20261201-000519","utterance":"Display temperatures in Fahrenheit."}
+{"request_id":"train-20261201-000520","utterance":"I find Celsius easier to read; switch the temperature display unit to Celsius."}
+{"request_id":"train-20261201-000522","utterance":"운전석 설정 온도를 섭씨 26도로 맞춰 줄래?"}
+{"request_id":"train-20261201-000523","utterance":"운전석 온도 섭씨 22도로 맞춰 줘."}
+{"request_id":"train-20261201-000524","utterance":"조수석 쪽이 춥다고 해서 그쪽 설정 온도를 섭씨 28도로 맞춰 줘."}
+{"request_id":"train-20261201-000525","utterance":"Set the driver's climate target temperature to 16 degrees Celsius."}
+{"request_id":"train-20261201-000527","utterance":"Set passenger temperature to 26 Celsius."}
+{"request_id":"train-20261201-000529","utterance":"조수석 발밑 조명 스위치를 꺼짐으로 설정해 줘."}
+{"request_id":"train-20261201-000530","utterance":"운전석 발밑등 스위치 켜 줘 볼래?"}
+{"request_id":"train-20261201-000531","utterance":"오른쪽 뒷좌석 발밑등 스위치 켜 줘."}
+{"request_id":"train-20261201-000532","utterance":"왼쪽 뒷자리를 좀 어둡게 하고 싶으니 그쪽 발밑등 스위치를 꺼 줘."}
+{"request_id":"train-20261201-000533","utterance":"Set the left rear footwell light switch to on."}
+{"request_id":"train-20261201-000534","utterance":"Could you turn the right rear footwell light switch off?"}
+{"request_id":"train-20261201-000535","utterance":"Front passenger footwell switch on, please."}
+{"request_id":"train-20261201-000536","utterance":"I'd prefer less light near my feet; switch the driver's footwell light setting to off."}
+{"request_id":"train-20261201-000537","utterance":"오른쪽 뒷창문 차일드락을 해제해 줘."}
+{"request_id":"train-20261201-000538","utterance":"왼쪽 뒤 창문 버튼을 못 쓰게 차일드락 걸어 줄래?"}
+{"request_id":"train-20261201-000539","utterance":"오른쪽 뒷창문 차일드락 걸어 줘."}
+{"request_id":"train-20261201-000540","utterance":"왼쪽 뒤에 앉은 사람이 창문을 조작할 수 있게 그쪽 창문 차일드락을 풀어 줘."}
+{"request_id":"train-20261201-000541","utterance":"Release the left rear window child lock."}
+{"request_id":"train-20261201-000542","utterance":"Could you engage the right rear window child lock?"}
+{"request_id":"train-20261201-000543","utterance":"Unlock the right rear window controls."}
+{"request_id":"train-20261201-000544","utterance":"I don't want the left rear window accidentally operated; engage its child lock."}
+{"request_id":"train-20261201-000545","utterance":"운전석 창문을 완전히 열어 줘."}
+{"request_id":"train-20261201-000550","utterance":"Could you roll the left rear window all the way down?"}
+{"request_id":"train-20261201-000552","utterance":"I'd like fresh air on the passenger side; open the front passenger window fully."}
+{"request_id":"train-20261201-000557","utterance":"Report the actual illumination state of the cabin lights."}
+{"request_id":"train-20261201-000558","utterance":"Would you check whether the lights inside the cabin are lit?"}

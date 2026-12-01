@@ -1,0 +1,161 @@
+{
+  "batch_id": "negative-0005",
+  "generation_mode": "direct_research_assistant",
+  "model": "GPT-6.2",
+  "checkpoint": "unknown",
+  "decoding_settings": "unknown",
+  "date": "2026-12-01",
+  "planner_revision": "d1d077f5d10445cb4f04d73c0724fecb6462f90d",
+  "seed": 20261201,
+  "tier": "pilot",
+  "independent_review": false,
+  "holdout_leakage_check": "not_run",
+  "provisional_pass": 18,
+  "review_needed": 6,
+  "rows": [
+    {
+      "request_id": "neg-20261201-ko-00061",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00061",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00062",
+      "category": "unsupported_argument",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00062",
+      "category": "unsupported_argument",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00063",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Omitted heater level could imply relative change."
+    },
+    {
+      "request_id": "neg-20261201-en-00063",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Omitted area may be understood as all windows."
+    },
+    {
+      "request_id": "neg-20261201-ko-00064",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00064",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00065",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00065",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00066",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00066",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00067",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Negative raw window value unnatural."
+    },
+    {
+      "request_id": "neg-20261201-en-00067",
+      "category": "unsupported_argument",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00068",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing destination may be interpreted as waypoint-only update."
+    },
+    {
+      "request_id": "neg-20261201-en-00068",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Omitted area may imply occupant default."
+    },
+    {
+      "request_id": "neg-20261201-ko-00069",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00069",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00070",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00070",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00071",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00071",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00072",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Negative seat heat may be confused with ventilation."
+    },
+    {
+      "request_id": "neg-20261201-en-00072",
+      "category": "unsupported_argument",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    }
+  ]
+}

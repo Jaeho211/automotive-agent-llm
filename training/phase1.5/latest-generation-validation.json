@@ -1,38 +1,40 @@
 {
   "validated": {
     "status": "structural_pass_only",
-    "rows": 576,
-    "positive": 456,
-    "negative": 120,
+    "rows": 704,
+    "positive": 560,
+    "negative": 144,
     "by_language": {
-      "ko": 288,
-      "en": 288
+      "ko": 352,
+      "en": 352
     },
     "by_category": {
-      "positive": 456,
-      "unavailable_tool": 24,
-      "unsupported_argument": 24,
-      "needs_clarification": 24,
-      "out_of_scope": 24,
-      "multi_call_out_of_scope": 24
+      "positive": 560,
+      "unavailable_tool": 30,
+      "unsupported_argument": 30,
+      "needs_clarification": 28,
+      "out_of_scope": 28,
+      "multi_call_out_of_scope": 28
     },
     "final_accepted": 0,
     "semantic_review": "separate_required",
     "holdout_leakage": "not_run"
   },
   "latest": {
-    "provisional": 99,
-    "reviewNeeded": 29
+    "provisional": 108,
+    "reviewNeeded": 20
   },
   "newNegativeCategories": {
-    "out_of_scope": 6,
-    "multi_call_out_of_scope": 6,
-    "unavailable_tool": 4,
-    "unsupported_argument": 4,
-    "needs_clarification": 4
+    "unavailable_tool": 6,
+    "unsupported_argument": 6,
+    "needs_clarification": 4,
+    "out_of_scope": 4,
+    "multi_call_out_of_scope": 4
   },
   "positive_tool_coverage": {
-    "covered": 59,
+    "covered": 69,
     "total": 69
-  }
+  },
+  "validation_method": "Previous 576-row CI passed; actual frozen planner and validateResponses executed on 128 new rows; strict parser, ID and normalized duplicate checks replayed across 704 rows after correcting one staged exact duplicate. Full new CLI/CI pending.",
+  "prepublication_duplicate_rewrites": 1
 }
