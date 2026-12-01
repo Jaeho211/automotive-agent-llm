@@ -1,0 +1,32 @@
+{"request_id":"train-20261201-000521","utterance":"조수석 설정 온도를 섭씨 16도로 맞춰 줘."}
+{"request_id":"train-20261201-000526","utterance":"Could you set the front passenger's temperature to 22 degrees Celsius?"}
+{"request_id":"train-20261201-001075","utterance":"운전석 섭씨 18도로 맞춰 줘."}
+{"request_id":"train-20261201-000528","utterance":"I'd like it a little cozier; set the driver's temperature to 28 degrees Celsius."}
+{"request_id":"train-20261201-000549","utterance":"Close the right rear window all the way."}
+{"request_id":"train-20261201-001098","utterance":"오른쪽 뒷유리창 위치를 50으로 맞춰 줄래?"}
+{"request_id":"train-20261201-000551","utterance":"Driver's window position to 50, please."}
+{"request_id":"train-20261201-000548","utterance":"환기하고 싶은데 오른쪽 뒷유리창을 끝까지 열어 줘."}
+{"request_id":"train-20261201-000489","utterance":"오른쪽 뒷좌석 열선을 3단으로 켜 줘."}
+{"request_id":"train-20261201-001046","utterance":"Would you turn off the right rear seat heater?"}
+{"request_id":"train-20261201-000491","utterance":"조수석 열선 1단으로."}
+{"request_id":"train-20261201-000496","utterance":"I'd rather not have the extra heat, so turn off the left rear seat heater."}
+{"request_id":"train-20261201-000421","utterance":"Turn off the air conditioning for both front seats."}
+{"request_id":"train-20261201-001522","utterance":"앞좌석 양쪽 에어컨을 켜 줄래?"}
+{"request_id":"train-20261201-000423","utterance":"AC on for both front seats."}
+{"request_id":"train-20261201-000420","utterance":"찬 바람은 그만 쐬고 싶어. 앞좌석 양쪽 에어컨을 꺼 줘."}
+{"request_id":"train-20261201-000369","utterance":"실내등 스위치를 켜짐 모드로 설정해 줘."}
+{"request_id":"train-20261201-000374","utterance":"Could you switch the cabin light setting to off?"}
+{"request_id":"train-20261201-000371","utterance":"실내등 스위치 자동으로."}
+{"request_id":"train-20261201-000928","utterance":"I'd like to keep the cabin lights on, so set the light switch to on."}
+{"request_id":"train-20261201-000357","utterance":"Pull over safely at the roadside."}
+{"request_id":"train-20261201-000906","utterance":"지금 차선 그대로 유지해 줄래?"}
+{"request_id":"train-20261201-000359","utterance":"Stay in this lane."}
+{"request_id":"train-20261201-000356","utterance":"오른쪽 차선으로 가고 싶은데, 안전하게 오른쪽으로 차선 변경해 줘."}
+{"request_id":"train-20261201-000337","utterance":"목적지를 푸른별 문화관으로 바꾸고 새봄 공원, 솔빛 도서관 순서로 경유해 줘."}
+{"request_id":"train-20261201-000342","utterance":"Could you change our destination to Maple Plaza and go via Willow Park, then Cedar Library?"}
+{"request_id":"train-20261201-000891","utterance":"목적지 솔빛 도서관으로 변경, 가람 광장 경유."}
+{"request_id":"train-20261201-000344","utterance":"I'd rather end up at Cedar Library; change the destination and go through Maple Plaza first, then Willow Park."}
+{"request_id":"train-20261201-000349","utterance":"Set a new route to x ten, y twenty, via x fifty, y sixty, then x thirty, y forty."}
+{"request_id":"train-20261201-000346","utterance":"엑스 50, 와이 60을 거쳐 엑스 30, 와이 40으로 가는 새 경로를 잡아 줄래?"}
+{"request_id":"train-20261201-000351","utterance":"New route to x fifty, y sixty, via x thirty, y forty, then x ten, y twenty."}
+{"request_id":"train-20261201-001452","utterance":"지도에서 정해 둔 지점으로 가고 싶어. 엑스 50, 와이 60을 목적 좌표로 새 경로를 잡아 줘."}

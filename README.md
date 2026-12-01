@@ -112,8 +112,12 @@ The owner selected Qwen3.5-0.8B as the primary model before benchmark inference.
 
 ## Phase 1.5.1 — SFT dataset specification
 
-[Dataset specification](training/phase1.5/README.md), [machine-readable policy](training/phase1.5/policy.json), and [ChatGPT UI teacher template](training/phase1.5/teacher-prompt.md). Owner selected 50:50 Korean/English, four natural speech styles, uniform seen-tool positives and manual ChatGPT teacher. Proposed pilot/main sizes are 2,070/8,280 (20% no-call). Specification only; no samples or teacher batches generated. Phase 1.5.2 implements label-first planner; GPU baseline remains pending.
+[Dataset specification](training/phase1.5/README.md), [machine-readable policy](training/phase1.5/policy.json), and [ChatGPT UI teacher template](training/phase1.5/teacher-prompt.md). Owner selected 50:50 Korean/English, four natural speech styles, uniform seen-tool positives and direct research assistant generation (v1.1 supersedes manual teacher). Proposed pilot/main sizes are 2,070/8,280 (20% no-call). Specification and raw pilot generation; no finalized SFT corpus. Phase 1.5.2 implements label-first planner; GPU baseline remains pending.
 
 ### Phase 1.5.2 — Positive label and argument planner
 
-[Planner](scripts/plan_phase1_training.mjs), [verification summary](training/phase1.5/planner-verification.json). Generate 1,656 pilot or 6,624 main positive slots with exact per-tool/language/style allocation and coverage-aware schema sampling. Plans and teacher packets are written outside the repository. Negative planning and generated utterances remain pending. See the Phase 1.5 specification for commands and limitations.
+[Planner](scripts/plan_phase1_training.mjs), [verification summary](training/phase1.5/planner-verification.json). Generate 1,656 pilot or 6,624 main positive slots with exact per-tool/language/style allocation and coverage-aware schema sampling. Plans and teacher packets are written outside the repository. Negative planning and final validated utterances remain pending. See the Phase 1.5 specification for commands and limitations.
+
+### Phase 1.5.3 — Direct generation
+
+The research assistant now generates utterances directly; the separate ChatGPT teacher chat is canceled. Two disjoint raw positive batches total 64 slots. [Stress test review](training/phase1.5/teacher_responses/reviews/positive-stress-0001.json) records structural checks and provisional self-review. Independent review and final leakage checks remain pending.

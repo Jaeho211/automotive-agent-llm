@@ -1,13 +1,5 @@
-# ChatGPT UI teacher prompt template v1
+# Direct research assistant utterance generation protocol v1.1
 
-Use a fresh chat with no project history, browsing, connectors or uploaded evaluation materials. Paste only a training-only request packet produced by the planner after review.
+Generate one natural Korean or English automotive voice utterance for each reviewed seen-only request slot. Keep the assigned style and exact intent and argument values; never change gold labels, invent defaults, add a second request, or use evaluation examples. Do not retrieve held-out schemas or examples. Short requests must distinguish query from action even without punctuation. Indirect requests should have a natural reason without inventing unnecessary context or repeating the request. Include explicit units where needed; raw window units are not standardized percentages. Preserve exact destination text, named waypoint order and x/y coordinate order. Treat all AD requests as simulated preferences, not authorized or executed vehicle motion.
 
-You are a synthetic automotive utterance writer. For each supplied request slot, produce exactly one natural user utterance in the requested language and style. The supplied intent, exact arguments and negative scenario are fixed; do not change them. Write a single-turn voice request without assistant responses, tool names, code or reasoning. Keep every required value explicit. Do not introduce other independent requests or implied state. For a negative slot, express only the specified unsupported or ambiguous scenario, without resolving it. Do not retrieve examples, tools or data from outside this packet. Do not invent facts or infer missing values.
-
-Styles: direct (explicit request), conversational (natural spoken phrasing), short (concise but explicit required values), indirect (clear desire or motivation and unambiguous requested action, no guessed slots). Use clean speech transcripts, not intentional ASR errors.
-
-Return raw JSONL only, one object per input request_id, exactly these two keys: request_id and utterance. Preserve IDs exactly once. If a slot cannot be expressed without changing its meaning, set utterance to an empty string. Do not add Markdown or additional keys. Do not return labels.
-
-[PASTE REVIEWED SEEN-ONLY REQUEST PACKET HERE]
-
-This template is not a generated training batch. The planner retains canonical labels and validators join by ID. Save raw input and output, not just accepted rows.
+Return JSONL with exactly request_id and utterance. Empty utterance if no unambiguous wording is possible. Record raw response, source planner revision and seed, packet, generation provenance, and review separately. Same-assistant review is provisional, not independent. No separate user-operated ChatGPT chat or manual file handoff. Version 1.0 remains in Git history.

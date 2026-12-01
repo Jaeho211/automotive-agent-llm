@@ -1,16 +1,18 @@
 {
-  "version": "1.0",
-  "status": "specified_not_generated",
+  "version": "1.1",
+  "status": "positive_generation_in_progress",
   "track": "expanded",
   "student": "Qwen/Qwen3.5-0.8B",
   "teacher": {
-    "interface": "ChatGPT chat UI",
-    "mode": "manual_batches",
+    "interface": "research assistant direct generation",
+    "mode": "direct_batches",
     "output_fields": [
       "request_id",
       "utterance"
     ],
-    "batch_size_suggested": 32
+    "batch_size_suggested": 32,
+    "independent_review_required_for_final_acceptance": true,
+    "context_isolation_guaranteed": false
   },
   "language_weights": {
     "ko": 0.5,
