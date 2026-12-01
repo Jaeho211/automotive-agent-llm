@@ -1,4 +1,4 @@
-# Automotive Agent Lab — local research dashboard
+# Automotive Agent Lab — research dashboard
 
 The project owner requested a web page showing how training data is composed. This initial dashboard reads actual checked-in registry, property review, capability schemas and pilot aggregate summary. There is no SFT corpus or measured model report in the repository at this revision. The training generation flow is explicitly planned, not completed.
 
@@ -13,7 +13,7 @@ node web/build.mjs
 python3 -m http.server 8080 --bind 127.0.0.1 --directory web/dist
 ```
 
-Then open http://127.0.0.1:8080/ if using the server. No npm install, external assets, backend, or network service is required. The output is one self-contained HTML file and is gitignored. Rebuild after research artifacts change. The dashboard is private/local; do not upload to public GitHub Pages or share the output externally. Full registry schemas, including held-out definitions, are visible to research reviewers; **never use this dashboard or its build output as teacher/SFT input**.
+Then open http://127.0.0.1:8080/ if using the server. No npm install, external assets, backend, or network service is required. The output is one self-contained HTML file and is gitignored. Rebuild after research artifacts change. The dashboard can be opened locally or published via the GitHub Pages workflow. The published artifact contains the registry, schemas and aggregate pilot statistics, not evaluation examples or labels. The now-public source repository itself contains existing pilot cases and labels; this pilot is exposed, so reserve a fresh private holdout for final evaluation. Full registry schemas, including held-out definitions, are visible to research reviewers; **never use this dashboard or its build output as teacher/SFT input**.
 
 ## Views
 
@@ -37,4 +37,8 @@ This is an illustrative adapter, not an existing SFT dataset schema. Import is l
 
 ## Implementation
 
-Dependency-free static HTML/CSS/JavaScript, with a Node.js generator. This is a deliberate simpler alternative to React/Vite for the first local artifact; no API server or deployment. The generator joins registry and split rows, checks profile availability and aggregate counts, and embeds only allowed fields. No public deployment or physical vehicle operation is configured. Data extraction was exercised in-session against actual repository JSON; local Node build, browser rendering and end-to-end interaction have not been executed here.
+Dependency-free static HTML/CSS/JavaScript, with a Node.js generator. This is a deliberate simpler alternative to React/Vite for the first local artifact; no API server. The generator joins registry and split rows, checks profile availability and aggregate counts, and embeds only allowed fields. No physical vehicle operation is configured. Data extraction was exercised in-session against actual repository JSON; local Node build, browser rendering and end-to-end interaction have not been executed here.
+
+## GitHub Pages
+
+In Settings → Pages → Build and deployment, select **GitHub Actions** as the source. Run the **Deploy research dashboard** workflow from Actions (main), or push a commit to main. The workflow builds and checks the static artifact and publishes only `web/dist`. Expected project URL: https://jaeho211.github.io/automotive-agent-llm/ . Deployment success must be confirmed in Actions. Do not upload confidential training records to the public repository. The dashboard is not a source for teacher prompts or training data; it includes held-out tool definitions.

@@ -108,4 +108,4 @@ The owner selected Qwen3.5-0.8B as the primary model before benchmark inference.
 
 ## Research dashboard
 
-[Automotive Agent Lab](web/README.md) is a private local static dashboard for source selection, registry, profile schemas, planned data generation and aggregate pilot analytics. Build with `node web/build.mjs` and open `web/dist/index.html`. SFT data and measured model results are not yet present. Do not publish the dashboard or feed it into SFT/teacher prompts.
+[Automotive Agent Lab](web/README.md) is a static dashboard for source selection, registry, profile schemas, planned data generation and aggregate pilot analytics. Build with `node web/build.mjs` and open `web/dist/index.html`. SFT data and measured model results are not yet present. The GitHub Pages workflow publishes only the generated static dashboard: https://jaeho211.github.io/automotive-agent-llm/ (once Pages is enabled). Never feed dashboard content into SFT/teacher prompts. The public repository itself contains the existing pilot cases and labels; treat that pilot as publicly exposed and reserve a new private holdout for final evaluation.

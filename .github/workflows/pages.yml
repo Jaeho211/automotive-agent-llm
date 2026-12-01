@@ -1,0 +1,66 @@
+name: Deploy research dashboard
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build static dashboard
+        run: node web/build.mjs
+      - name: Verify public artifact
+        run: |
+          node --check web/app.js
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync,readdirSync} from 'node:fs';
+          assert.deepEqual(readdirSync('web/dist'), ['index.html']);
+          const html=readFileSync('web/dist/index.html','utf8');
+          const match=html.match(/<script type="application\/json" id="research-data">([\s\S]*?)<\/script>/);
+          assert.ok(match,'embedded dataset missing');
+          const data=JSON.parse(match[1]);
+          assert.ok(data.tools.length && data.api.length);
+          assert.deepEqual(Object.keys(data.pilot).sort(),['coverage','families']);
+          for(const track of Object.values(data.tracks)){
+            assert.deepEqual(Object.keys(track.pilot).sort(),['by_category','by_language','by_split','cases','negative','positive']);
+            for(const name of ['by_category','by_language','by_split']){
+              assert.ok(Object.values(track.pilot[name]).every(Number.isInteger));
+            }
+          }
+          assert.deepEqual(data.training.samples,[]);
+          assert.equal(data.training.status,'not_generated');
+          assert.ok(!html.includes('/*__DATA__*/'));
+          console.log('Public artifact checks passed.');
+          JS
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
