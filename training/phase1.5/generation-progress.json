@@ -1,9 +1,14 @@
 {
-  "raw_positive_slots": 64,
+  "raw_positive_slots": 160,
   "stress_slots": 32,
   "stress_provisional_pass": 30,
   "stress_review_needed": 2,
   "final_accepted": 0,
   "independent_review": false,
-  "holdout_leakage_checked": false
+  "holdout_leakage_checked": false,
+  "raw_negative_slots": 32,
+  "raw_total_slots": 192,
+  "structural_pass": 192,
+  "latest_batch_provisional_pass": 112,
+  "latest_batch_review_needed": 16
 }

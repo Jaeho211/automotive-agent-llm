@@ -45,15 +45,20 @@
   },
   "validated": {
     "status": "structural_pass_only",
-    "rows": 64,
-    "positive": 64,
-    "negative": 0,
+    "rows": 192,
+    "positive": 160,
+    "negative": 32,
     "by_language": {
-      "ko": 32,
-      "en": 32
+      "ko": 96,
+      "en": 96
     },
     "by_category": {
-      "positive": 64
+      "positive": 160,
+      "unavailable_tool": 8,
+      "unsupported_argument": 6,
+      "needs_clarification": 6,
+      "out_of_scope": 6,
+      "multi_call_out_of_scope": 6
     },
     "final_accepted": 0,
     "semantic_review": "separate_required",

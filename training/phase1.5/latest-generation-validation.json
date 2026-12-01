@@ -1,0 +1,34 @@
+{
+  "validated": {
+    "status": "structural_pass_only",
+    "rows": 192,
+    "positive": 160,
+    "negative": 32,
+    "by_language": {
+      "ko": 96,
+      "en": 96
+    },
+    "by_category": {
+      "positive": 160,
+      "unavailable_tool": 8,
+      "unsupported_argument": 6,
+      "needs_clarification": 6,
+      "out_of_scope": 6,
+      "multi_call_out_of_scope": 6
+    },
+    "final_accepted": 0,
+    "semantic_review": "separate_required",
+    "holdout_leakage": "not_run"
+  },
+  "latest": {
+    "provisional": 112,
+    "reviewNeeded": 16
+  },
+  "newNegativeCategories": {
+    "unavailable_tool": 8,
+    "unsupported_argument": 6,
+    "needs_clarification": 6,
+    "out_of_scope": 6,
+    "multi_call_out_of_scope": 6
+  }
+}

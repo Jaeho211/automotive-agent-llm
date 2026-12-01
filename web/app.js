@@ -49,10 +49,10 @@ const pp=panel("Phase 1.5.2 · Positive label planner");
 pp.append(table(["Tier","Positive slots","Label families","Tool-profile","Numeric boundary","Argument values"],Object.entries(spec.planner).map(([id,v])=>[id,v.positive,v.unique_label_families,v.profile_coverage.join("/"),v.boundary_coverage.join("/"),v.argument_value_coverage.join("/")])),el("small","","실제 Registry 기반 in-session 검증 결과. 경계값/argument coverage는 전체 profile 합산 marginal feature 기준이며 실제 발화나 학습 데이터 수가 아닙니다. Pilot teacher packet "+spec.pilot_teacher_batches+"개 기준 · 원본 생성 슬롯 "+spec.generation.raw_positive_slots+"개 · No-call label 계획 구현."));
 root.append(pp);
 const g=spec.generation,gp=panel("Phase 1.5.3 · Direct generation");
-gp.append(table(["Metric","Count"],[["Raw positive slots",g.raw_positive_slots],["Stress provisional pass",g.stress_provisional_pass],["Stress review needed",g.stress_review_needed],["Final accepted",g.final_accepted]]),el("small","","동일 Assistant의 1차 자체 검수. 독립 검수 및 평가 데이터 누출 검사 미실시. 원본 발화는 배포 데이터에 포함하지 않습니다."));
+gp.append(table(["Metric","Count"],[["Raw positive slots",g.raw_positive_slots],["Raw no-call slots",g.raw_negative_slots],["Latest batch provisional pass",g.latest_batch_provisional_pass],["Latest batch review needed",g.latest_batch_review_needed],["Stress provisional pass",g.stress_provisional_pass],["Stress review needed",g.stress_review_needed],["Final accepted",g.final_accepted]]),el("small","","동일 Assistant의 1차 자체 검수. 독립 검수 및 평가 데이터 누출 검사 미실시. 원본 발화는 배포 데이터에 포함하지 않습니다."));
 root.append(gp);
 const neg=spec.negativePlan,np=panel("Phase 1.5.4–1.5.5 · No-call plan and structural validation");
-np.append(table(["Category","Pilot","Main"],Object.keys(neg.pilot.by_category).map(c=>[c,neg.pilot.by_category[c],neg.main.by_category[c]])),el("p","muted","구조 검증 통과 "+neg.structural_pass+"개 · No-call 발화 생성 0개 · 최종 승인 0개"),el("small","","No-call scenario plan only. Independent semantic review and leakage checks remain pending."));
+np.append(table(["Category","Pilot","Main"],Object.keys(neg.pilot.by_category).map(c=>[c,neg.pilot.by_category[c],neg.main.by_category[c]])),el("p","muted","구조 검증 통과 "+neg.structural_pass+"개 · No-call 발화 생성 "+g.raw_negative_slots+"개 · 최종 승인 0개"),el("small","","No-call scenarios and raw utterances; independent semantic review and leakage checks remain pending."));
 root.append(np);
 const p=panel("Label-first generation design · Phase 1.5 예정"),steps=el("div","steps");[
 ["API evidence","Pinned source catalog → property / operation review (완료)"],
@@ -60,7 +60,7 @@ const p=panel("Label-first generation design · Phase 1.5 예정"),steps=el("div
 ["Train scope","Seen tool family만 선택; held-out schema는 distractor에도 노출 금지 (정책 정의)"],
 ["Intent & arguments","Seen-only label/argument planner 구현 · profile별 schema 검증 (in-session PASS)"],
 ["Utterance generation","Seen-only label packet → 연구 Assistant 직접 발화 생성 · ID 기반 결합 (진행 중)"],
-["No-call generation","5개 No-call category scenario planner 구현 · 실제 발화 미생성"],
+["No-call generation","5개 No-call category scenario planner 구현 · 발화 생성 진행 중"],
 ["Quality gate","Strict JSONL/ID/schema/profile 검증 구현 · semantic/leakage 독립 검수 예정"],
 ["SFT serialization","SIP input + canonical tool_calls output; 학습 데이터와 evaluation 분리 (예정)"]].forEach(([a,b],i)=>steps.append(add(el("div","step"),el("div","step-no",i+1),add(el("div"),el("h3","",a),el("p","muted",b)))));p.append(steps);root.append(p,notice("학습 데이터 생성 방식은 계획이며 아직 생성/검증된 SFT corpus가 아닙니다."));
 const example=panel("Illustrative record · 학습 데이터 아님"),t=toolsByName.get("set_hvac_temperature_set"),profile="synthetic_phev_v1";example.append(el("p","utterance","운전석 온도를 23도로 맞춰줘."),el("p","muted","설명용 신규 가상 발화 · 실제 Seen Tool Schema 사용"),pre({profile,tool_calls:[{name:t.name,arguments:{area:"ROW_1_LEFT",value:23}}]}),el("h3","","Profile schema"),pre(t.schemas[profile]));root.append(example)}
