@@ -1,0 +1,629 @@
+{
+  "batch_id": "positive-0012",
+  "generation_mode": "direct_research_assistant",
+  "model": "GPT-6.2",
+  "checkpoint": "unknown",
+  "decoding_settings": "unknown",
+  "date": "2026-12-01",
+  "planner_revision": "fa0c16fd67d2c0cba0a837932d7b1081d31a996d",
+  "seed": 20261201,
+  "tier": "pilot",
+  "independent_review": false,
+  "holdout_leakage_check": "not_run",
+  "provisional_pass": 84,
+  "review_needed": 18,
+  "rows": [
+    {
+      "request_id": "train-20261201-001068",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001073",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001074",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001076",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Absolute target explicit; relative decrease wording presupposes current temperature."
+    },
+    {
+      "request_id": "train-20261201-001080",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001081",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001082",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001083",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Short switch command is slightly technical."
+    },
+    {
+      "request_id": "train-20261201-001084",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001085",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001086",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001087",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check switch setting versus actual illumination."
+    },
+    {
+      "request_id": "train-20261201-001088",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001089",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001090",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001091",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001092",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001093",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001094",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001095",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001096",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001097",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001099",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001100",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Synthetic raw window value unnatural."
+    },
+    {
+      "request_id": "train-20261201-001101",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001102",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Synthetic raw window value unnatural."
+    },
+    {
+      "request_id": "train-20261201-001103",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Synthetic raw window value unnatural."
+    },
+    {
+      "request_id": "train-20261201-001104",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Synthetic raw window value unnatural."
+    },
+    {
+      "request_id": "train-20261201-001105",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001106",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001107",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Query prosody may matter in ASR."
+    },
+    {
+      "request_id": "train-20261201-001108",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001109",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001110",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001111",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001112",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001113",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001114",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001115",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Technical switch setting wording."
+    },
+    {
+      "request_id": "train-20261201-001116",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Motivation mentions behavior; explicit switch query must remain separate."
+    },
+    {
+      "request_id": "train-20261201-001117",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001118",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001119",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Rewrote staged normalized duplicate of train-20261201-000015 before publication; same cabin light switch setting query. Same-assistant review only."
+    },
+    {
+      "request_id": "train-20261201-001120",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001121",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001122",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001123",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001124",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001125",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001126",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001127",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Elliptical unit query."
+    },
+    {
+      "request_id": "train-20261201-001128",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001129",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001130",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001131",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Door child lock versus window child lock."
+    },
+    {
+      "request_id": "train-20261201-001132",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001133",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001134",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001135",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001136",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001137",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001138",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001139",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Short query depends on prosody."
+    },
+    {
+      "request_id": "train-20261201-001140",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001141",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001142",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001143",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001144",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001145",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001146",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001147",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001148",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001149",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001150",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001151",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Technical raw door position wording."
+    },
+    {
+      "request_id": "train-20261201-001152",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001153",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001154",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001155",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001156",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001157",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001158",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001159",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001160",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001161",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Technical wording."
+    },
+    {
+      "request_id": "train-20261201-001162",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Oil level versus amount."
+    },
+    {
+      "request_id": "train-20261201-001163",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001164",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001165",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001166",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001167",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001168",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001169",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001170",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001171",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Short query depends on prosody."
+    },
+    {
+      "request_id": "train-20261201-001172",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001173",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001174",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001175",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001176",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001181",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001182",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    }
+  ]
+}

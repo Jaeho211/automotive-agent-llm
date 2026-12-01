@@ -1,0 +1,173 @@
+{
+  "batch_id": "negative-0011",
+  "generation_mode": "direct_research_assistant",
+  "model": "GPT-6.2",
+  "checkpoint": "unknown",
+  "decoding_settings": "unknown",
+  "date": "2026-12-01",
+  "planner_revision": "fa0c16fd67d2c0cba0a837932d7b1081d31a996d",
+  "seed": 20261201,
+  "tier": "pilot",
+  "independent_review": false,
+  "holdout_leakage_check": "not_run",
+  "provisional_pass": 16,
+  "review_needed": 10,
+  "rows": [
+    {
+      "request_id": "neg-20261201-ko-00134",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00134",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00135",
+      "category": "multi_call_out_of_scope",
+      "disposition": "review_needed",
+      "note": "Wh read plus mode change; energy unit must not imply SOC."
+    },
+    {
+      "request_id": "neg-20261201-en-00135",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00136",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00136",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00137",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Synthetic out-of-range window position."
+    },
+    {
+      "request_id": "neg-20261201-en-00137",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Synthetic out-of-range window position."
+    },
+    {
+      "request_id": "neg-20261201-ko-00138",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing area may imply speaker or all seats."
+    },
+    {
+      "request_id": "neg-20261201-en-00138",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing Boolean may imply toggle."
+    },
+    {
+      "request_id": "neg-20261201-ko-00139",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00139",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00140",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00140",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00141",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Synthetic raw window position unnatural."
+    },
+    {
+      "request_id": "neg-20261201-en-00141",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00142",
+      "category": "unsupported_argument",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00142",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Negative heat could be confused with seat ventilation."
+    },
+    {
+      "request_id": "neg-20261201-ko-00143",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing Boolean may imply toggle."
+    },
+    {
+      "request_id": "neg-20261201-en-00143",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Missing area may imply speaker."
+    },
+    {
+      "request_id": "neg-20261201-ko-00144",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00144",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00145",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00145",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00146",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Unavailable profile; alternate door lock interpretation must be ruled out."
+    },
+    {
+      "request_id": "neg-20261201-en-00146",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    }
+  ]
+}

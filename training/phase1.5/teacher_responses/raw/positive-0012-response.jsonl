@@ -1,0 +1,102 @@
+{"request_id":"train-20261201-001068","utterance":"화씨 숫자는 감이 잘 안 와. 공조 온도 표시 단위를 섭씨로 바꿔 줘."}
+{"request_id":"train-20261201-001073","utterance":"운전석 공조 설정 온도를 섭씨 16도로 변경해 줘."}
+{"request_id":"train-20261201-001074","utterance":"조수석 목표 온도를 섭씨 22도로 맞춰 줄 수 있어?"}
+{"request_id":"train-20261201-001076","utterance":"조수석에 앉은 사람이 더워하네. 그쪽 공조 설정 온도를 섭씨 17도로 낮춰 줘."}
+{"request_id":"train-20261201-001080","utterance":"I'd like it a little more comfortable on the driver's side; set the driver's climate temperature to 24 degrees Celsius."}
+{"request_id":"train-20261201-001081","utterance":"조수석 발밑 조명 스위치를 켜짐 상태로 설정해 줘."}
+{"request_id":"train-20261201-001082","utterance":"운전석 발밑 조명 스위치를 꺼진 모드로 맞춰 줄래?"}
+{"request_id":"train-20261201-001083","utterance":"오른쪽 뒷자리 발밑등 스위치 끄기."}
+{"request_id":"train-20261201-001084","utterance":"왼쪽 뒷자리 바닥에 떨어진 물건을 찾고 싶어. 그쪽 발밑등 스위치를 켜 줘."}
+{"request_id":"train-20261201-001085","utterance":"Select the on position of the right rear footwell light switch."}
+{"request_id":"train-20261201-001086","utterance":"Would you set the left rear footwell light switch to off?"}
+{"request_id":"train-20261201-001087","utterance":"Switch driver's footwell light on."}
+{"request_id":"train-20261201-001088","utterance":"The glow near the front passenger's feet is distracting; set that footwell light switch to off."}
+{"request_id":"train-20261201-001089","utterance":"왼쪽 뒷창문 조작 버튼에 차일드락을 설정해 줘."}
+{"request_id":"train-20261201-001090","utterance":"오른쪽 뒷창문 차일드락을 해제해 줄 수 있어?"}
+{"request_id":"train-20261201-001091","utterance":"왼쪽 뒷창문 조작 잠금 해제."}
+{"request_id":"train-20261201-001092","utterance":"오른쪽 뒤에 아이가 앉아 있으니 그쪽 창문 버튼 차일드락을 걸어 줘."}
+{"request_id":"train-20261201-001093","utterance":"Engage the child lock on the left rear window controls."}
+{"request_id":"train-20261201-001094","utterance":"Would you disable the child lock on the right rear window?"}
+{"request_id":"train-20261201-001095","utterance":"Release left rear window child lock."}
+{"request_id":"train-20261201-001096","utterance":"I don't want the child in the right rear seat playing with the window controls; engage that window's child lock."}
+{"request_id":"train-20261201-001097","utterance":"운전석 창문을 끝까지 닫아 줘."}
+{"request_id":"train-20261201-001099","utterance":"왼쪽 뒷창문 완전히 닫아."}
+{"request_id":"train-20261201-001100","utterance":"조수석에 바람이 좀 들어오게 그쪽 창문 위치 값을 50으로 설정해 줘."}
+{"request_id":"train-20261201-001101","utterance":"Roll the front passenger window all the way up."}
+{"request_id":"train-20261201-001102","utterance":"Would you put the driver's window at position sixty-one?"}
+{"request_id":"train-20261201-001103","utterance":"Set left rear window position to fifty-seven."}
+{"request_id":"train-20261201-001104","utterance":"I'd like a little fresh air in the back; set the right rear window's position value to twenty-one."}
+{"request_id":"train-20261201-001105","utterance":"현재 실내등이 실제로 점등돼 있는지 확인해 줘."}
+{"request_id":"train-20261201-001106","utterance":"차 안에 조명이 지금 들어와 있는지 좀 알려 줄 수 있어?"}
+{"request_id":"train-20261201-001107","utterance":"실내 조명 지금 켜졌니?"}
+{"request_id":"train-20261201-001108","utterance":"차 안에서 가방을 뒤져야 하는데 실내등에 지금 불이 들어와 있니?"}
+{"request_id":"train-20261201-001109","utterance":"Check the actual on or off state of the interior lights."}
+{"request_id":"train-20261201-001110","utterance":"Can you tell if the lights in the cabin are illuminated right now?"}
+{"request_id":"train-20261201-001111","utterance":"Interior lights currently lit?"}
+{"request_id":"train-20261201-001112","utterance":"I need to find my glasses in the cabin; are the interior lights actually on at the moment?"}
+{"request_id":"train-20261201-001113","utterance":"실내등 스위치에 선택된 현재 모드를 알려 줘."}
+{"request_id":"train-20261201-001114","utterance":"실내등 스위치 설정이 지금 어떤 모드인지 확인할 수 있어?"}
+{"request_id":"train-20261201-001115","utterance":"실내 조명 스위치 설정값은?"}
+{"request_id":"train-20261201-001116","utterance":"문을 닫으면 실내등이 어떻게 될지 궁금한데 지금 스위치 모드가 어떻게 설정돼 있어?"}
+{"request_id":"train-20261201-001117","utterance":"Read the mode currently selected on the cabin light switch."}
+{"request_id":"train-20261201-001118","utterance":"Would you tell me which position the interior light switch is set to?"}
+{"request_id":"train-20261201-001119","utterance":"What's the cabin lamp switch set to?"}
+{"request_id":"train-20261201-001120","utterance":"The interior lights seem to behave differently today; what setting is selected on their switch?"}
+{"request_id":"train-20261201-001121","utterance":"거리 표시용으로 선택된 단위를 알려 줘."}
+{"request_id":"train-20261201-001122","utterance":"차량 거리 표시가 마일인지 킬로미터인지 좀 확인해 줄 수 있어?"}
+{"request_id":"train-20261201-001123","utterance":"지금 거리 표시 단위 뭐야?"}
+{"request_id":"train-20261201-001124","utterance":"주행거리 숫자를 제대로 이해하려고 하는데 차량의 거리 표시 단위가 어떻게 설정돼 있니?"}
+{"request_id":"train-20261201-001125","utterance":"Identify the vehicle's configured distance display unit."}
+{"request_id":"train-20261201-001126","utterance":"Can you check whether the distance display uses miles or kilometers?"}
+{"request_id":"train-20261201-001127","utterance":"Miles or kilometers on the distance display?"}
+{"request_id":"train-20261201-001128","utterance":"I'm not used to the distance numbers I'm seeing; tell me which unit is selected for the display."}
+{"request_id":"train-20261201-001129","utterance":"오른쪽 뒷문에 설정된 차일드락 상태를 알려 줘."}
+{"request_id":"train-20261201-001130","utterance":"왼쪽 뒷문 어린이 보호 잠금이 활성화돼 있나 확인해 줄 수 있어?"}
+{"request_id":"train-20261201-001131","utterance":"오른쪽 뒤 도어 차일드락 상태는?"}
+{"request_id":"train-20261201-001132","utterance":"아이가 왼쪽 뒤에 앉을 거야. 그쪽 뒷문의 어린이 보호 잠금이 걸려 있는지 알려 줘."}
+{"request_id":"train-20261201-001133","utterance":"Check the child safety lock state of the right rear door."}
+{"request_id":"train-20261201-001134","utterance":"Can you tell if the left rear door's child safety lock is engaged?"}
+{"request_id":"train-20261201-001135","utterance":"Right rear door child safety lock active?"}
+{"request_id":"train-20261201-001136","utterance":"Before the child gets in on the left in the back, check whether that rear door's child lock is on."}
+{"request_id":"train-20261201-001137","utterance":"운전석 도어 잠금장치가 현재 잠겨 있는지 확인해 줘."}
+{"request_id":"train-20261201-001138","utterance":"조수석 쪽 도어 잠금 여부 좀 알려 줄 수 있어?"}
+{"request_id":"train-20261201-001139","utterance":"왼쪽 뒤 도어 잠겨 있니?"}
+{"request_id":"train-20261201-001140","utterance":"오른쪽 뒤에 짐을 넣어 뒀어. 그쪽 뒷문이 잠금 상태인지 확인해 줘."}
+{"request_id":"train-20261201-001141","utterance":"Tell me the current lock status of the front passenger door."}
+{"request_id":"train-20261201-001142","utterance":"Can you check whether the door on the left side of the back seat is locked?"}
+{"request_id":"train-20261201-001143","utterance":"Driver's door lock status?"}
+{"request_id":"train-20261201-001144","utterance":"I want to make sure the luggage on the right rear seat is secure; is that rear door locked?"}
+{"request_id":"train-20261201-001145","utterance":"운전석 문이 현재 얼마나 벌어져 있는지 확인해 줘."}
+{"request_id":"train-20261201-001146","utterance":"왼쪽 뒷문이 어느 정도 열려 있는지 봐 줄 수 있어?"}
+{"request_id":"train-20261201-001147","utterance":"조수석 문 얼마나 벌어졌어?"}
+{"request_id":"train-20261201-001148","utterance":"오른쪽 뒷문 근처에서 바깥 소리가 들려. 그 문이 얼마나 열려 있는지 알려 줘."}
+{"request_id":"train-20261201-001149","utterance":"Tell me how far the front passenger door is currently open."}
+{"request_id":"train-20261201-001150","utterance":"Would you check the extent to which the driver's door is open?"}
+{"request_id":"train-20261201-001151","utterance":"Left rear door opening position?"}
+{"request_id":"train-20261201-001152","utterance":"I'm concerned that the right rear door isn't fully shut; how far open is it?"}
+{"request_id":"train-20261201-001153","utterance":"현재 엔진 냉각수 온도 측정값을 알려 줘."}
+{"request_id":"train-20261201-001154","utterance":"엔진 냉각수 온도가 지금 얼마인지 확인해 줄 수 있어?"}
+{"request_id":"train-20261201-001155","utterance":"엔진 냉각수 현재 온도는?"}
+{"request_id":"train-20261201-001156","utterance":"냉각 계통이 제대로 작동하는지 살펴보고 싶은데 현재 엔진 냉각수 온도를 알려 줘."}
+{"request_id":"train-20261201-001157","utterance":"Read the current engine coolant temperature value."}
+{"request_id":"train-20261201-001158","utterance":"Can you tell me the temperature of the coolant in the engine right now?"}
+{"request_id":"train-20261201-001159","utterance":"Engine coolant temperature now?"}
+{"request_id":"train-20261201-001160","utterance":"I'm keeping an eye on engine warm-up; tell me the current coolant temperature."}
+{"request_id":"train-20261201-001161","utterance":"엔진 오일의 현재 레벨을 조회해 줘."}
+{"request_id":"train-20261201-001162","utterance":"엔진 오일이 얼마나 차 있는지 확인해 줄 수 있어?"}
+{"request_id":"train-20261201-001163","utterance":"지금 엔진 오일 레벨은?"}
+{"request_id":"train-20261201-001164","utterance":"정비 전에 확인해 둘 게 있어. 엔진 오일 레벨이 현재 어느 정도인지 알려 줘."}
+{"request_id":"train-20261201-001165","utterance":"Check the present level of the engine oil."}
+{"request_id":"train-20261201-001166","utterance":"Can you tell me the engine oil's current level?"}
+{"request_id":"train-20261201-001167","utterance":"Engine oil level now?"}
+{"request_id":"train-20261201-001168","utterance":"Before I arrange a service, I'd like to know the engine oil level at present."}
+{"request_id":"train-20261201-001169","utterance":"차량 바깥 공기의 현재 온도를 확인해 줘."}
+{"request_id":"train-20261201-001170","utterance":"차 밖 온도가 지금 어느 정도인지 알려 줄 수 있어?"}
+{"request_id":"train-20261201-001171","utterance":"차량 외부 기온 지금 몇 도?"}
+{"request_id":"train-20261201-001172","utterance":"내리면 얼마나 추울지 궁금해. 지금 차 바깥의 공기 온도를 알려 줘."}
+{"request_id":"train-20261201-001173","utterance":"Tell me the current ambient air temperature outside the vehicle."}
+{"request_id":"train-20261201-001174","utterance":"Would you check what temperature the car is measuring outside?"}
+{"request_id":"train-20261201-001175","utterance":"Temperature outside the car now?"}
+{"request_id":"train-20261201-001176","utterance":"I'm about to step out and want to dress appropriately; what's the temperature of the air outside the car?"}
+{"request_id":"train-20261201-001181","utterance":"Tell me the unit currently selected for displaying EV battery energy."}
+{"request_id":"train-20261201-001182","utterance":"Can you check which energy unit the battery display is configured to use?"}
