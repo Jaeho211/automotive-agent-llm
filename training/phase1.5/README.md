@@ -87,3 +87,27 @@ In-session execution of the pure planner and self-tests against actual frozen re
 ## Phase 1.5.3 — direct generation stress test
 
 The initial 32 raw responses remain unchanged. A second, nonsequential batch of 32 distinct existing pilot slots covers 8 seen tools, 16 Korean/16 English, and 8 per style. See `teacher_responses/requests/positive-stress-0001.json`, `teacher_responses/raw/positive-stress-0001-response.jsonl` and `teacher_responses/reviews/positive-stress-0001.json`. The actual planner was replayed at commit 43904aefc859eca4a477bf886b5330cd8f53ad47 with seed 20261201. In-session checks passed ID uniqueness, gold schema, profile availability, script-based language check, and normalized exact duplicate checks across both batches. Self-review marked 30 provisional passes and 2 for review (synthetic raw window position 50 is unnatural in speech). This is not a verified independent semantic score or final accepted corpus. No holdout leakage check has run. The first batch had four revision recommendations in prior conversation; it remains raw. Track 64 distinct raw positive slots of 1,656, not 64 accepted training examples. Future sequential batches must skip these IDs. Negative planning and validator implementation remain pending.
+
+## Phase 1.5.4–1.5.5 — negative scenario planning and structural ingestion
+
+`scripts/validate_phase1_training.mjs` builds deterministic no-call slots from the same seen-only positive planner and frozen profile exports. For a pilot/main nested prefix, the candidate bank is always the full main positive plan at the fixed seed, even for pilot negatives. This is a candidate bank, not generated main utterances or training samples. No evaluation cases are read by this script.
+
+- unavailable_tool: valid seen call in an origin profile, absent in the selected profile.
+- unsupported_argument: change exactly one bounded numeric field to a value outside the selected profile range; no repair or approximation. Enum/area-invalid cases are a later extension.
+- needs_clarification: remove exactly one required field that has at least two valid alternatives under the same profile and other arguments. Missing singleton values are excluded.
+- out_of_scope: generic non-vehicle topic/task bank, no held-out capability examples.
+- multi_call_out_of_scope: two distinct valid seen calls from different domains in the same profile.
+
+Pilot quotas are 84/84/82/82/82 in the order above; main 332/332/332/330/330. Exact 50:50 language balance, near-uniform category counts. Negative style distribution is not forced uniform. All gold outputs are empty calls. No-call structural scenario validation is not proof of natural-language no-call semantics: alternative tool interpretations, redundancy, naturalness and scenario overlap must be reviewed before acceptance. In particular missing Boolean intent can be reinterpreted as a read query; out-of-range heater values may be confused with cooling. Candidate bank deduplication uses the full scenario record (including original call and origin profile), not semantic equivalence. Do not interpret slot counts as unique semantic intents.
+
+The raw batch index (`teacher_responses/batch-index.json`) lists exact expected IDs for each raw response file, including the nonsequential stress batch. The validator replays fixed plans; joins by ID rather than response order; rejects duplicate JSON keys, unknown/duplicate/out-of-batch IDs, blank or wrong-type fields, extra keys, control characters, normalized duplicate utterances and obvious script/language mismatch; rechecks frozen seen-only candidate lists, schema and profile constraints. Language is a script heuristic, not a linguistic classifier. Duplicate normalization is conservative global exact-text rejection, not semantic deduplication. Explicit paired-profile same-text counterfactuals need a later documented exception. No automated semantic inference, adjudication, benchmark leakage checks or SFT serialization implemented; joined rows are structural_pass_only, never accepted.
+
+```sh
+node scripts/validate_phase1_training.mjs self-test
+node scripts/validate_phase1_training.mjs verify-raw pilot
+node scripts/validate_phase1_training.mjs plan pilot /tmp/automotive-negative-pilot-v1
+```
+
+The last command writes negative-plan.jsonl, summary.json, 32-row seen-only request packets and a file-hash manifest to a new outside-repository directory. Default fixed seed 20261201. The command does not generate utterances. Preserve the positive and negative plans as separate artifacts. To register a new raw batch, add its expected planned IDs and raw file path to batch-index.json, then rerun verify-raw and the self-test. Do not edit previously committed raw attempts. Future revision handling needs an explicit attempt/adjudication ledger.
+
+In-session pure planner/validator self-test against actual frozen registry JSON and both existing raw files passed, including invalid JSON/key/ID fixtures and negative prefix check. See [negative-verification.json](negative-verification.json). CI runs the Node entrypoint separately. 64 positive raw rows passed structural validation; 0 no-call utterances and 0 final accepted rows. Independent semantic adjudication, offline private holdout checks, baseline, and pilot completion remain pending.

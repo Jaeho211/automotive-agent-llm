@@ -46,19 +46,22 @@ cfg.append(table(["항목","정책"],[["Language","한국어 50% / English 50%"]
 cfg.append(table(["Tier","Positive","No-call","Total","Per language"],spec.tiers.map(t=>[t.id,t.positive,t.no_call,t.total,t.per_language])),el("small","","계획 수량이며 실제 생성된 데이터가 아닙니다. 생성 후 검증 결과와 분리해 표시합니다."));
 root.append(cfg);
 const pp=panel("Phase 1.5.2 · Positive label planner");
-pp.append(table(["Tier","Positive slots","Label families","Tool-profile","Numeric boundary","Argument values"],Object.entries(spec.planner).map(([id,v])=>[id,v.positive,v.unique_label_families,v.profile_coverage.join("/"),v.boundary_coverage.join("/"),v.argument_value_coverage.join("/")])),el("small","","실제 Registry 기반 in-session 검증 결과. 경계값/argument coverage는 전체 profile 합산 marginal feature 기준이며 실제 발화나 학습 데이터 수가 아닙니다. Pilot teacher packet "+spec.pilot_teacher_batches+"개 기준 · 원본 생성 슬롯 "+spec.generation.raw_positive_slots+"개 · No-call label 계획 미구현."));
+pp.append(table(["Tier","Positive slots","Label families","Tool-profile","Numeric boundary","Argument values"],Object.entries(spec.planner).map(([id,v])=>[id,v.positive,v.unique_label_families,v.profile_coverage.join("/"),v.boundary_coverage.join("/"),v.argument_value_coverage.join("/")])),el("small","","실제 Registry 기반 in-session 검증 결과. 경계값/argument coverage는 전체 profile 합산 marginal feature 기준이며 실제 발화나 학습 데이터 수가 아닙니다. Pilot teacher packet "+spec.pilot_teacher_batches+"개 기준 · 원본 생성 슬롯 "+spec.generation.raw_positive_slots+"개 · No-call label 계획 구현."));
 root.append(pp);
 const g=spec.generation,gp=panel("Phase 1.5.3 · Direct generation");
 gp.append(table(["Metric","Count"],[["Raw positive slots",g.raw_positive_slots],["Stress provisional pass",g.stress_provisional_pass],["Stress review needed",g.stress_review_needed],["Final accepted",g.final_accepted]]),el("small","","동일 Assistant의 1차 자체 검수. 독립 검수 및 평가 데이터 누출 검사 미실시. 원본 발화는 배포 데이터에 포함하지 않습니다."));
 root.append(gp);
+const neg=spec.negativePlan,np=panel("Phase 1.5.4–1.5.5 · No-call plan and structural validation");
+np.append(table(["Category","Pilot","Main"],Object.keys(neg.pilot.by_category).map(c=>[c,neg.pilot.by_category[c],neg.main.by_category[c]])),el("p","muted","구조 검증 통과 "+neg.structural_pass+"개 · No-call 발화 생성 0개 · 최종 승인 0개"),el("small","","No-call scenario plan only. Independent semantic review and leakage checks remain pending."));
+root.append(np);
 const p=panel("Label-first generation design · Phase 1.5 예정"),steps=el("div","steps");[
 ["API evidence","Pinned source catalog → property / operation review (완료)"],
 ["Tool schema","API와 1:1 중심, profile별 area / enum / range 제약 (완료)"],
 ["Train scope","Seen tool family만 선택; held-out schema는 distractor에도 노출 금지 (정책 정의)"],
 ["Intent & arguments","Seen-only label/argument planner 구현 · profile별 schema 검증 (in-session PASS)"],
 ["Utterance generation","Seen-only label packet → 연구 Assistant 직접 발화 생성 · ID 기반 결합 (진행 중)"],
-["No-call generation","Unavailable / unsupported / clarification / OOS / multi-call 구분 (예정)"],
-["Quality gate","Schema, label, family, exact/semantic leakage, 사람 검수 (예정)"],
+["No-call generation","5개 No-call category scenario planner 구현 · 실제 발화 미생성"],
+["Quality gate","Strict JSONL/ID/schema/profile 검증 구현 · semantic/leakage 독립 검수 예정"],
 ["SFT serialization","SIP input + canonical tool_calls output; 학습 데이터와 evaluation 분리 (예정)"]].forEach(([a,b],i)=>steps.append(add(el("div","step"),el("div","step-no",i+1),add(el("div"),el("h3","",a),el("p","muted",b)))));p.append(steps);root.append(p,notice("학습 데이터 생성 방식은 계획이며 아직 생성/검증된 SFT corpus가 아닙니다."));
 const example=panel("Illustrative record · 학습 데이터 아님"),t=toolsByName.get("set_hvac_temperature_set"),profile="synthetic_phev_v1";example.append(el("p","utterance","운전석 온도를 23도로 맞춰줘."),el("p","muted","설명용 신규 가상 발화 · 실제 Seen Tool Schema 사용"),pre({profile,tool_calls:[{name:t.name,arguments:{area:"ROW_1_LEFT",value:23}}]}),el("h3","","Profile schema"),pre(t.schemas[profile]));root.append(example)}
 function parseTraining(text){const rows=[],ids=new Set();for(const [i,line] of text.split(/\r?\n/).entries()){if(!line.trim())continue;let r;try{r=JSON.parse(line)}catch{throw Error("Line "+(i+1)+": JSON parse failed")}const fail=m=>{throw Error("Line "+(i+1)+": "+m)};if(!r||typeof r!=="object"||Array.isArray(r)||Object.keys(r).some(k=>!["id","family_id","utterance","language","profile","tool_calls"].includes(k)))fail("invalid preview fields");if(typeof r.id!=="string"||!r.id||ids.has(r.id)||typeof r.utterance!=="string"||!r.utterance.trim()||!["ko","en"].includes(r.language)||!data.profiles.includes(r.profile)||!Array.isArray(r.tool_calls)||r.tool_calls.length>1||(r.family_id!==undefined&&typeof r.family_id!=="string"))fail("invalid sample structure / duplicate ID");for(const c of r.tool_calls){if(!c||Object.keys(c).length!==2||typeof c.name!=="string"||!c.arguments||typeof c.arguments!=="object"||Array.isArray(c.arguments))fail("invalid call structure");const t=toolsByName.get(c.name);if(!t||t.partition!=="seen"||!Object.hasOwn(t.schemas,r.profile))fail("unknown, held-out or unavailable positive tool");}ids.add(r.id);rows.push(r)}if(!rows.length)throw Error("Empty JSONL");return rows}

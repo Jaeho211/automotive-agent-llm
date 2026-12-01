@@ -26,3 +26,5 @@ jobs:
       - run: node --test tests/phase1_benchmark.test.mjs
       - run: node scripts/evaluate_phase1.mjs self-test
       - run: node scripts/plan_phase1_training.mjs self-test
+      - run: node scripts/validate_phase1_training.mjs self-test
+      - run: node scripts/validate_phase1_training.mjs verify-raw pilot

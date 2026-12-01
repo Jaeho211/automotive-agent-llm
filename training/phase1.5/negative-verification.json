@@ -1,0 +1,62 @@
+{
+  "pilot": {
+    "tier": "pilot",
+    "negative": 414,
+    "by_language": {
+      "ko": 207,
+      "en": 207
+    },
+    "by_category": {
+      "unavailable_tool": 84,
+      "unsupported_argument": 84,
+      "needs_clarification": 82,
+      "out_of_scope": 82,
+      "multi_call_out_of_scope": 82
+    },
+    "by_style": {
+      "direct": 110,
+      "conversational": 104,
+      "short": 100,
+      "indirect": 100
+    },
+    "scenario_semantics": "not independently adjudicated"
+  },
+  "main": {
+    "tier": "main",
+    "negative": 1656,
+    "by_language": {
+      "ko": 828,
+      "en": 828
+    },
+    "by_category": {
+      "unavailable_tool": 332,
+      "unsupported_argument": 332,
+      "needs_clarification": 332,
+      "out_of_scope": 330,
+      "multi_call_out_of_scope": 330
+    },
+    "by_style": {
+      "direct": 420,
+      "conversational": 416,
+      "short": 410,
+      "indirect": 410
+    },
+    "scenario_semantics": "not independently adjudicated"
+  },
+  "validated": {
+    "status": "structural_pass_only",
+    "rows": 64,
+    "positive": 64,
+    "negative": 0,
+    "by_language": {
+      "ko": 32,
+      "en": 32
+    },
+    "by_category": {
+      "positive": 64
+    },
+    "final_accepted": 0,
+    "semantic_review": "separate_required",
+    "holdout_leakage": "not_run"
+  }
+}

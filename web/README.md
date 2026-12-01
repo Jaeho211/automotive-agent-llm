@@ -48,3 +48,5 @@ Phase 1.5.1 Data Pipeline now shows the owner-approved dataset composition and p
 The Data Pipeline also shows Phase 1.5.2 positive planner aggregate verification results. Planned labels are not accepted SFT examples. No teacher packets, per-slot labels or raw training records are embedded.
 
 Phase 1.5.3 uses direct research assistant generation rather than a separate manual teacher chat. Data Pipeline displays aggregate raw slot progress and provisional review counts only. No raw utterances, packets or gold labels from the generated batches are embedded. No final accepted SFT samples yet.
+
+Data Pipeline now shows the negative plan allocation and raw structural validation counts from the aggregate verification summary; no negative utterances or final accepted examples are embedded.

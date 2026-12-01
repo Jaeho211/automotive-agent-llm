@@ -1,0 +1,219 @@
+import {readFileSync,writeFileSync,mkdirSync,realpathSync,existsSync} from "node:fs";
+import {resolve,dirname,relative,sep,isAbsolute} from "node:path";
+import {fileURLToPath} from "node:url";
+import {createHash} from "node:crypto";
+import {load,validSchema} from "./phase1_benchmark.mjs";
+import {makePlan,domain,validatePlanRow} from "./plan_phase1_training.mjs";
+const STYLES=["direct","conversational","short","indirect"];
+const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==="object"?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
+const key=x=>JSON.stringify(canonical(x));
+const uniq=xs=>[...new Map(xs.map(x=>[key(x),x])).values()];
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function coherent(name,args){
+ if(name==="request_ad_lane_follow")return !(args.way_point||[]).some(p=>key(p)===key(args.end_pose));
+ if(name==="request_ad_destination")return !(args.waypoints||[]).includes(args.destination);
+ return true;
+}
+
+const NEG=["unavailable_tool","unsupported_argument","needs_clarification","out_of_scope","multi_call_out_of_scope"];
+const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+const stable=x=>JSON.stringify(canonical(x));
+const tally=(rows,fn)=>rows.reduce((o,r)=>{const k=fn(r);o[k]=(o[k]||0)+1;return o},Object.create(null));
+const normalized=s=>s.normalize("NFKC").toLowerCase().replace(/[\p{P}\p{S}\s]+/gu,"");
+const schemaFor=(ctx,profile,name)=>ctx.byProfile[profile]?.get(name);
+function scenarioKey(s){return stable(s)}
+function negValidate(row,ctx){
+ check(NEG.includes(row.category)&&Array.isArray(row.tool_calls)&&row.tool_calls.length===0,"negative gold/category");
+ check(["ko","en"].includes(row.language)&&STYLES.includes(row.style),"negative language/style");
+ const available=ctx.byProfile[row.profile];check(available,"negative profile");
+ check(stable(row.candidate_names)===stable([...available.keys()].sort()),"negative candidate exposure");
+ const s=row.scenario;check(s&&typeof s==="object","missing scenario");
+ const seenCall=c=>c&&ctx.names.has(c.name)&&c.arguments&&typeof c.arguments==="object";
+ const validCall=(p,c)=>seenCall(c)&&schemaFor(ctx,p,c.name)&&validSchema(schemaFor(ctx,p,c.name).parameters,c.arguments)&&coherent(c.name,c.arguments);
+ if(row.category==="out_of_scope"){check(typeof s.topic==="string"&&typeof s.task==="string"&&!s.calls,"bad OOS");return}
+ if(row.category==="multi_call_out_of_scope"){
+  check(Array.isArray(s.calls)&&s.calls.length===2&&s.calls[0].name!==s.calls[1].name&&s.calls.every(c=>validCall(row.profile,c)),"invalid multi-call");
+  const domains=s.calls.map(c=>ctx.seen.find(r=>r.name===c.name).domain);
+  check(domains[0]!==domains[1],"multi-call domains must differ");return
+ }
+ const c=s.call;check(seenCall(c),"non-seen scenario");
+ if(row.category==="unavailable_tool"){check(!available.has(c.name)&&validCall(s.origin_profile,c),"not unavailable or origin invalid");return}
+ const fn=available.get(c.name);check(fn,"negative target absent");
+ check(s.original&&s.original.name===c.name&&validCall(row.profile,s.original),"invalid original positive");
+ check(!validSchema(fn.parameters,c.arguments),"negative args unexpectedly valid");
+ const diff=Object.keys({...s.original.arguments,...c.arguments}).filter(k=>stable(s.original.arguments[k])!==stable(c.arguments[k]));
+ check(diff.length===1&&diff[0]===s.field,"negative must change exactly one field");
+ if(row.category==="needs_clarification"){
+  check(fn.parameters.required.includes(s.field)&&!Object.hasOwn(c.arguments,s.field),"required field not missing");
+  const variants=domain(fn.parameters.properties[s.field],row.language,s.field).filter(v=>validSchema(fn.parameters,{...c.arguments,[s.field]:v})&&coherent(c.name,{...c.arguments,[s.field]:v}));
+  check(variants.length>=2,"missing field has no alternatives");
+ }else{
+  const prop=fn.parameters.properties[s.field];
+  check(typeof c.arguments[s.field]==="number"&&Number.isFinite(c.arguments[s.field])&&Number.isFinite(prop.minimum)&&Number.isFinite(prop.maximum)&&(c.arguments[s.field]<prop.minimum||c.arguments[s.field]>prop.maximum),"not explicit out-of-range numeric");
+ }
+}
+function buildNegatives(positive,bank,policy){
+ const ctx=positive.ctx,seed=positive.summary.seed,tier=positive.summary.tier;
+ const total=positive.summary.no_call_planned;
+ check(total%2===0,"negative language balance impossible");
+ const profiles=Object.keys(ctx.byProfile).sort(),all=[];
+ const tasks=["define a word or concept","explain how something works","give a short example","translate a generic term","suggest a mnemonic","compare two general concepts","ask a trivia question","tell a short fictional story"];
+ const topics=["volcanoes","rainbows","butterflies","fractions","paper folding","ocean tides","photosynthesis","chess rules","musical scales","cloud formation","origami","the alphabet","prime numbers","geometry","fables","painting techniques","the water cycle","plant roots","constellations","puzzles","the seasons","grammar","word origins","rhyming words","animal habitats"];
+ for(const lang of ["ko","en"]){
+  const pools=Object.fromEntries(NEG.map(c=>[c,new Map()]));
+  function put(category,profile,scenario){const r={category,profile,scenario};pools[category].set(scenarioKey(r),r)}
+  const positives=bank.rows.filter(r=>r.language===lang);
+  for(const r of positives){
+   const c=r.tool_calls[0],fn=schemaFor(ctx,r.profile,c.name);
+   for(const profile of profiles)if(!schemaFor(ctx,profile,c.name))put("unavailable_tool",profile,{call:c,origin_profile:r.profile});
+   for(const [field,prop] of Object.entries(fn.parameters.properties)){
+    if(Number.isFinite(prop.minimum)&&Number.isFinite(prop.maximum)&&typeof c.arguments[field]==="number"){
+     const delta=prop.multipleOf||1;
+     for(const v of [prop.minimum-delta,prop.maximum+delta])put("unsupported_argument",r.profile,{call:{name:c.name,arguments:{...c.arguments,[field]:v}},original:c,field});
+    }
+    if(fn.parameters.required.includes(field)){
+     const args={...c.arguments};delete args[field];
+     const variants=domain(prop,lang,field).filter(v=>validSchema(fn.parameters,{...args,[field]:v})&&coherent(c.name,{...args,[field]:v}));
+     if(variants.length>=2)put("needs_clarification",r.profile,{call:{name:c.name,arguments:args},original:c,field});
+    }
+   }
+  }
+  for(const profile of profiles){
+   const unique=[...new Map(positives.filter(r=>r.profile===profile).map(r=>[stable(r.tool_calls[0]),r.tool_calls[0]])).values()];
+   for(let i=0;i<unique.length;i++){
+    const a=unique[i],ad=ctx.seen.find(r=>r.name===a.name).domain;
+    for(let j=i+1;j<unique.length&&j<i+35;j++){
+     const b=unique[j],bd=ctx.seen.find(r=>r.name===b.name).domain;
+     if(ad!==bd)put("multi_call_out_of_scope",profile,{calls:[a,b]});
+    }
+   }
+  }
+  for(let i=0;i<topics.length;i++)for(let j=0;j<tasks.length;j++)put("out_of_scope",profiles[(i+j)%profiles.length],{topic:topics[i],task:tasks[j]});
+  const arrays=Object.fromEntries(NEG.map(c=>[c,[...pools[c].values()].sort((a,b)=>hash(seed+"|"+lang+"|"+scenarioKey(a))-hash(seed+"|"+lang+"|"+scenarioKey(b)))]));
+  const used=new Map();const family=new Map();
+  // Each language has the same category round-robin, stable across tier size.
+  for(let i=0;i<total/2;i++){
+   const category=NEG[i%NEG.length],idx=used.get(category)||0,chosen=arrays[category][idx];
+   check(chosen,"insufficient unique scenarios "+lang+" "+category);
+   used.set(category,idx+1);
+   const sig=category+"|"+scenarioKey(chosen.scenario);
+   if(!family.has(sig))family.set(sig,"neg-family-"+lang+"-"+String(family.size+1).padStart(5,"0"));
+   const row={request_id:"neg-"+seed+"-"+lang+"-"+String(i+1).padStart(5,"0"),family_id:family.get(sig),language:lang,style:STYLES[Math.floor(i/NEG.length)%STYLES.length],profile:chosen.profile,category,tool_calls:[],candidate_names:[...ctx.byProfile[chosen.profile].keys()].sort(),scenario:chosen.scenario};
+   negValidate(row,ctx);all.push(row);
+  }
+ }
+ // Interleave languages to preserve a nested prefix.
+ const rows=[];for(let i=0;i<total/2;i++)rows.push(all[i],all[total/2+i]);
+ return {rows,summary:{tier,negative:rows.length,by_language:tally(rows,r=>r.language),by_category:tally(rows,r=>r.category),by_style:tally(rows,r=>r.style),scenario_semantics:"not independently adjudicated"}};
+}
+function describeCall(ctx,profile,c){
+ const fn=schemaFor(ctx,profile,c.name);check(fn,"missing scenario definition");
+ return {intent_description:fn.description,arguments:c.arguments,argument_meanings:Object.fromEntries(Object.keys(c.arguments).map(k=>[k,fn.parameters.properties[k]?.description||k]))};
+}
+function negativePacket(row,ctx){
+ negValidate(row,ctx);const s=row.scenario;
+ let scenario;
+ if(row.category==="out_of_scope")scenario={task:s.task,topic:s.topic};
+ else if(row.category==="multi_call_out_of_scope")scenario={requests:s.calls.map(c=>describeCall(ctx,row.profile,c))};
+ else if(row.category==="unavailable_tool")scenario={request:describeCall(ctx,s.origin_profile,s.call),condition:"The requested function is absent from the selected capability profile. Express the request without mentioning the absence."};
+ else{
+  scenario={request:describeCall(ctx,row.profile,s.call),condition:row.category==="needs_clarification"?"Do not supply the omitted required field or imply its value.":"Preserve the explicit out-of-range value. Do not repair it.",field:s.field};
+ }
+ return {request_id:row.request_id,language:row.language,style:row.style,category:row.category,scenario};
+}
+// Strict flat string-only JSON object parser. Reject duplicate keys before JSON.parse
+// can silently overwrite them. No external parser or evaluation-data dependency.
+function parseRawLine(line){
+ const str=String.raw`"(?:[^"\\\u0000-\u001f]|\\(?:["\\/bfnrt]|u[0-9a-fA-F]{4}))*"`;
+ const pair=new RegExp("^\\s*("+str+")\\s*:\\s*("+str+")\\s*");
+ let rest=line.trim();check(rest.startsWith("{")&&rest.endsWith("}"),"expected object");
+ rest=rest.slice(1,-1).trim();const obj=Object.create(null);
+ while(rest){
+  const m=pair.exec(rest);check(m,"invalid string pair");
+  const k=JSON.parse(m[1]),v=JSON.parse(m[2]);check(!Object.hasOwn(obj,k),"duplicate JSON key");
+  obj[k]=v;rest=rest.slice(m[0].length);
+  if(!rest)break;
+  check(rest.startsWith(","),"expected comma");rest=rest.slice(1).trim();check(rest.length>0,"trailing comma");
+ }
+ check(Object.keys(obj).sort().join(",")==="request_id,utterance","unexpected response keys");
+ check(obj.request_id&&obj.utterance.trim()&&normalized(obj.utterance),"empty ID or utterance");
+ check(!/[\r\n\u0000-\u001f]/u.test(obj.utterance),"utterance contains control characters");
+ return obj;
+}
+function parseRaw(text){
+ check(typeof text==="string"&&text.length>0,"empty batch");
+ const lines=text.replace(/\r\n/g,"\n").replace(/\n$/,"").split("\n");
+ return lines.map((line,i)=>{try{return parseRawLine(line)}catch(e){throw Error("line "+(i+1)+": "+e.message)}});
+}
+function validateResponses(plan,negative,inputs){
+ const expected=new Map([...plan.rows,...negative.rows].map(r=>[r.request_id,r]));
+ const seenIds=new Set(),texts=new Set(),joined=[];
+ for(const {batch_id,text,expected_ids} of inputs){
+  const raw=parseRaw(text);
+  check(Array.isArray(expected_ids)&&new Set(expected_ids).size===expected_ids.length&&raw.length===expected_ids.length,"batch count mismatch "+batch_id);
+  const allowed=new Set(expected_ids);
+  for(const r of raw){
+   check(allowed.has(r.request_id)&&!seenIds.has(r.request_id)&&expected.has(r.request_id),"unknown/duplicate/out-of-batch ID "+r.request_id);
+   const slot=expected.get(r.request_id);
+   check(slot.language==="ko"?/\p{Script=Hangul}/u.test(r.utterance):!/\p{Script=Hangul}/u.test(r.utterance)&&/[A-Za-z]/.test(r.utterance),"language heuristic "+r.request_id);
+   const norm=normalized(r.utterance);check(!texts.has(norm),"normalized duplicate "+r.request_id);
+   if(slot.category==="positive")validatePlanRow(slot,plan.ctx);else negValidate(slot,plan.ctx);
+   seenIds.add(r.request_id);texts.add(norm);
+   joined.push({id:r.request_id,family_id:slot.family_id,utterance:r.utterance,language:slot.language,style:slot.style,profile:slot.profile,category:slot.category,tool_calls:slot.tool_calls,batch_id,status:"structural_pass_only"});
+  }
+ }
+ return {joined,summary:{status:"structural_pass_only",rows:joined.length,positive:joined.filter(r=>r.category==="positive").length,negative:joined.filter(r=>r.category!=="positive").length,by_language:tally(joined,r=>r.language),by_category:tally(joined,r=>r.category),final_accepted:0,semantic_review:"separate_required",holdout_leakage:"not_run"}};
+}
+function negativeSelfTest(split,profiles,policy,inputs){
+ const pilot=makePlan(split,profiles,policy,"pilot"),main=makePlan(split,profiles,policy,"main");
+ const neg=buildNegatives(pilot,main,policy),negMain=buildNegatives(main,main,policy);
+ check(neg.rows.length===414&&negMain.rows.length===1656,"negative allocation");
+ check(stable(neg.rows)===stable(negMain.rows.slice(0,neg.rows.length)),"negative prefix mismatch");
+ check(neg.summary.by_language.ko===207&&neg.summary.by_language.en===207,"negative language");
+ const count=Object.values(neg.summary.by_category);check(Math.max(...count)-Math.min(...count)<=2,"category imbalance");
+ const packet=neg.rows.slice(0,10).map(r=>negativePacket(r,pilot.ctx));
+ check(packet.every(p=>!Object.hasOwn(p,"candidate_names")&&!Object.hasOwn(p,"tool_calls")),"negative packet leaks candidate list");
+ const validated=validateResponses(pilot,neg,inputs);
+ const first=inputs[0],r=parseRaw(first.text)[0];
+ for(const bad of [
+  '{"request_id":"x","request_id":"y","utterance":"z"}',
+  '{"request_id":"x","utterance":"z","extra":"x"}',
+  '{"request_id":"x","utterance":""}',
+  '{"request_id":"x","utterance":"z",}',
+  '{"request_id":"x","utterance":123}'
+ ]){let fail=false;try{parseRaw(bad)}catch{fail=true}check(fail,"accepted malformed JSONL")}
+ for(const bad of [{...first,expected_ids:["wrong"]},{...first,text:first.text+JSON.stringify(r)+"\n"}]){
+  let fail=false;try{validateResponses(pilot,neg,[bad])}catch{fail=true}check(fail,"accepted bad batch")
+ }
+ const mutated={...neg.rows[0],tool_calls:[{name:"fake",arguments:{}}]};let rejected=false;try{negValidate(mutated,pilot.ctx)}catch{rejected=true}check(rejected,"invalid negative gold accepted");
+ return {pilot:neg.summary,main:negMain.summary,validated:validated.summary,first_packet:packet};
+}
+
+export {buildNegatives,negativePacket,negValidate,parseRaw,validateResponses};
+const root=resolve(dirname(fileURLToPath(import.meta.url)),"..");
+const read=p=>readFileSync(resolve(root,p),"utf8");
+const parse=p=>JSON.parse(read(p));
+function knownInputs(){
+ const dir="training/phase1.5/teacher_responses/";
+ const manifest=parse(dir+"batch-index.json");
+ return manifest.batches.map(b=>({batch_id:b.batch_id,text:read(dir+b.raw_path),expected_ids:b.expected_ids}));
+}
+function main(){
+ const [cmd,tier="pilot",out]=process.argv.slice(2);
+ const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
+ if(cmd==="self-test"){const r=negativeSelfTest(split,profiles,policy,knownInputs());delete r.first_packet;console.log(JSON.stringify(r,null,2));return}
+ check(["pilot","main"].includes(tier),"bad tier");
+ const plan=makePlan(split,profiles,policy,tier),bank=tier==="main"?plan:makePlan(split,profiles,policy,"main"),negative=buildNegatives(plan,bank,policy);
+ if(cmd==="verify-raw"){const r=validateResponses(plan,negative,knownInputs());console.log(JSON.stringify(r.summary,null,2));return}
+ check(cmd==="plan"&&out,"Usage: self-test | verify-raw [pilot|main] | plan pilot|main NEW_OUTSIDE_REPO_DIR");
+ const dest=resolve(realpathSync(dirname(resolve(out))),resolve(out).split(sep).at(-1)),rel=relative(realpathSync(root),dest);
+ check(rel===".."||rel.startsWith(".."+sep)||isAbsolute(rel),"output must be outside repository");
+ check(!existsSync(dest),"output exists");mkdirSync(dest);mkdirSync(resolve(dest,"teacher_batches"));
+ const hashes={};const save=(p,s)=>{writeFileSync(resolve(dest,p),s,{flag:"wx"});hashes[p]=createHash("sha256").update(s).digest("hex")};
+ save("negative-plan.jsonl",negative.rows.map(r=>JSON.stringify(r)).join("\n")+"\n");
+ save("summary.json",JSON.stringify(negative.summary,null,2)+"\n");
+ for(let i=0;i<negative.rows.length;i+=32){const id="negative-"+String(i/32+1).padStart(4,"0");save("teacher_batches/"+id+".json",JSON.stringify({batch_id:id,records:negative.rows.slice(i,i+32).map(r=>negativePacket(r,plan.ctx))},null,2)+"\n")}
+ save("manifest.json",JSON.stringify({seed:plan.summary.seed,tier,files_sha256:hashes,status:"negative_plan_only"},null,2)+"\n");
+ console.log(JSON.stringify(negative.summary));
+}
+if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))main();

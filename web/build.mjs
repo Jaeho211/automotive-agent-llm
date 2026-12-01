@@ -57,7 +57,11 @@ export function makeData(read) {
   const progress=read("training/phase1.5/generation-progress.json");
   assert(Number.isInteger(progress.raw_positive_slots)&&progress.raw_positive_slots<=tiers.find(t=>t.id==="pilot").positive&&progress.final_accepted===0,"generation progress mismatch");
   const generation={raw_positive_slots:progress.raw_positive_slots,stress_slots:progress.stress_slots,stress_provisional_pass:progress.stress_provisional_pass,stress_review_needed:progress.stress_review_needed,final_accepted:progress.final_accepted};
-  const trainingSpec={positive_styles:spec.positive_styles,tiers,planner,pilot_teacher_batches:verified.pilot_teacher_batches,generation};
+  const negativeVerification=read("training/phase1.5/negative-verification.json");
+  assert(negativeVerification.pilot.negative===tiers.find(t=>t.id==="pilot").no_call&&negativeVerification.main.negative===tiers.find(t=>t.id==="main").no_call,"negative plan mismatch");
+  assert(negativeVerification.validated.positive===generation.raw_positive_slots&&negativeVerification.validated.final_accepted===0,"structural summary mismatch");
+  const negativePlan={pilot:{count:negativeVerification.pilot.negative,by_category:negativeVerification.pilot.by_category,by_language:negativeVerification.pilot.by_language},main:{count:negativeVerification.main.negative,by_category:negativeVerification.main.by_category,by_language:negativeVerification.main.by_language},structural_pass:negativeVerification.validated.rows};
+  const trainingSpec={positive_styles:spec.positive_styles,tiers,planner,pilot_teacher_batches:verified.pilot_teacher_batches,generation,negativePlan};
   const result={version:1,tools:rows,groups:new Set(rows.map(r=>r.group)).size,profiles:Object.keys(profileMap),tracks,api,apiSummary:{inventory:api.length,dispositions,operations:ops.operations.length,operationCounts:count(ops.operations,"operation"),domains:count(ops.operations,"domain")},catalog:{repository:lock.repository,tag:lock.tag,commit:lock.commit},pilot:{families:pilot.semantic_families,coverage:pilot.positive_tool_coverage},training:{status:"not_generated",samples:[],specification:trainingSpec},evaluation:{status:"not_measured"}};
   assert(result.groups===split.summary.groups,"group mismatch");
   return result;

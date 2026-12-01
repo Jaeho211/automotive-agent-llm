@@ -121,3 +121,7 @@ The owner selected Qwen3.5-0.8B as the primary model before benchmark inference.
 ### Phase 1.5.3 — Direct generation
 
 The research assistant now generates utterances directly; the separate ChatGPT teacher chat is canceled. Two disjoint raw positive batches total 64 slots. [Stress test review](training/phase1.5/teacher_responses/reviews/positive-stress-0001.json) records structural checks and provisional self-review. Independent review and final leakage checks remain pending.
+
+### Phase 1.5.4–1.5.5 — Negative planning and structural validation
+
+[Validator and negative planner](scripts/validate_phase1_training.mjs), [verification summary](training/phase1.5/negative-verification.json). 414 pilot and 1,656 main no-call slots, with exact language balance. Strict raw JSONL ingestion checks IDs, normalized duplicates, language heuristic, fixed gold schemas, availability and seen-only candidate lists. Existing 64 positive responses passed structural checks in-session; no final accepted corpus or negative utterances yet. See the dataset specification for limitations and commands.
