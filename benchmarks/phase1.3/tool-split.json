@@ -1,0 +1,1697 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "a8785139ba078de8e4d6c2c004187946edc2a8a4",
+  "rows": [
+    {
+      "name": "get_ev_charge_port_connected",
+      "symbol": "EV_CHARGE_PORT_CONNECTED",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.1120030b.read",
+      "group": "ev_charge",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_fuel_level_low",
+      "symbol": "FUEL_LEVEL_LOW",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.11200405.read",
+      "group": "fuel",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_mirror_fold",
+      "symbol": "MIRROR_FOLD",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.11200b45.read",
+      "group": "mirror",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_mirror_fold",
+      "symbol": "MIRROR_FOLD",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.11200b45.write",
+      "group": "mirror",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1"
+      ]
+    },
+    {
+      "name": "get_engine_oil_level",
+      "symbol": "ENGINE_OIL_LEVEL",
+      "domain": "vehicle_status",
+      "kind": "source_backed",
+      "source": "aaos.property.11400303.read",
+      "group": "engine_status",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_steering_wheel_heat",
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.1140050d.read",
+      "group": "steering_heat",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_steering_wheel_heat",
+      "symbol": "HVAC_STEERING_WHEEL_HEAT",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.1140050d.write",
+      "group": "steering_heat",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_temperature_display_units",
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.1140050e.read",
+      "group": "temperature",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_temperature_display_units",
+      "symbol": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.1140050e.write",
+      "group": "temperature",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_distance_display_units",
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.11400600.read",
+      "group": "odometer",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_distance_display_units",
+      "symbol": "DISTANCE_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.11400600.write",
+      "group": "odometer",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_fuel_volume_display_units",
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.11400601.read",
+      "group": "fuel",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_fuel_volume_display_units",
+      "symbol": "FUEL_VOLUME_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.11400601.write",
+      "group": "fuel",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_tire_pressure_display_units",
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.11400602.read",
+      "group": "tire_pressure",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_tire_pressure_display_units",
+      "symbol": "TIRE_PRESSURE_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.11400602.write",
+      "group": "tire_pressure",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_ev_battery_display_units",
+      "symbol": "EV_BATTERY_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.11400603.read",
+      "group": "ev_energy",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_ev_battery_display_units",
+      "symbol": "EV_BATTERY_DISPLAY_UNITS",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.11400603.write",
+      "group": "ev_energy",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_headlights_state",
+      "symbol": "HEADLIGHTS_STATE",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.11400e00.read",
+      "group": "exterior_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_high_beam_lights_state",
+      "symbol": "HIGH_BEAM_LIGHTS_STATE",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.11400e01.read",
+      "group": "exterior_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hazard_lights_state",
+      "symbol": "HAZARD_LIGHTS_STATE",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.11400e03.read",
+      "group": "exterior_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_cabin_lights_state",
+      "symbol": "CABIN_LIGHTS_STATE",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.11400f01.read",
+      "group": "cabin_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_cabin_lights_switch",
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.11400f02.read",
+      "group": "cabin_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_cabin_lights_switch",
+      "symbol": "CABIN_LIGHTS_SWITCH",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.11400f02.write",
+      "group": "cabin_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_ev_charge_state",
+      "symbol": "EV_CHARGE_STATE",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.11400f41.read",
+      "group": "ev_charge",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_ev_charge_time_remaining",
+      "symbol": "EV_CHARGE_TIME_REMAINING",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.11400f43.read",
+      "group": "ev_charge",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_perf_odometer",
+      "symbol": "PERF_ODOMETER",
+      "domain": "vehicle_status",
+      "kind": "source_backed",
+      "source": "aaos.property.11600204.read",
+      "group": "odometer",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_perf_vehicle_speed",
+      "symbol": "PERF_VEHICLE_SPEED",
+      "domain": "vehicle_status",
+      "kind": "source_backed",
+      "source": "aaos.property.11600207.read",
+      "group": "speed",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_engine_coolant_temp",
+      "symbol": "ENGINE_COOLANT_TEMP",
+      "domain": "vehicle_status",
+      "kind": "source_backed",
+      "source": "aaos.property.11600301.read",
+      "group": "engine_status",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_fuel_level",
+      "symbol": "FUEL_LEVEL",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.11600307.read",
+      "group": "fuel",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_range_remaining",
+      "symbol": "RANGE_REMAINING",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.11600308.read",
+      "group": "range",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_ev_battery_level",
+      "symbol": "EV_BATTERY_LEVEL",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.11600309.read",
+      "group": "ev_energy",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_ev_current_battery_capacity",
+      "symbol": "EV_CURRENT_BATTERY_CAPACITY",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.1160030d.read",
+      "group": "ev_energy",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_env_outside_temperature",
+      "symbol": "ENV_OUTSIDE_TEMPERATURE",
+      "domain": "vehicle_status",
+      "kind": "source_backed",
+      "source": "aaos.property.11600703.read",
+      "group": "ambient_temp",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_ev_charge_percent_limit",
+      "symbol": "EV_CHARGE_PERCENT_LIMIT",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.11600f40.read",
+      "group": "ev_charge",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_ev_charge_percent_limit",
+      "symbol": "EV_CHARGE_PERCENT_LIMIT",
+      "domain": "energy",
+      "kind": "source_backed",
+      "source": "aaos.property.11600f40.write",
+      "group": "ev_charge",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_defroster",
+      "symbol": "HVAC_DEFROSTER",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.13200504.read",
+      "group": "defrost",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_defroster",
+      "symbol": "HVAC_DEFROSTER",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.13200504.write",
+      "group": "defrost",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_electric_defroster_on",
+      "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.13200514.read",
+      "group": "defrost",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_electric_defroster_on",
+      "symbol": "HVAC_ELECTRIC_DEFROSTER_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.13200514.write",
+      "group": "defrost",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_window_lock",
+      "symbol": "WINDOW_LOCK",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.13200bc4.read",
+      "group": "windows",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_window_lock",
+      "symbol": "WINDOW_LOCK",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.13200bc4.write",
+      "group": "windows",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1"
+      ]
+    },
+    {
+      "name": "get_window_pos",
+      "symbol": "WINDOW_POS",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.13400bc0.read",
+      "group": "windows",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_window_pos",
+      "symbol": "WINDOW_POS",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.13400bc0.write",
+      "group": "windows",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1"
+      ]
+    },
+    {
+      "name": "get_windshield_wipers_state",
+      "symbol": "WINDSHIELD_WIPERS_STATE",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.13400bc6.read",
+      "group": "wipers",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_mirror_auto_fold_enabled",
+      "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.14200b46.read",
+      "group": "mirror",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_mirror_auto_fold_enabled",
+      "symbol": "MIRROR_AUTO_FOLD_ENABLED",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.14200b46.write",
+      "group": "mirror",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1"
+      ]
+    },
+    {
+      "name": "get_mirror_auto_tilt_enabled",
+      "symbol": "MIRROR_AUTO_TILT_ENABLED",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.14200b47.read",
+      "group": "mirror",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_mirror_auto_tilt_enabled",
+      "symbol": "MIRROR_AUTO_TILT_ENABLED",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.14200b47.write",
+      "group": "mirror",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_side_mirror_heat",
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.1440050c.read",
+      "group": "mirror",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_side_mirror_heat",
+      "symbol": "HVAC_SIDE_MIRROR_HEAT",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.1440050c.write",
+      "group": "mirror",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_ac_on",
+      "symbol": "HVAC_AC_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200505.read",
+      "group": "hvac_ac",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_ac_on",
+      "symbol": "HVAC_AC_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200505.write",
+      "group": "hvac_ac",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_max_ac_on",
+      "symbol": "HVAC_MAX_AC_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200506.read",
+      "group": "hvac_ac",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_max_ac_on",
+      "symbol": "HVAC_MAX_AC_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200506.write",
+      "group": "hvac_ac",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_max_defrost_on",
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200507.read",
+      "group": "defrost",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_max_defrost_on",
+      "symbol": "HVAC_MAX_DEFROST_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200507.write",
+      "group": "defrost",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_recirc_on",
+      "symbol": "HVAC_RECIRC_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200508.read",
+      "group": "recirculation",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_recirc_on",
+      "symbol": "HVAC_RECIRC_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200508.write",
+      "group": "recirculation",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_dual_on",
+      "symbol": "HVAC_DUAL_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200509.read",
+      "group": "temperature",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_dual_on",
+      "symbol": "HVAC_DUAL_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200509.write",
+      "group": "temperature",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_auto_on",
+      "symbol": "HVAC_AUTO_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.1520050a.read",
+      "group": "hvac_ac",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_auto_on",
+      "symbol": "HVAC_AUTO_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.1520050a.write",
+      "group": "hvac_ac",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_power_on",
+      "symbol": "HVAC_POWER_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200510.read",
+      "group": "hvac_ac",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_power_on",
+      "symbol": "HVAC_POWER_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200510.write",
+      "group": "hvac_ac",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_auto_recirc_on",
+      "symbol": "HVAC_AUTO_RECIRC_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200512.read",
+      "group": "recirculation",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_auto_recirc_on",
+      "symbol": "HVAC_AUTO_RECIRC_ON",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15200512.write",
+      "group": "recirculation",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_head_up_display_enabled",
+      "symbol": "HEAD_UP_DISPLAY_ENABLED",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.15200a06.read",
+      "group": "hud",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_head_up_display_enabled",
+      "symbol": "HEAD_UP_DISPLAY_ENABLED",
+      "domain": "settings",
+      "kind": "source_backed",
+      "source": "aaos.property.15200a06.write",
+      "group": "hud",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_fan_speed",
+      "symbol": "HVAC_FAN_SPEED",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15400500.read",
+      "group": "fan_speed",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_fan_speed",
+      "symbol": "HVAC_FAN_SPEED",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15400500.write",
+      "group": "fan_speed",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_fan_direction",
+      "symbol": "HVAC_FAN_DIRECTION",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15400501.read",
+      "group": "fan_direction",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_fan_direction",
+      "symbol": "HVAC_FAN_DIRECTION",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15400501.write",
+      "group": "fan_direction",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_seat_temperature",
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "domain": "seat_comfort",
+      "kind": "source_backed",
+      "source": "aaos.property.1540050b.read",
+      "group": "seat_comfort",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_seat_temperature",
+      "symbol": "HVAC_SEAT_TEMPERATURE",
+      "domain": "seat_comfort",
+      "kind": "source_backed",
+      "source": "aaos.property.1540050b.write",
+      "group": "seat_comfort",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_seat_ventilation",
+      "symbol": "HVAC_SEAT_VENTILATION",
+      "domain": "seat_comfort",
+      "kind": "source_backed",
+      "source": "aaos.property.15400513.read",
+      "group": "seat_comfort",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_seat_ventilation",
+      "symbol": "HVAC_SEAT_VENTILATION",
+      "domain": "seat_comfort",
+      "kind": "source_backed",
+      "source": "aaos.property.15400513.write",
+      "group": "seat_comfort",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_seat_footwell_lights_state",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_STATE",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.15400b9b.read",
+      "group": "footwell_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_seat_footwell_lights_switch",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.15400b9c.read",
+      "group": "footwell_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_seat_footwell_lights_switch",
+      "symbol": "SEAT_FOOTWELL_LIGHTS_SWITCH",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.15400b9c.write",
+      "group": "footwell_lights",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_reading_lights_state",
+      "symbol": "READING_LIGHTS_STATE",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.15400f03.read",
+      "group": "reading_lights",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_reading_lights_switch",
+      "symbol": "READING_LIGHTS_SWITCH",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.15400f04.read",
+      "group": "reading_lights",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_reading_lights_switch",
+      "symbol": "READING_LIGHTS_SWITCH",
+      "domain": "lighting",
+      "kind": "source_backed",
+      "source": "aaos.property.15400f04.write",
+      "group": "reading_lights",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_fan_direction_available",
+      "symbol": "HVAC_FAN_DIRECTION_AVAILABLE",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15410511.read",
+      "group": "fan_direction",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_temperature_current",
+      "symbol": "HVAC_TEMPERATURE_CURRENT",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15600502.read",
+      "group": "temperature",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_hvac_temperature_set",
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15600503.read",
+      "group": "temperature",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_hvac_temperature_set",
+      "symbol": "HVAC_TEMPERATURE_SET",
+      "domain": "climate",
+      "kind": "source_backed",
+      "source": "aaos.property.15600503.write",
+      "group": "temperature",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_door_lock",
+      "symbol": "DOOR_LOCK",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.16200b02.read",
+      "group": "doors",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "set_door_lock",
+      "symbol": "DOOR_LOCK",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.16200b02.write",
+      "group": "doors",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1"
+      ]
+    },
+    {
+      "name": "get_door_child_lock_enabled",
+      "symbol": "DOOR_CHILD_LOCK_ENABLED",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.16200b03.read",
+      "group": "doors",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_door_pos",
+      "symbol": "DOOR_POS",
+      "domain": "body",
+      "kind": "source_backed",
+      "source": "aaos.property.16400b00.read",
+      "group": "doors",
+      "partition": "seen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "synthetic_ice_restricted_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "get_tire_pressure",
+      "symbol": "TIRE_PRESSURE",
+      "domain": "vehicle_status",
+      "kind": "source_backed",
+      "source": "aaos.property.17600309.read",
+      "group": "tire_pressure",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "synthetic_phev_v1",
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "request_ad_maneuver",
+      "symbol": "request_ad_maneuver",
+      "domain": "autonomous_driving",
+      "kind": "source_backed",
+      "source": "apollo.external_command.ActionCommand",
+      "group": "maneuver_trip_control",
+      "partition": "seen",
+      "available_profiles": [
+        "mission_active_v1",
+        "mission_restricted_v1"
+      ]
+    },
+    {
+      "name": "request_ad_speed_command",
+      "symbol": "request_ad_speed_command",
+      "domain": "autonomous_driving",
+      "kind": "source_backed",
+      "source": "apollo.external_command.SpeedCommand",
+      "group": "speed",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "mission_active_v1"
+      ]
+    },
+    {
+      "name": "request_ad_speed_preference",
+      "symbol": "request_ad_speed_preference",
+      "domain": "autonomous_driving",
+      "kind": "derived",
+      "source": null,
+      "group": "speed",
+      "partition": "dev_unseen",
+      "available_profiles": [
+        "mission_active_v1",
+        "mission_restricted_v1"
+      ]
+    },
+    {
+      "name": "request_ad_lane_follow",
+      "symbol": "request_ad_lane_follow",
+      "domain": "driving_mission",
+      "kind": "source_backed",
+      "source": "apollo.external_command.LaneFollowCommand",
+      "group": "destination_route",
+      "partition": "seen",
+      "available_profiles": [
+        "mission_parked_v1"
+      ]
+    },
+    {
+      "name": "request_ad_valet_parking",
+      "symbol": "request_ad_valet_parking",
+      "domain": "driving_mission",
+      "kind": "source_backed",
+      "source": "apollo.external_command.ValetParkingCommand",
+      "group": "parking",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "mission_parked_v1",
+        "mission_active_v1"
+      ]
+    },
+    {
+      "name": "request_ad_destination",
+      "symbol": "request_ad_destination",
+      "domain": "driving_mission",
+      "kind": "derived",
+      "source": null,
+      "group": "destination_route",
+      "partition": "seen",
+      "available_profiles": [
+        "mission_parked_v1",
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    },
+    {
+      "name": "request_ad_find_parking",
+      "symbol": "request_ad_find_parking",
+      "domain": "driving_mission",
+      "kind": "derived",
+      "source": null,
+      "group": "parking",
+      "partition": "test_unseen",
+      "available_profiles": [
+        "mission_parked_v1",
+        "mission_active_v1"
+      ]
+    },
+    {
+      "name": "request_ad_trip_control",
+      "symbol": "request_ad_trip_control",
+      "domain": "driving_mission",
+      "kind": "derived",
+      "source": null,
+      "group": "maneuver_trip_control",
+      "partition": "seen",
+      "available_profiles": [
+        "mission_active_v1",
+        "mission_restricted_v1",
+        "mission_paused_v1"
+      ]
+    }
+  ],
+  "summary": {
+    "total": 99,
+    "groups": 29,
+    "partitions": {
+      "dev_unseen": 11,
+      "seen": 69,
+      "test_unseen": 19
+    },
+    "tracks": {
+      "source_only": {
+        "total": 95,
+        "partitions": {
+          "dev_unseen": 10,
+          "seen": 67,
+          "test_unseen": 18
+        },
+        "domains": {
+          "autonomous_driving": 2,
+          "body": 15,
+          "climate": 32,
+          "driving_mission": 2,
+          "energy": 10,
+          "lighting": 12,
+          "seat_comfort": 4,
+          "settings": 12,
+          "vehicle_status": 6
+        }
+      },
+      "expanded": {
+        "total": 99,
+        "partitions": {
+          "dev_unseen": 11,
+          "seen": 69,
+          "test_unseen": 19
+        },
+        "domains": {
+          "autonomous_driving": 3,
+          "body": 15,
+          "climate": 32,
+          "driving_mission": 5,
+          "energy": 10,
+          "lighting": 12,
+          "seat_comfort": 4,
+          "settings": 12,
+          "vehicle_status": 6
+        }
+      }
+    },
+    "by_domain": {
+      "autonomous_driving": {
+        "dev_unseen": 2,
+        "seen": 1
+      },
+      "body": {
+        "seen": 9,
+        "test_unseen": 6
+      },
+      "climate": {
+        "dev_unseen": 4,
+        "seen": 23,
+        "test_unseen": 5
+      },
+      "driving_mission": {
+        "seen": 3,
+        "test_unseen": 2
+      },
+      "energy": {
+        "dev_unseen": 2,
+        "seen": 8
+      },
+      "lighting": {
+        "seen": 9,
+        "test_unseen": 3
+      },
+      "seat_comfort": {
+        "seen": 4
+      },
+      "settings": {
+        "dev_unseen": 2,
+        "seen": 8,
+        "test_unseen": 2
+      },
+      "vehicle_status": {
+        "dev_unseen": 1,
+        "seen": 4,
+        "test_unseen": 1
+      }
+    }
+  }
+}

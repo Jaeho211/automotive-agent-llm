@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "a8785139ba078de8e4d6c2c004187946edc2a8a4",
+  "source_files": [
+    {
+      "path": "tools/phase1.2/registry.json",
+      "git_blob_sha": "b85fced3baeb24d20d56c82cdc7f0006d66f6a46"
+    },
+    {
+      "path": "tools/autonomous-driving/registry.json",
+      "git_blob_sha": "4bd5e2458e794cc375971c47f596d9bb9eeb3451"
+    },
+    {
+      "path": "tools/driving-mission/registry.json",
+      "git_blob_sha": "df7ef5d0caeb7cd7bf2db1415ec19cabb0918e48"
+    },
+    {
+      "path": "tools/phase1.2/exports/synthetic_phev_v1.tools.json",
+      "git_blob_sha": "74f58f1bef13a6c873443dd40a6098b80594c1f1"
+    },
+    {
+      "path": "tools/phase1.2/exports/synthetic_ice_restricted_v1.tools.json",
+      "git_blob_sha": "acce83e186c9b35b9282d7274e449409a48f408a"
+    },
+    {
+      "path": "tools/driving-mission/exports/mission_parked_v1.tools.json",
+      "git_blob_sha": "a8ea3a5938bc3505befe4b052c7bead58c623896"
+    },
+    {
+      "path": "tools/driving-mission/exports/mission_active_v1.tools.json",
+      "git_blob_sha": "3a3ad70d6bc3ced5ddf93a1767778d113954e58a"
+    },
+    {
+      "path": "tools/driving-mission/exports/mission_restricted_v1.tools.json",
+      "git_blob_sha": "bc70baf959ed9fb021867e0a1905b10e78cc2204"
+    },
+    {
+      "path": "tools/driving-mission/exports/mission_paused_v1.tools.json",
+      "git_blob_sha": "4648c89cc1f3dd8e8db03bf500140d573930c373"
+    }
+  ],
+  "groups": [
+    {
+      "id": "mirror",
+      "partition": "test_unseen",
+      "symbols": [
+        "MIRROR_FOLD",
+        "MIRROR_AUTO_FOLD_ENABLED",
+        "MIRROR_AUTO_TILT_ENABLED",
+        "HVAC_SIDE_MIRROR_HEAT"
+      ]
+    },
+    {
+      "id": "fan_direction",
+      "partition": "test_unseen",
+      "symbols": [
+        "HVAC_FAN_DIRECTION",
+        "HVAC_FAN_DIRECTION_AVAILABLE"
+      ]
+    },
+    {
+      "id": "reading_lights",
+      "partition": "test_unseen",
+      "symbols": [
+        "READING_LIGHTS_STATE",
+        "READING_LIGHTS_SWITCH"
+      ]
+    },
+    {
+      "id": "tire_pressure",
+      "partition": "test_unseen",
+      "symbols": [
+        "TIRE_PRESSURE",
+        "TIRE_PRESSURE_DISPLAY_UNITS"
+      ]
+    },
+    {
+      "id": "parking",
+      "partition": "test_unseen",
+      "symbols": [
+        "request_ad_valet_parking",
+        "request_ad_find_parking"
+      ]
+    },
+    {
+      "id": "fuel",
+      "partition": "dev_unseen",
+      "symbols": [
+        "FUEL_LEVEL",
+        "FUEL_LEVEL_LOW",
+        "FUEL_VOLUME_DISPLAY_UNITS"
+      ]
+    },
+    {
+      "id": "recirculation",
+      "partition": "dev_unseen",
+      "symbols": [
+        "HVAC_RECIRC_ON",
+        "HVAC_AUTO_RECIRC_ON"
+      ]
+    },
+    {
+      "id": "speed",
+      "partition": "dev_unseen",
+      "symbols": [
+        "PERF_VEHICLE_SPEED",
+        "request_ad_speed_command",
+        "request_ad_speed_preference"
+      ]
+    },
+    {
+      "id": "temperature",
+      "partition": "seen",
+      "symbols": [
+        "HVAC_TEMPERATURE_SET",
+        "HVAC_TEMPERATURE_CURRENT",
+        "HVAC_TEMPERATURE_DISPLAY_UNITS",
+        "HVAC_DUAL_ON"
+      ]
+    },
+    {
+      "id": "hvac_ac",
+      "partition": "seen",
+      "symbols": [
+        "HVAC_AC_ON",
+        "HVAC_MAX_AC_ON",
+        "HVAC_AUTO_ON",
+        "HVAC_POWER_ON"
+      ]
+    },
+    {
+      "id": "defrost",
+      "partition": "seen",
+      "symbols": [
+        "HVAC_MAX_DEFROST_ON",
+        "HVAC_DEFROSTER",
+        "HVAC_ELECTRIC_DEFROSTER_ON"
+      ]
+    },
+    {
+      "id": "fan_speed",
+      "partition": "seen",
+      "symbols": [
+        "HVAC_FAN_SPEED"
+      ]
+    },
+    {
+      "id": "seat_comfort",
+      "partition": "seen",
+      "symbols": [
+        "HVAC_SEAT_TEMPERATURE",
+        "HVAC_SEAT_VENTILATION"
+      ]
+    },
+    {
+      "id": "steering_heat",
+      "partition": "seen",
+      "symbols": [
+        "HVAC_STEERING_WHEEL_HEAT"
+      ]
+    },
+    {
+      "id": "windows",
+      "partition": "seen",
+      "symbols": [
+        "WINDOW_POS",
+        "WINDOW_LOCK"
+      ]
+    },
+    {
+      "id": "doors",
+      "partition": "seen",
+      "symbols": [
+        "DOOR_LOCK",
+        "DOOR_POS",
+        "DOOR_CHILD_LOCK_ENABLED"
+      ]
+    },
+    {
+      "id": "wipers",
+      "partition": "seen",
+      "symbols": [
+        "WINDSHIELD_WIPERS_STATE"
+      ]
+    },
+    {
+      "id": "cabin_lights",
+      "partition": "seen",
+      "symbols": [
+        "CABIN_LIGHTS_STATE",
+        "CABIN_LIGHTS_SWITCH"
+      ]
+    },
+    {
+      "id": "footwell_lights",
+      "partition": "seen",
+      "symbols": [
+        "SEAT_FOOTWELL_LIGHTS_STATE",
+        "SEAT_FOOTWELL_LIGHTS_SWITCH"
+      ]
+    },
+    {
+      "id": "exterior_lights",
+      "partition": "seen",
+      "symbols": [
+        "HEADLIGHTS_STATE",
+        "HIGH_BEAM_LIGHTS_STATE",
+        "HAZARD_LIGHTS_STATE"
+      ]
+    },
+    {
+      "id": "ev_charge",
+      "partition": "seen",
+      "symbols": [
+        "EV_CHARGE_PORT_CONNECTED",
+        "EV_CHARGE_STATE",
+        "EV_CHARGE_TIME_REMAINING",
+        "EV_CHARGE_PERCENT_LIMIT"
+      ]
+    },
+    {
+      "id": "ev_energy",
+      "partition": "seen",
+      "symbols": [
+        "EV_BATTERY_LEVEL",
+        "EV_CURRENT_BATTERY_CAPACITY",
+        "EV_BATTERY_DISPLAY_UNITS"
+      ]
+    },
+    {
+      "id": "range",
+      "partition": "seen",
+      "symbols": [
+        "RANGE_REMAINING"
+      ]
+    },
+    {
+      "id": "odometer",
+      "partition": "seen",
+      "symbols": [
+        "PERF_ODOMETER",
+        "DISTANCE_DISPLAY_UNITS"
+      ]
+    },
+    {
+      "id": "engine_status",
+      "partition": "seen",
+      "symbols": [
+        "ENGINE_OIL_LEVEL",
+        "ENGINE_COOLANT_TEMP"
+      ]
+    },
+    {
+      "id": "ambient_temp",
+      "partition": "seen",
+      "symbols": [
+        "ENV_OUTSIDE_TEMPERATURE"
+      ]
+    },
+    {
+      "id": "hud",
+      "partition": "seen",
+      "symbols": [
+        "HEAD_UP_DISPLAY_ENABLED"
+      ]
+    },
+    {
+      "id": "maneuver_trip_control",
+      "partition": "seen",
+      "symbols": [
+        "request_ad_maneuver",
+        "request_ad_trip_control"
+      ]
+    },
+    {
+      "id": "destination_route",
+      "partition": "seen",
+      "symbols": [
+        "request_ad_lane_follow",
+        "request_ad_destination"
+      ]
+    }
+  ],
+  "tracks": [
+    "source_only",
+    "expanded"
+  ],
+  "profiles": [
+    {
+      "id": "synthetic_phev_v1",
+      "path": "tools/phase1.2/exports/synthetic_phev_v1.tools.json"
+    },
+    {
+      "id": "synthetic_ice_restricted_v1",
+      "path": "tools/phase1.2/exports/synthetic_ice_restricted_v1.tools.json"
+    },
+    {
+      "id": "mission_parked_v1",
+      "path": "tools/driving-mission/exports/mission_parked_v1.tools.json"
+    },
+    {
+      "id": "mission_active_v1",
+      "path": "tools/driving-mission/exports/mission_active_v1.tools.json"
+    },
+    {
+      "id": "mission_restricted_v1",
+      "path": "tools/driving-mission/exports/mission_restricted_v1.tools.json"
+    },
+    {
+      "id": "mission_paused_v1",
+      "path": "tools/driving-mission/exports/mission_paused_v1.tools.json"
+    }
+  ],
+  "candidate_policy": {
+    "train": "seen groups only; strict held-out schemas never present, including distractors",
+    "dev": "seen + dev_unseen",
+    "test": "seen + test_unseen",
+    "order": "deterministic seeded per case; no gold-dependent ordering or insertion",
+    "primary": "all eligible profile tools, not oracle shortlist; unavailable negatives may mask an otherwise supported target using explicit case metadata",
+    "track_comparison": "Shared eligible cases evaluated in both tracks; derived-only positives/negatives excluded from source_only, never silently relabeled. Candidate-list differences reported."
+  },
+  "output_contract": {
+    "format": "canonical JSON object with exactly tool_calls array; zero or one item",
+    "call": {
+      "name": "string",
+      "arguments": "object"
+    },
+    "negative": "empty tool_calls; reason label is evaluator metadata, not a model output requirement",
+    "strict": "reject malformed, extra keys, multiple calls, unknown or unavailable tool, unsupported schema args; no type coercion; object key order ignored, array order preserved; no inferred optional values"
+  },
+  "categories": [
+    "seen",
+    "unseen",
+    "unavailable_tool",
+    "unsupported_argument",
+    "out_of_scope",
+    "needs_clarification",
+    "multi_call_out_of_scope"
+  ],
+  "notes": [
+    "No multi-turn or actual execution. Request classification only.",
+    "Held-out dev/test families disjoint. Seen dev/test utterance families must be disjoint from each other and future training, including translations, paraphrases and availability pairs.",
+    "No training data generated here. Author and lock evaluation before training. Do not expose gold or held-out schemas to SFT generator. Distinguish strict schema holdout from optional future schema-exposure ablation.",
+    "Report per-language, per-domain, per-category, per-track, per-profile, per-tool macro and micro exact-match; separate tool-name and argument accuracy on positives, no-call recall and false rejection, schema validity, malformed and unavailable-call rate. Do not treat a valid request as planner acceptance."
+  ]
+}
