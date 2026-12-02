@@ -21,33 +21,34 @@
     "holdout_leakage": "not_run"
   },
   "latest": {
-    "provisional": 84,
-    "reviewNeeded": 44
+    "provisional": 76,
+    "reviewNeeded": 52
   },
   "newNegativeCategories": {
-    "multi_call_out_of_scope": 6,
-    "unavailable_tool": 6,
-    "unsupported_argument": 6,
-    "needs_clarification": 4,
-    "out_of_scope": 4
+    "needs_clarification": 6,
+    "out_of_scope": 5,
+    "multi_call_out_of_scope": 5,
+    "unavailable_tool": 5,
+    "unsupported_argument": 5
   },
   "positive_tool_coverage": {
     "covered": 69,
     "total": 69
   },
-  "validation_method": "Official CI run 46777428047 on promoted commit c8e9262045481bb04b61e05292c131be8ef47847 verified all 1728 raw rows and 470 frozen requests; independent review and holdout checks pending.",
-  "prepublication_duplicate_rewrites": 1,
+  "validation_method": "Cumulative precheck of 1856 raw rows: unique IDs and normalized utterances verified after rewriting five duplicates in unpublished candidate. Official exact-SHA CI required.",
+  "prepublication_duplicate_rewrites": 5,
   "candidate_precheck": {
     "status": "precheck_pass_only",
-    "rows": 1728,
-    "positive": 1384,
-    "negative": 344,
+    "rows": 1856,
+    "positive": 1486,
+    "negative": 370,
     "by_language": {
       "ko": 864,
-      "en": 864
+      "en": 992
     },
     "new_rows": 128,
     "duplicate_ids": 0,
+    "intra_batch_normalized_duplicates": 0,
     "normalized_duplicate_texts": 0
   },
   "official_ci": {

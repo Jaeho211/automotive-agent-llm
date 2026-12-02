@@ -1,0 +1,173 @@
+{
+  "batch_id": "negative-0014",
+  "generation_mode": "direct_research_assistant",
+  "model": "GPT-6.2",
+  "checkpoint": "unknown",
+  "decoding_settings": "unknown",
+  "date": "2026-12-02",
+  "planner_revision": "fadeac1dd6c5177059da6ad3b50f19eb1347ba81",
+  "seed": 20261201,
+  "tier": "pilot",
+  "independent_review": false,
+  "holdout_leakage_check": "not_run",
+  "provisional_pass": 11,
+  "review_needed": 15,
+  "rows": [
+    {
+      "request_id": "neg-20261201-en-00173",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00174",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00175",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00176",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00177",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00178",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00179",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00180",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00181",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00182",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00183",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00184",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00185",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00186",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00187",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00188",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00189",
+      "category": "out_of_scope",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00190",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00191",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00192",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00193",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00194",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00195",
+      "category": "multi_call_out_of_scope",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00196",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00197",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    },
+    {
+      "request_id": "neg-20261201-en-00198",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Check omitted or invalid field, alternative valid interpretations, or synthetic raw units."
+    }
+  ]
+}

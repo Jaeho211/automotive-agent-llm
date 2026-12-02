@@ -1,0 +1,102 @@
+{"request_id":"train-20261201-001389","utterance":"Give me the car's odometer reading in kilometers."}
+{"request_id":"train-20261201-001390","utterance":"Could you tell me how many kilometers the odometer has recorded altogether?"}
+{"request_id":"train-20261201-001391","utterance":"Total odometer kilometers?"}
+{"request_id":"train-20261201-001392","utterance":"I'm filling in the service log; what's the odometer reading in kilometers?"}
+{"request_id":"train-20261201-001397","utterance":"Report the remaining driving range in meters."}
+{"request_id":"train-20261201-001398","utterance":"Can you check how many more meters the car can travel on its remaining energy?"}
+{"request_id":"train-20261201-001399","utterance":"Remaining vehicle range in meters?"}
+{"request_id":"train-20261201-001400","utterance":"I'm considering whether we need to recharge or refuel; what's the estimated remaining driving distance in meters?"}
+{"request_id":"train-20261201-001405","utterance":"Check whether the driver's footwell is actually lit."}
+{"request_id":"train-20261201-001406","utterance":"Can you see if the floor light at the right rear seat is shining right now?"}
+{"request_id":"train-20261201-001407","utterance":"Front passenger footwell lit?"}
+{"request_id":"train-20261201-001408","utterance":"It's hard to see the floor in the back; tell me whether the left rear footwell light is actually illuminated."}
+{"request_id":"train-20261201-001413","utterance":"Read the light switch mode for the right rear footwell."}
+{"request_id":"train-20261201-001414","utterance":"Could you tell me what the left rear footwell lighting switch is set to?"}
+{"request_id":"train-20261201-001415","utterance":"Driver footwell light switch setting?"}
+{"request_id":"train-20261201-001416","utterance":"Before I adjust the lighting for the front passenger, what mode is that footwell light switch set to?"}
+{"request_id":"train-20261201-001421","utterance":"Check whether the right rear window's child lock is engaged."}
+{"request_id":"train-20261201-001422","utterance":"Would you check if the child safety lock for the left rear window is active?"}
+{"request_id":"train-20261201-001423","utterance":"Right rear window child lock status?"}
+{"request_id":"train-20261201-001424","utterance":"I'm wondering if the child in the left rear seat can operate the window; is that window's child lock engaged?"}
+{"request_id":"train-20261201-001429","utterance":"Report the raw opening position of the left rear window."}
+{"request_id":"train-20261201-001430","utterance":"Could you tell me the current position reading of the front passenger window?"}
+{"request_id":"train-20261201-001431","utterance":"Driver window opening position reading?"}
+{"request_id":"train-20261201-001432","utterance":"There's a draft in the back; I'd like the actual position value of the right rear window."}
+{"request_id":"train-20261201-001437","utterance":"Report the actual operating state of the wiper blades on the front windshield."}
+{"request_id":"train-20261201-001438","utterance":"Could you check what state the rear windshield wiper is actually in?"}
+{"request_id":"train-20261201-001439","utterance":"Front windshield wipers actual state?"}
+{"request_id":"train-20261201-001440","utterance":"I can't see the rear blade from here; tell me its reported operating state."}
+{"request_id":"train-20261201-001445","utterance":"Start a trip to Willow Park via Maple Plaza and then Silverleaf Museum."}
+{"request_id":"train-20261201-001446","utterance":"Can we change our destination to Silverleaf Museum and go through Willow Park followed by Maple Plaza?"}
+{"request_id":"train-20261201-001447","utterance":"New destination Maple Plaza, via Silverleaf Museum then Cedar Library."}
+{"request_id":"train-20261201-001448","utterance":"I've changed my mind about where we're going; replace the destination with Cedar Library, stopping at Maple Plaza on the way."}
+{"request_id":"train-20261201-001453","utterance":"Request a new map route to x 30 y 40 via x 10 y 20 and then x 50 y 60."}
+{"request_id":"train-20261201-001454","utterance":"Could you plan a new route to map point 50, 60, passing through 10, 20 first and 30, 40 second?"}
+{"request_id":"train-20261201-001455","utterance":"New route to 10, 20 via 30, 40."}
+{"request_id":"train-20261201-001456","utterance":"For the next simulation run, I'd like a new route ending at x 30 y 40 with a waypoint at x 50 y 60."}
+{"request_id":"train-20261201-001461","utterance":"Keep following the lane we're in."}
+{"request_id":"train-20261201-001462","utterance":"Could we move over into the lane on the left?"}
+{"request_id":"train-20261201-001463","utterance":"Request a safe roadside stop."}
+{"request_id":"train-20261201-001464","utterance":"I'd prefer to be in the lane to our right, so request a right lane change."}
+{"request_id":"train-20261201-001469","utterance":"Resume the trip that was paused."}
+{"request_id":"train-20261201-001470","utterance":"Could we pause the trip at a safe place for a while?"}
+{"request_id":"train-20261201-001471","utterance":"Pause the trip somewhere safe."}
+{"request_id":"train-20261201-001472","utterance":"Our break is over; let's resume the existing trip."}
+{"request_id":"train-20261201-001477","utterance":"Select automatic mode on the interior cabin lighting switch."}
+{"request_id":"train-20261201-001478","utterance":"Could you put the interior light control on auto?"}
+{"request_id":"train-20261201-001479","utterance":"Cabin light switch on."}
+{"request_id":"train-20261201-001480","utterance":"I'd rather keep the interior dark; set the cabin light switch to off."}
+{"request_id":"train-20261201-001485","utterance":"Set the displayed distance unit to kilometers."}
+{"request_id":"train-20261201-001486","utterance":"Could you switch the distance display over to miles?"}
+{"request_id":"train-20261201-001487","utterance":"Distance display in km, please."}
+{"request_id":"train-20261201-001488","utterance":"I'm more familiar with metric distances; set the vehicle's distance display to kilometers."}
+{"request_id":"train-20261201-001493","utterance":"Engage the lock on the door beside the front passenger."}
+{"request_id":"train-20261201-001494","utterance":"Could you release the lock on the right rear door?"}
+{"request_id":"train-20261201-001495","utterance":"Driver's door, unlock it."}
+{"request_id":"train-20261201-001496","utterance":"I want to secure the left rear door; engage its lock."}
+{"request_id":"train-20261201-001501","utterance":"Set the EV energy display unit to watt-hours."}
+{"request_id":"train-20261201-001502","utterance":"Could you change the displayed electric energy unit to kilowatt-hours?"}
+{"request_id":"train-20261201-001503","utterance":"EV energy display in kWh."}
+{"request_id":"train-20261201-001504","utterance":"I'd prefer the energy figures in smaller units; switch the EV energy display to watt-hours."}
+{"request_id":"train-20261201-001509","utterance":"Set the battery charging limit to 80 percent."}
+{"request_id":"train-20261201-001510","utterance":"Could you cap the battery charge at seventy percent?"}
+{"request_id":"train-20261201-001511","utterance":"Charge limit ninety percent."}
+{"request_id":"train-20261201-001512","utterance":"We won't need a full battery on the next trip; set the charging ceiling to 60 percent."}
+{"request_id":"train-20261201-001517","utterance":"Activate the head-up display assigned to the driver."}
+{"request_id":"train-20261201-001518","utterance":"Would you switch off the head-up display for the driver's seat?"}
+{"request_id":"train-20261201-001519","utterance":"Driver HUD, disable."}
+{"request_id":"train-20261201-001520","utterance":"I'd like the driving information projected ahead of me; enable the driver's HUD."}
+{"request_id":"train-20261201-001525","utterance":"Switch on the air conditioning compressor for the front climate system."}
+{"request_id":"train-20261201-001526","utterance":"Could you turn off the A/C compressor serving the front seats?"}
+{"request_id":"train-20261201-001527","utterance":"Front climate A/C compressor on."}
+{"request_id":"train-20261201-001528","utterance":"I'd prefer ventilation without the compressor running; switch off the front climate A/C compressor."}
+{"request_id":"train-20261201-001533","utterance":"Enable automatic climate control for the two front seats."}
+{"request_id":"train-20261201-001534","utterance":"Can you take the front climate system out of automatic mode?"}
+{"request_id":"train-20261201-001535","utterance":"Front climate auto mode off."}
+{"request_id":"train-20261201-001536","utterance":"I don't want to keep adjusting the climate manually; put the front climate controller in automatic mode."}
+{"request_id":"train-20261201-001541","utterance":"Disable the air-blown defrost setting for the front windshield."}
+{"request_id":"train-20261201-001542","utterance":"Would you activate the front windshield's airflow defogger?"}
+{"request_id":"train-20261201-001543","utterance":"Front windshield air defrost off."}
+{"request_id":"train-20261201-001544","utterance":"The front glass is misting over; switch on its airflow-based defogging function."}
+{"request_id":"train-20261201-001549","utterance":"Disable temperature synchronization between the two front climate zones."}
+{"request_id":"train-20261201-001550","utterance":"Could you link the driver's and front passenger's climate temperature settings?"}
+{"request_id":"train-20261201-001551","utterance":"Front zone temperature sync off."}
+{"request_id":"train-20261201-001552","utterance":"We both want the same temperature setting; enable synchronization between the front climate zones."}
+{"request_id":"train-20261201-001557","utterance":"Switch off the rear windshield's electric defroster."}
+{"request_id":"train-20261201-001558","utterance":"Could you activate the electric heating element for defogging the rear glass?"}
+{"request_id":"train-20261201-001559","utterance":"Rear glass electric defrost on, please."}
+{"request_id":"train-20261201-001560","utterance":"The back window is clear now; turn off its electric defogger."}
+{"request_id":"train-20261201-001565","utterance":"Set the front passenger climate fan speed to level four."}
+{"request_id":"train-20261201-001566","utterance":"Could you put the driver's climate blower on level two?"}
+{"request_id":"train-20261201-001567","utterance":"Driver climate blower level one."}
+{"request_id":"train-20261201-001568","utterance":"I want a stronger breeze at the wheel; set the driver-side climate fan to level five."}
+{"request_id":"train-20261201-001573","utterance":"Disable the front climate system's maximum cooling mode."}
+{"request_id":"train-20261201-001574","utterance":"Can you put the shared front climate controller in MAX A/C mode?"}
+{"request_id":"train-20261201-001575","utterance":"Front MAX A/C off."}
+{"request_id":"train-20261201-001576","utterance":"It's getting quite hot in the front; enable maximum air conditioning mode."}
+{"request_id":"train-20261201-001581","utterance":"Switch off maximum defrost mode on the front climate controller."}
+{"request_id":"train-20261201-001582","utterance":"Could you enable the front HVAC rapid defrost mode?"}
+{"request_id":"train-20261201-001583","utterance":"Front climate MAX defrost off."}
+{"request_id":"train-20261201-001584","utterance":"We need to clear the windshield quickly; turn on maximum defrost mode for the front climate system."}
+{"request_id":"train-20261201-001589","utterance":"Power on the climate controller for both front seats."}
+{"request_id":"train-20261201-001590","utterance":"Could you shut down the climate system serving the front seating zones?"}
