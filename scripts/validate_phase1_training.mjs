@@ -257,13 +257,43 @@ function verifyEnglishRequests(plan,negative,result,policy){
  check(pos.length<=828&&neg.length<=207,"English pilot quota exceeded");
  return {language:"en",rows:en.length,positive:pos.length,negative:neg.length,target:1035,deferred_ko:historical.filter(r=>r.language==="ko").length,positive_tool_coverage:{covered:new Set(pos.map(r=>r.tool_calls[0].name)).size,total:69},by_category:tally(en,r=>r.category)};
 }
+
+ // Revision overlay is a candidate view only; immutable raw responses remain the audit source.
+function applyEnglishNegativeRevisions(inputs,negative){
+ const dir="training/phase1.5/quality/", path=dir+"english-negative-revisions-v1.json";
+ if(!existsSync(resolve(root,path)))return null;
+ const ledger=parse(path),review=parse(dir+"english-negative-review-v1.json");
+ check(ledger.version===1&&ledger.status==="provisional_revision_candidate"&&ledger.final_accepted===0,"unexpected revision status");
+ check(review.rows.length===207&&new Set(review.rows.map(r=>r.request_id)).size===207,"invalid review scope");
+ const englishNeg=new Set(negative.rows.filter(r=>r.language==="en").map(r=>r.request_id));
+ check(englishNeg.size===207&&review.rows.every(r=>englishNeg.has(r.request_id)),"review IDs differ from pilot plan");
+ const expected=new Map(review.rows.filter(r=>r.disposition==="rewrite_recommended").map(r=>[r.request_id,r]));
+ check(expected.size===29&&ledger.rows.length===29&&new Set(ledger.rows.map(r=>r.request_id)).size===29,"revision count mismatch");
+ const revisions=new Map(ledger.rows.map(r=>[r.request_id,r])),seen=new Set();
+ for(const r of ledger.rows){
+  check(Object.keys(r).sort().join(",")==="original_utterance,reason_code,request_id,utterance","unexpected revision fields");
+  check(expected.has(r.request_id)&&r.reason_code===expected.get(r.request_id).reason_code,"unreviewed revision");
+  parseRawLine(JSON.stringify({request_id:r.request_id,utterance:r.utterance}));
+  check(typeof r.original_utterance==="string"&&normalized(r.original_utterance)!==normalized(r.utterance),"unchanged revision");
+ }
+ const revised=inputs.map(b=>({...b,text:parseRaw(b.text).map(r=>{
+  const revision=revisions.get(r.request_id);
+  if(!revision)return JSON.stringify(r);
+  check(r.utterance===revision.original_utterance&&!seen.has(r.request_id),"raw provenance mismatch "+r.request_id);
+  seen.add(r.request_id);
+  return JSON.stringify({request_id:r.request_id,utterance:revision.utterance});
+ }).join("\n")+"\n"}));
+ check(seen.size===29,"missing revision source");
+ return revised;
+}
+
 function main(){
  const [cmd,tier="pilot",out]=process.argv.slice(2);
  const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
  if(cmd==="self-test"){const r=negativeSelfTest(split,profiles,legacyPolicy(policy),knownInputs());delete r.first_packet;const pilot=makePlan(split,profiles,policy,"pilot"),main=makePlan(split,profiles,policy,"main"),a=buildNegatives(pilot,main,policy),b=buildNegatives(main,main,policy);check(a.rows.length===207&&b.rows.length===828&&stable(a.rows)===stable(b.rows.slice(0,207)),"English negative nested allocation");console.log(JSON.stringify({legacy:r,english:{pilot:a.summary,main:b.summary}},null,2));return}
  check(["pilot","main"].includes(tier),"bad tier");
  const plan=makePlan(split,profiles,policy,tier),bank=tier==="main"?plan:makePlan(split,profiles,policy,"main"),negative=buildNegatives(plan,bank,policy);
- if(cmd==="verify-raw"){const historic=plan.legacy??plan,oldNeg=negative.legacy??negative;if(tier==="pilot")verifyFrozenRequests(historic,oldNeg);const r=validateResponses(historic,oldNeg,knownInputs());if(tier==="pilot"&&policy.teacher.request_source==="english_requests_v1"){r.summary.active=verifyEnglishRequests(plan,negative,r,policy);r.summary.active_plan={pilot:{positive:plan.summary,negative:negative.summary},main:{positive:bank.summary,negative:buildNegatives(bank,bank,policy).summary}};for(const x of Object.values(r.summary.active_plan))delete x.positive.coverage;}console.log(JSON.stringify(r.summary,null,2));return}
+ if(cmd==="verify-raw"){const historic=plan.legacy??plan,oldNeg=negative.legacy??negative;if(tier==="pilot")verifyFrozenRequests(historic,oldNeg);const inputs=knownInputs(),r=validateResponses(historic,oldNeg,inputs);if(tier==="pilot"){const revised=applyEnglishNegativeRevisions(inputs,negative);if(revised){const candidate=validateResponses(historic,oldNeg,revised);const en=candidate.joined.filter(x=>x.language==="en"&&x.category!=="positive");check(en.length===207&&en.every(x=>x.tool_calls.length===0),"revised English no-call contract");check(candidate.joined.length===r.joined.length&&candidate.joined.every((x,i)=>{const y=r.joined[i];return stable({...x,utterance:y.utterance})===stable(y)}),"revision changed fixed metadata");r.summary.revision_candidate={status:"structural_pass_only",english_negative:en.length,rewritten:29,retained:178,archive_rows_checked:candidate.joined.length,final_accepted:0,semantic_review:"independent_required",holdout_leakage:"not_run"};}}if(tier==="pilot"&&policy.teacher.request_source==="english_requests_v1"){r.summary.active=verifyEnglishRequests(plan,negative,r,policy);r.summary.active_plan={pilot:{positive:plan.summary,negative:negative.summary},main:{positive:bank.summary,negative:buildNegatives(bank,bank,policy).summary}};for(const x of Object.values(r.summary.active_plan))delete x.positive.coverage;}console.log(JSON.stringify(r.summary,null,2));return}
  check(cmd==="plan"&&out,"Usage: self-test | verify-raw [pilot|main] | plan pilot|main NEW_OUTSIDE_REPO_DIR");
  const dest=resolve(realpathSync(dirname(resolve(out))),resolve(out).split(sep).at(-1)),rel=relative(realpathSync(root),dest);
  check(rel===".."||rel.startsWith(".."+sep)||isAbsolute(rel),"output must be outside repository");

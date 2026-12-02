@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "source_commit": "d5b0b562299d205bc2e28c6d92e04be99531a230",
+  "source_review": "english-negative-review-v1.json",
+  "status": "provisional_revision_candidate",
+  "final_accepted": 0,
+  "summary": {
+    "reviewed_scope": 207,
+    "retained_from_previous_review": 178,
+    "rewritten": 29,
+    "raw_position_rewrites": 19
+  },
+  "method": "Same-assistant targeted rewrite: all 29 original utterances checked against their original teacher packets; 178 previously reviewed rows unchanged. Preserve raw archive and fixed labels; structural replay and independent semantic adjudication are separate gates.",
+  "limitations": [
+    "Synthetic raw position is not a natural production voice interface; schema redesign is deferred.",
+    "No independent blind semantic adjudication or private holdout leakage check."
+  ],
+  "rows": [
+    {
+      "request_id": "neg-20261201-en-00001",
+      "original_utterance": "Set the left rear window position to eighteen.",
+      "utterance": "Set the left rear window's raw position to eighteen.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00010",
+      "original_utterance": "Could you set the right rear window position to twenty-one and the driver's temperature to 20.5 degrees Celsius?",
+      "utterance": "Could you set the right rear window's raw position to twenty-one and the driver's temperature to 20.5 degrees Celsius?",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00013",
+      "original_utterance": "Set window position to ninety-seven.",
+      "utterance": "Window raw position to ninety-seven.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00016",
+      "original_utterance": "I'd like some fresh air; set the left rear window position to forty-five.",
+      "utterance": "I'd like some fresh air; set the left rear window's raw position to forty-five.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00021",
+      "original_utterance": "Set the right rear window position to eighty-seven.",
+      "utterance": "Set the raw position of the right rear window to eighty-seven.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00032",
+      "original_utterance": "Set passenger temperature to 15.5 Celsius.",
+      "utterance": "Front passenger temperature to 15.5 Celsius.",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "neg-20261201-en-00035",
+      "original_utterance": "Set wheel heating to level three and lock the right rear door.",
+      "utterance": "Steering wheel heat to level three, and lock the right rear door.",
+      "reason_code": "tool_precision"
+    },
+    {
+      "request_id": "neg-20261201-en-00042",
+      "original_utterance": "Set the driver's window position to minus one.",
+      "utterance": "Set the driver's window position to a raw value of minus one.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00043",
+      "original_utterance": "Set window position to fifty.",
+      "utterance": "Set the window's raw position to fifty.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00047",
+      "original_utterance": "Could you set the left rear seat ventilation to level four, please?",
+      "utterance": "Would you put the back-left seat ventilation on level four for me?",
+      "reason_code": "surface_diversity"
+    },
+    {
+      "request_id": "neg-20261201-en-00052",
+      "original_utterance": "Set front passenger window position to 101.",
+      "utterance": "Front passenger window raw position to 101.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00067",
+      "original_utterance": "Could you put the passenger-side target temperature at 28.5 degrees Celsius?",
+      "utterance": "Could you set the front passenger's target temperature to 28.5 degrees Celsius?",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "neg-20261201-en-00080",
+      "original_utterance": "It's getting warm inside; set the right rear window position to seventy-three and the front passenger temperature to sixteen degrees Celsius.",
+      "utterance": "It's getting warm inside; set the right rear window's raw position to seventy-three and the front passenger temperature to sixteen degrees Celsius.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00087",
+      "original_utterance": "Could you set the driver's window position to minus one for me?",
+      "utterance": "Could you put the driver's window at a raw position of negative one?",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00091",
+      "original_utterance": "Set front passenger window position to seven.",
+      "utterance": "Front passenger window, raw position seven.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00092",
+      "original_utterance": "Left rear window position to minus one.",
+      "utterance": "Left rear window raw position to negative one.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00096",
+      "original_utterance": "I could use some air on the front passenger side; set that window position to forty-eight.",
+      "utterance": "I could use some air on the front passenger side; set that window's raw position to forty-eight.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00097",
+      "original_utterance": "I'd like the left rear window opened farther; set its position to one hundred and one.",
+      "utterance": "I'd like more fresh air; set the left rear window's raw position to one hundred and one.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00106",
+      "original_utterance": "Could you set the driver's window position to ninety-four?",
+      "utterance": "Can you set the driver's window to a raw position of ninety-four?",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00107",
+      "original_utterance": "Would you set the left rear window position to 101?",
+      "utterance": "Would you put the left rear window at raw position 101, please?",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00121",
+      "original_utterance": "Set the driver's window position to sixty-one.",
+      "utterance": "Set the raw position of the driver's window to sixty-one.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00130",
+      "original_utterance": "Could you set the front passenger climate fan to level one and that passenger's window position to seven?",
+      "utterance": "Could you set the front passenger climate fan to level one and that passenger's window raw position to seven?",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00133",
+      "original_utterance": "Footwell light actually lit?",
+      "utterance": "Footwell light switch mode?",
+      "reason_code": "scenario_intent_mismatch"
+    },
+    {
+      "request_id": "neg-20261201-en-00137",
+      "original_utterance": "The right rear window is letting in a draft; set its position value to minus one.",
+      "utterance": "There's a draft from the right rear window; set its raw position to negative one.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "neg-20261201-en-00138",
+      "original_utterance": "The information in front of me isn't how I want it; change the driver's HUD enable setting.",
+      "utterance": "The display in front of me isn't how I want it; change the driver's head-up display on/off setting.",
+      "reason_code": "naturalness"
+    },
+    {
+      "request_id": "neg-20261201-en-00167",
+      "original_utterance": "Could you put the front passenger fan at speed level zero?",
+      "utterance": "Could you set the front passenger's fan speed to the numeric level zero?",
+      "reason_code": "alternative_intent_risk"
+    },
+    {
+      "request_id": "neg-20261201-en-00172",
+      "original_utterance": "Left rear seat heating, minus one level.",
+      "utterance": "Set left rear seat heating to level negative one.",
+      "reason_code": "relative_vs_absolute"
+    },
+    {
+      "request_id": "neg-20261201-en-00175",
+      "original_utterance": "Steering wheel heater level, and driver seat ventilation to three.",
+      "utterance": "Read the steering wheel heating level and set driver seat ventilation to three.",
+      "reason_code": "read_write_precision"
+    },
+    {
+      "request_id": "neg-20261201-en-00182",
+      "original_utterance": "Set the front passenger climate fan to level zero.",
+      "utterance": "Set the front passenger climate fan's speed level to the number zero.",
+      "reason_code": "alternative_intent_risk"
+    }
+  ]
+}
