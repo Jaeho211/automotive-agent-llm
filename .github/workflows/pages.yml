@@ -25,27 +25,7 @@ jobs:
       - name: Verify public artifact
         run: |
           node --check web/app.js
-          node --input-type=module <<'JS'
-          import assert from 'node:assert/strict';
-          import {readFileSync,readdirSync} from 'node:fs';
-          assert.deepEqual(readdirSync('web/dist'), ['index.html']);
-          const html=readFileSync('web/dist/index.html','utf8');
-          const match=html.match(/<script type="application\/json" id="research-data">([\s\S]*?)<\/script>/);
-          assert.ok(match,'embedded dataset missing');
-          const data=JSON.parse(match[1]);
-          assert.ok(data.tools.length && data.api.length);
-          assert.deepEqual(Object.keys(data.pilot).sort(),['coverage','families']);
-          for(const track of Object.values(data.tracks)){
-            assert.deepEqual(Object.keys(track.pilot).sort(),['by_category','by_language','by_split','cases','negative','positive']);
-            for(const name of ['by_category','by_language','by_split']){
-              assert.ok(Object.values(track.pilot[name]).every(Number.isInteger));
-            }
-          }
-          assert.deepEqual(data.training.samples,[]);
-          assert.equal(data.training.status,'not_generated');
-          assert.ok(!html.includes('/*__DATA__*/'));
-          console.log('Public artifact checks passed.');
-          JS
+          node web/verify-public.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web/dist
