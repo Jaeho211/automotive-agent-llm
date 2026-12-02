@@ -58,3 +58,6 @@ Use scripts/run_phase1_experiment.py prepare for candidate export, English basel
 
 ## Resume and sweep
 Only resume stopped interrupted local training from a complete hash-verified Trainer receipt, with identical approved data, YAML, source, environment and base checkpoint. Never load untrusted optimizer/RNG pickle state. Use a fresh output directory; preserve old artifacts. Explicit sweep configurations are bounded, allocated-GPU-only, fail after a failed wave, and rank English dev only. No automatic test or model acceptance. GPU resume continuity and Trackio concurrent operation remain unverified.
+
+## IFEval diagnostic
+Use scripts/run_phase1_ifeval.py for full 541-case English IFEval before/after SFT, non-thinking BF16 and 16K with 2048 output budget. This is a separate regression diagnostic, not a checkpoint selection objective. Run smoke and verify dependency versions on H200; do not claim measured results before execution. Never expose IFEval samples in training/teacher prompts or tune on the benchmark. Report strict and loose metrics plus strict mean, with paired fingerprints and local Trackio only.

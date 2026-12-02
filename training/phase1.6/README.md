@@ -86,7 +86,7 @@ The run checks hashes, source commit, environment fingerprint and approval, trai
 
 Two allocated H200 devices can run separate experiments concurrently in separate shells, each with its own YAML, GPU token and output directory, sharing the same approved preparation. If a scheduler sets CUDA_VISIBLE_DEVICES, specify only an allocated token or omit --gpu if one device is visible. Never override the scheduler's allocation. No distributed training is implemented; a bounded explicit sweep is available below. Trackio uses its local store; concurrent multi-process behavior and CUDA runtime remain to be tested. Keep all run artifacts outside the public repository. The preparation and run must use the same source commit and identical pip freeze output.
 
-GPU integration is pending. IFEval and private final holdout evaluation remain separate work.
+GPU integration is pending. IFEval diagnostic source is available below; private final holdout evaluation remains separate work.
 
 ## Resume and bounded sweep
 
@@ -110,3 +110,26 @@ python scripts/sweep_phase1.py run --sweep training/phase1.6/configs/sweep_lr.ya
 ```
 
 Use only scheduler-allocated GPUs. The example is three learning rates with fixed epochs/seed, not an optimized search. Each wave launches at most one independent child per explicit GPU. If a child fails, finish the current wave and do not start another. Each experiment has separate YAML, logs and artifacts; sweep.json ranks best checkpoints on identical English dev, without automatic test evaluation. GPU allocation is scoped to this sweep, not a system-wide lock across independently launched sweeps. Trackio concurrent local writes still need runtime verification. All sweep/resume artifacts stay private.
+
+## IFEval regression (separate from automotive checkpoint ranking)
+
+Use the upstream EleutherAI [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) English ifeval task. Reference is the full 541 cases, zero-shot, non-thinking official chat template, BF16, greedy, batch 1, context 16384 and 2048 generated tokens (explicit project setting; do not assume comparability to leaderboards or earlier runs with other settings). HFLM receives the same explicitly loaded conditional-generation architecture as the automotive runner. No automotive system prompt, tool schemas, or reasoning stripping. Preflight each actual generation request to prohibit silent input truncation. Full runs require exactly 541 unique documents and requests. Record prompt/sample fingerprints, task source hashes, environment and model provenance. Report four standard metrics and the mean of the two strict metrics. This mean is a project diagnostic, not an additional official IFEval metric.
+
+Install the updated requirements before preparing an automotive experiment; the dependency versions must be frozen after runtime smoke. Ensure NLTK resources needed by the upstream task are available locally.
+
+```sh
+CUDA_VISIBLE_DEVICES=0 python scripts/run_phase1_ifeval.py run --smoke \
+  --out ~/automotive-runs/ifeval-smoke-v1
+CUDA_VISIBLE_DEVICES=0 python scripts/run_phase1_ifeval.py run \
+  --out ~/automotive-runs/ifeval-base-v1
+# After automotive dev ranking is frozen, evaluate the selected checkpoint:
+CUDA_VISIBLE_DEVICES=0 python scripts/run_phase1_ifeval.py run \
+  --training-run ~/automotive-runs/pilot-v1/training --checkpoint final \
+  --out ~/automotive-runs/ifeval-sft-v1
+python scripts/run_phase1_ifeval.py compare \
+  --baseline ~/automotive-runs/ifeval-base-v1 \
+  --candidate ~/automotive-runs/ifeval-sft-v1 \
+  --out ~/automotive-runs/ifeval-comparison-v1.json --trackio
+```
+
+Replace final with the actual locked dev-selected checkpoint name. Do not tune on IFEval examples or select epochs using this diagnostic. No hard regression threshold has been approved; report percentage-point changes and review before deciding if general data mixing is necessary. Smoke uses 8 cases, cannot be compared with full results. No actual lm-eval/Transformers GPU integration or full evaluation has run; verify HFLM constructor, chat rendering, NLTK resources and metric/result format on H200. CPU tests cover metric extraction, coverage fingerprint and pair rejection only. No data or logs uploaded externally.

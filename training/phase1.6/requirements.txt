@@ -7,3 +7,4 @@ trackio
 PyYAML
 huggingface_hub
 safetensors
+lm_eval[hf,ifeval]
