@@ -1,0 +1,36 @@
+import {mkdirSync,writeFileSync,realpathSync} from "node:fs";
+import {resolve,relative,isAbsolute,dirname,basename,sep} from "node:path";
+import {fileURLToPath} from "node:url";
+import {createHash} from "node:crypto";
+import {execFileSync} from "node:child_process";
+import {englishPilotCandidate} from "./validate_phase1_training.mjs";
+import {SYSTEM_PROMPT} from "./phase1_prompt.mjs";
+const root=resolve(dirname(fileURLToPath(import.meta.url)),"..");
+const sha=s=>createHash("sha256").update(s).digest("hex");
+const check=(x,m)=>{if(!x)throw Error(m)};
+const [mode,out]=process.argv.slice(2);
+check(mode==="self-test"||mode==="export"&&out,"Usage: self-test | export NEW_OUTSIDE_REPO_DIR");
+const rows=englishPilotCandidate();
+const ids=new Set();
+const wire=rows.map(r=>{
+ check(!ids.has(r.id)&&r.language==="en"&&r.status==="structural_pass_only","invalid candidate");
+ ids.add(r.id);
+ const names=r.tools.map(t=>t.function.name);
+ check(new Set(names).size===names.length&&r.tool_calls.every(c=>names.includes(c.name)),"invalid call membership");
+ return {id:r.id,messages:[{role:"system",content:SYSTEM_PROMPT},{role:"user",content:r.utterance}],tools:r.tools,target:{tool_calls:r.tool_calls}};
+});
+const counts={rows:wire.length,positive:wire.filter(r=>r.target.tool_calls.length===1).length,negative:wire.filter(r=>r.target.tool_calls.length===0).length};
+check(counts.rows===1035&&counts.positive===828&&counts.negative===207,"wrong allocation");
+if(mode==="self-test"){console.log(JSON.stringify({status:"structural_candidate_only",...counts}));process.exit(0)}
+const dest=resolve(realpathSync(dirname(resolve(out))),basename(resolve(out)));
+const rel=relative(realpathSync(root),dest);
+check(rel===".."||rel.startsWith(".."+sep)||isAbsolute(rel),"output must be outside repository");
+const git=(...a)=>execFileSync("git",a,{cwd:root,encoding:"utf8"}).trim();
+check(!git("status","--porcelain","--untracked-files=no"),"tracked changes; commit first");
+mkdirSync(dest);
+const data=wire.map(r=>JSON.stringify(r)).join("\n")+"\n";
+const audit=rows.map(({tools,...r})=>JSON.stringify(r)).join("\n")+"\n";
+writeFileSync(resolve(dest,"candidate.jsonl"),data,{flag:"wx"});
+writeFileSync(resolve(dest,"audit.jsonl"),audit,{flag:"wx"});
+writeFileSync(resolve(dest,"manifest.json"),JSON.stringify({version:1,status:"structural_candidate_only",language:"en",tier:"pilot",...counts,repo_commit:git("rev-parse","HEAD"),files_sha256:{"candidate.jsonl":sha(data),"audit.jsonl":sha(audit)},final_accepted:0,semantic_review:"independent_required",holdout_leakage:"not_run"},null,2)+"\n",{flag:"wx"});
+console.log(JSON.stringify(counts));

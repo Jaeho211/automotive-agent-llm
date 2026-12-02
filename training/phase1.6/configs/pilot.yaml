@@ -1,0 +1,35 @@
+experiment:
+  name: phase1-pilot-full-sft-v1
+  seed: 42
+model:
+  name: Qwen/Qwen3.5-0.8B
+  revision: e2ef7817335642e36630277239ea21d48f4e9fb4
+  enable_thinking: false
+  freeze_vision: true
+training:
+  method: full_text_path
+  precision: bf16
+  max_length: 16384
+  learning_rate: 0.00002
+  epochs: 3
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 16
+  optimizer: adamw_torch
+  lr_scheduler: cosine
+  warmup_ratio: 0.05
+  packing: false
+  loss: explicit_assistant_and_eos
+dataset:
+  language: en
+  tier: pilot
+  positive: 828
+  negative: 207
+tracking:
+  backend: trackio
+  project: automotive-agent-llm
+  external_sync: false
+evaluation:
+  track: expanded
+  selection_split: dev
+  language: en
+  max_new_tokens: 256

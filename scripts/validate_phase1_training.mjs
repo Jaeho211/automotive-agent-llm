@@ -287,6 +287,33 @@ function applyEnglishNegativeRevisions(inputs,negative){
  return revised;
 }
 
+
+ // Read-only candidate export; never upgrades structural validation to acceptance.
+export function englishPilotCandidate(){
+ const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
+ check(stable(policy.language_weights)===stable({en:1}),"English-only policy required");
+ const plan=makePlan(split,profiles,policy,"pilot"),bank=makePlan(split,profiles,policy,"main"),negative=buildNegatives(plan,bank,policy);
+ const historic=plan.legacy??plan,oldNeg=negative.legacy??negative;
+ verifyFrozenRequests(historic,oldNeg);
+ const inputs=knownInputs(),raw=validateResponses(historic,oldNeg,inputs);
+ verifyEnglishRequests(plan,negative,raw,policy);
+ const overlay=applyEnglishNegativeRevisions(inputs,negative);
+ check(overlay,"revision candidate missing");
+ const revised=validateResponses(historic,oldNeg,overlay);
+ check(revised.joined.length===raw.joined.length&&revised.joined.every((x,i)=>stable({...x,utterance:raw.joined[i].utterance})===stable(raw.joined[i])),"revision changed metadata");
+ const rows=revised.joined.filter(r=>r.language==="en").sort((a,b)=>a.id.localeCompare(b.id));
+ const slots=new Map([...plan.rows,...negative.rows].map(r=>[r.request_id,r]));
+ check(rows.length===1035&&slots.size===1035&&rows.filter(r=>r.category==="positive").length===828,"incomplete English pilot");
+ return rows.map(r=>{
+  const slot=slots.get(r.id);check(slot&&slot.profile===r.profile&&stable(slot.tool_calls)===stable(r.tool_calls),"slot mismatch "+r.id);
+  const available=plan.ctx.byProfile[r.profile];
+  const names=[...available.keys()].sort();
+  check(stable(names)===stable(slot.candidate_names),"candidate exposure/order mismatch "+r.id);
+  const tools=names.map(name=>({type:"function",function:available.get(name)}));
+  return {...r,tools};
+ });
+}
+
 function main(){
  const [cmd,tier="pilot",out]=process.argv.slice(2);
  const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");

@@ -1,3 +1,4 @@
+import {SYSTEM_PROMPT} from "./phase1_prompt.mjs";
 import {readFileSync,writeFileSync} from "node:fs";
 import {load,candidateTools,score} from "./phase1_benchmark.mjs";
 export function aggregate(cases,responses,split,profiles,track,phase,candidateTools,score,language="all"){
@@ -17,7 +18,7 @@ export function aggregate(cases,responses,split,profiles,track,phase,candidateTo
 }
 export function promptRows(cases,split,profiles,track,phase,candidateTools,language="all"){
  if(!["all","en","ko"].includes(language))throw Error("bad evaluation language");
- const system="You are an automotive single-turn request classifier. Use only the provided tool schemas. Return exactly one JSON object with key tool_calls, an array containing zero or one item. Each item has exactly name and arguments. If the request cannot be represented as exactly one available valid call, return {\"tool_calls\":[]}. Do not invent missing information, execute actions, or report success. Preserve explicitly stated place text and ordered waypoints. Do not substitute an approximate value or a different function for an unsupported request.";
+ const system=SYSTEM_PROMPT;
  return cases.filter(c=>c.split===phase&&c.tracks.includes(track)&&(language==="all"||c.language===language)).map(c=>({id:c.id,messages:[{role:"system",content:system},{role:"user",content:c.utterance}],tools:candidateTools(split,profiles,c,track)}));
 }
 const {split,profiles}=load();const cases=readFileSync("benchmarks/phase1.3/pilot-cases.jsonl","utf8").trim().split("\n").map(JSON.parse);
