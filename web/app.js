@@ -36,18 +36,7 @@ function overview(){
   goal.append(el("small","","LLM은 고수준 요청만 생성합니다. 실제 차량 제어와 안전 판단은 별도 시스템의 책임이며 현재 연구는 시뮬레이션 전용입니다."));
   root.append(goal);
 
-  const selection=panel("02. Tool 선정 방법");
-  selection.append(el("p","","임의로 Tool을 정의하지 않고, 공개 표준·소스 코드에서 검증 가능한 API를 선별한 뒤 기본적으로 API operation과 Tool을 1:1로 매핑합니다."));
-  selection.append(add(el("div","steps"),
-    add(el("div","step"),el("div","step-no","1"),add(el("div"),el("h3","","AAOS 원본 API 조사"),el("p","muted",fmt(s.inventory)+"개 Property 전수 검토 · ID 일치, 접근 권한, Read/Write, deprecated 및 source conflict 여부 확인."))),
-    add(el("div","step"),el("div","step-no","2"),add(el("div"),el("h3","",fmt(s.dispositions.selected)+"개 Property → "+fmt(s.operations)+"개 Tool"),el("p","","Property는 차량 속성, Tool은 LLM이 호출하는 조회(Get) 또는 제어(Set) 함수입니다."),el("p","muted",fmt(s.operationCounts.read-s.operationCounts.write)+"개 조회 전용 × 1 + "+fmt(s.operationCounts.write)+"개 조회·제어 겸용 × 2 = "+fmt(s.operations)+"개 Tool (Read "+fmt(s.operationCounts.read)+"개 + Write "+fmt(s.operationCounts.write)+"개)."),el("p","muted","예: HVAC_TEMPERATURE_SET → get_hvac_temperature_set (설정 온도 조회) / set_hvac_temperature_set (온도 설정). 같은 Property라도 사용자 의도와 인자가 다르므로 분리합니다."),el("small","","API Operation 단위 1:1 매핑이며, 조회 전용은 이번 연구의 선정 범위 기준입니다. 안전·상태 의존 기능과 근거 부족 API는 제외 또는 보류."))),
-    add(el("div","step"),el("div","step-no","3"),add(el("div"),el("h3","","자율주행 및 주행 미션 확장"),el("p","muted","Apollo·Autoware 검토 기반: 자율주행 "+adCount+"개 + 주행 미션 "+missionCount+"개 추가. 원본 API와 별도로 연구용 Derived 요청을 구분.")))));
-  selection.append(add(el("div","cards"),card("최종 Tool Registry",t.total,"차량 기능 + 주행 요청"),card("Source-backed",data.tracks.source_only.total,"API 근거 기반"),card("Derived",t.total-data.tracks.source_only.total,"연구용 고수준 요청")));
-  selection.append(el("p","muted","차량별 Capability Profile로 지원 기능·인자 범위를 제한합니다. Audio·통신 등은 초기 Registry 범위 밖입니다."));
-  selection.append(add(el("div","toolbar"),btn("API 선정 근거 보기 →",()=>navigate("api")),btn("Tool 목록 보기 →",()=>navigate("tools"))));
-  root.append(selection);
-
-  const current=panel("03. 현재 연구 진행 현황");
+  const current=panel("02. 현재 연구 진행 현황");
   current.append(el("h3","","Phase 1.5 · 학습 데이터 구축 중"));
   current.append(add(el("div","cards"),card("Raw pilot 발화",fmt(raw)+" / "+fmt(pilot.total),pct+"% 생성"),card("Seen Tool 커버리지",g.positive_tool_coverage.covered+" / "+g.positive_tool_coverage.total,"Positive 발화 기준"),card("최종 승인 SFT",g.final_accepted,"독립 검수 전")));
   const meter=el("progress");meter.max=pilot.total;meter.value=raw;meter.setAttribute("aria-label","Raw pilot utterance generation progress");meter.style.width="100%";meter.style.accentColor="var(--accent)";current.append(meter,el("p","muted","Positive "+fmt(g.raw_positive_slots)+"개 · No-call "+fmt(g.raw_negative_slots)+"개. 구조 검증과 최종 의미 검수는 별개이며 독립 검수·평가 데이터 누출 검사는 아직 완료되지 않았습니다."));
@@ -62,6 +51,12 @@ function overview(){
   current.append(el("p","muted","다음: Pilot 생성 완료 → 독립 의미·누출 검수 → 학습 데이터 확정. 학습 전 Baseline 측정 후 SFT와 Seen/Unseen 성능을 비교합니다."));
   current.append(add(el("div","toolbar"),btn("데이터 구축 상세 →",()=>navigate("pipeline")),btn("평가 계획 보기 →",()=>navigate("evaluation"))));
   root.append(current);
+
+  const selection=panel("03. 실험 대상 Tool");
+  selection.append(el("p","",fmt(t.total)+"개 Tool: AAOS 기반 "+fmt(s.operations)+"개 차량 기능(Read "+fmt(s.operationCounts.read)+" / Write "+fmt(s.operationCounts.write)+"), 자율주행 "+adCount+"개, 주행 미션 "+missionCount+"개."));
+  selection.append(el("p","muted","AAOS·Apollo·Autoware의 API 근거를 검토하여 Operation 단위로 선정했습니다. Source-backed "+fmt(data.tracks.source_only.total)+"개와 연구용 Derived "+fmt(t.total-data.tracks.source_only.total)+"개를 구분합니다."));
+  selection.append(add(el("div","toolbar"),btn("API 선정 상세 →",()=>navigate("api")),btn("Tool 목록 →",()=>navigate("tools"))));
+  root.append(selection);
 }
 function api(){title("SOURCE / API CATALOG","API Catalog","AAOS 원본 카탈로그의 Phase 1.1 선별 결과와 Tool 연결을 탐색합니다. AD 확장 출처는 Tool Registry에서 확인합니다.");
 const s=data.apiSummary;root.append(add(el("div","cards"),card("Properties",s.inventory,"원본 리뷰 범위"),card("선정 Property",s.dispositions.selected,"차량 속성 종류"),card("Tool Operation",s.operations,"Read "+s.operationCounts.read+" + Write "+s.operationCounts.write)));root.append(el("p","muted",fmt(s.operationCounts.read-s.operationCounts.write)+"개 조회 전용 Property × 1 + "+fmt(s.operationCounts.write)+"개 조회·제어 겸용 Property × 2 = "+fmt(s.operations)+"개 Tool. 이번 연구의 선정 operation 기준입니다."));
