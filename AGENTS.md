@@ -82,3 +82,6 @@ Use training/phase1.6/Dockerfile and scripts/slurm/build-training-image.sh on an
 
 ## Model cache prefetch
 Reuse the exact baseline MODEL/REVISION. Download only via approved connected environment, preserve standard HF cache and local hash receipt, verify before sbatch and inside offline GPU jobs. Never substitute a floating model or automatically chain training after preparation. IFEval resources remain separate. See scripts/prefetch_phase1_model.py and scripts/slurm/submit-h200.sh.
+
+## Private dashboard
+Use scripts/slurm/start-dashboard.sh and docs/h200-trackio-dashboard.md, same shared Trackio directory and validated package version. CPU-only approved host, loopback by default, explicit remote bind approval, no public share/sync/MCP or external logging. Verify actual VAST locking/live refresh before concurrent experiments. Do not publish private dashboard URLs or logs.

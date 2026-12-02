@@ -58,3 +58,6 @@ jobs:
       - run: python3 scripts/prefetch_phase1_model.py self-test
       - run: bash -n scripts/slurm/submit-h200.sh
       - run: bash scripts/slurm/submit-h200.sh --help
+      - run: python3 scripts/show_phase1_dashboard.py --self-test
+      - run: bash -n scripts/slurm/start-dashboard.sh
+      - run: bash scripts/slurm/start-dashboard.sh --help

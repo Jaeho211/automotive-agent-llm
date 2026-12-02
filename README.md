@@ -1,6 +1,6 @@
 # Automotive Agent LLM
 
-**Current entrypoint (Phase 1 English pilot):** [H200 handover](docs/h200-handover.md) · [Docker / Enroot build](docs/h200-training-image.md) · [OMP goal](docs/h200-omp-goal.md) · [training protocol](training/phase1.6/README.md). Combined 1,035-row provisional candidate completed; independent approval and H200 validation pending. Historical sections below retain earlier research decisions.
+**Current entrypoint (Phase 1 English pilot):** [H200 handover](docs/h200-handover.md) · [Docker / Enroot build](docs/h200-training-image.md) · [Trackio monitoring](docs/h200-trackio-dashboard.md) · [OMP goal](docs/h200-omp-goal.md) · [training protocol](training/phase1.6/README.md). Combined 1,035-row provisional candidate completed; independent approval and H200 validation pending. Historical sections below retain earlier research decisions.
 
 Research on single-turn tool calling for a non-thinking, sub-1B automotive voice agent. See [AGENTS.md](AGENTS.md) for scope and engineering rules.
 

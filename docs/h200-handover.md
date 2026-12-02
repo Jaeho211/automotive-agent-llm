@@ -96,3 +96,7 @@ Report all four official metrics and strict mean delta; no threshold was approve
 ## E. Report / stop
 
 Return source SHA, CI run, host GPU/driver/torch/environment identifiers, token preflight lengths/coverage, baseline scores and denominators, independent review evidence counts and unresolved IDs, holdout audit status (no private content), smoke result, pilot metrics if authorized, selected checkpoint provenance, IFEval deltas, resource/time statistics actually measured, limitations and next decision. Preserve private artifacts. Public commits may contain code, synthetic tests and sanitized aggregate reports only after verifying publication policy. If stopped, identify exact gate, logs and minimal next action. Never label an unrun test PASS.
+
+## F. Live training dashboard
+
+See [Trackio dashboard guide](h200-trackio-dashboard.md). Start scripts/slurm/start-dashboard.sh on an approved CPU host; reuse the training image with --enroot if necessary. Verify live synthetic smoke metrics through an SSH tunnel before starting the approved pilot.

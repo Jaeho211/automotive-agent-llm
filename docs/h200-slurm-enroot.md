@@ -70,3 +70,7 @@ For LR sweep on SLURM prefer three independent one-GPU jobs with separate YAML a
 Monitor via squeue and sacct (if accounting enabled), inspect private stdout and experiment.json. A completed scheduler job is not proof of valid training: inspect stage manifests and gate status. Keep output, image hashes, package freeze, GPU logs and approval evidence privately. No actual sbatch submission, site-specific direct Enroot runtime validation or container execution has been performed by the cloud assistant.
 
 References: [Enroot](https://github.com/NVIDIA/enroot), [start command](https://github.com/NVIDIA/enroot/blob/main/doc/cmd/start.md).
+
+## Monitor training
+
+Use [private Trackio dashboard](h200-trackio-dashboard.md) and scripts/slurm/start-dashboard.sh on an approved CPU host sharing HOST_RUNS. Default loopback + SSH tunnel; direct LAN bind requires explicit approval. Trackio launch and VAST concurrent access remain runtime checks.

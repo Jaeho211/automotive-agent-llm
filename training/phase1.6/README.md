@@ -171,3 +171,7 @@ The [Docker → Enroot guide](../../docs/h200-training-image.md) covers training
 ## Automatic model staging
 
 Use `scripts/prefetch_phase1_model.py fetch --hf-home PATH` or `scripts/slurm/submit-h200.sh` to prefetch the pinned base before GPU allocation. The image builder supports optional HOST_HF_HOME for CPU prefetch with the built Docker image. GPU jobs verify a receipt and stay offline. IFEval/NLTK staging remains separate. See SLURM guide.
+
+## Live Trackio dashboard
+
+See [Trackio SSH / LAN guide](../../docs/h200-trackio-dashboard.md). Use scripts/slurm/start-dashboard.sh --local or --enroot on an approved CPU host. Loopback + SSH tunnel by default; approved non-loopback bind requires --allow-remote. Actual dashboard and VAST concurrent access still need validation.
