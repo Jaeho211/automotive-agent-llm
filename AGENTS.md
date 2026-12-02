@@ -67,3 +67,6 @@ Use scripts/audit_phase1_pilot.py for full candidate lexical screening, opaque r
 
 ## Combined pilot revision candidate
 Apply the exact 13 positive and 29 negative provisional wording overlays through the existing structural validator and candidate exporter. Never edit raw archives or fixed labels; revalidate all 1,899 raw/overlay records and English coverage. Full same-assistant review is not independent semantic approval. Do not scale or start pilot SFT without the existing approval and baseline gates.
+
+## H200 handover
+Start with docs/h200-handover.md and docs/h200-omp-goal.md. Prepare must pass actual pinned Qwen token preflight for all 1,035 rows before baseline/smoke and approval gate; no truncation or fabricated evidence. No GPU or independent-review claim before actual execution. Do not override scheduler allocation or company network/storage policies.

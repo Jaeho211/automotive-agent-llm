@@ -66,7 +66,7 @@ Repeat --candidate for epoch checkpoints. Reports contain percentage-point delta
 
 ## Experiment orchestration
 
-The single-GPU runner separates preparation from actual pilot training. Preparation exports candidate data, evaluates the official English BF16 baseline, and runs one synthetic TRL training step. It emits a deliberately **pending** approval template and stops. An independent reviewer must resolve all semantic checks, private holdout leakage checks and baseline review before training. Never bulk-change pending dispositions merely to satisfy a script.
+The single-GPU runner separates preparation from actual pilot training. Preparation exports candidate data, runs CPU real-tokenizer preflight for all 1,035 rows, evaluates the official English BF16 baseline, and runs one synthetic TRL training step. It emits a deliberately **pending** approval template and stops. An independent reviewer must resolve all semantic checks, private holdout leakage checks and baseline review before training. Never bulk-change pending dispositions merely to satisfy a script.
 
 ```sh
 python scripts/run_phase1_experiment.py self-test
@@ -153,3 +153,7 @@ python scripts/audit_phase1_pilot.py reconcile \
 ```
 
 See training/phase1.5/quality/independent-review.md. The randomized review inputs exclude IDs encoding labels, expected calls, metadata and evaluation cases. Keep the private key separate. Reconciliation reports agreement, disagreement, uncertainty and missing rows but never accepts the dataset. The four positive review ledgers cover all 828 positives, and the negative ledger covers all 207 no-calls. The exporter applies 13 positive and 29 negative provisional revisions, with original utterances preserved in the raw archive. Independent reverse inference, semantic duplicate adjudication and private holdout audit are pending. Do not create an approval until those checks and baseline review are actually complete.
+
+## Handover entrypoint
+
+See [H200 handover](../../docs/h200-handover.md) and [OMP goal](../../docs/h200-omp-goal.md). Actual pinned-tokenizer preflight is integrated into preparation; CPU self-test uses synthetic tokenizer only. Actual tokenizer, CUDA and independent review remain unexecuted.

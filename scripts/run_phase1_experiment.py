@@ -144,6 +144,12 @@ def prepare(args,env):
         baseline=j.out/"baseline"
         smoke=j.out/"training-smoke"
         j.step("candidate",["node",str(ROOT/"scripts/export_phase1_sft_candidate.mjs"),"export",str(candidate)])
+        preflight=j.out/"token-preflight"
+        j.step("token-preflight",command("preflight_phase1_tokens.py","run","--candidate",candidate,"--out",preflight))
+        token_report=read(preflight/"manifest.json")
+        require(token_report["status"]=="completed" and token_report["passed"]==1035 and
+                token_report["failed"]==0 and token_report["candidate_manifest_sha256"]==sha256(candidate/"manifest.json"),
+                "candidate token preflight incomplete")
         j.step("baseline",command("run_phase1_qwen35.py","dev","--track","expanded","--language","en",
                                   "--device","cuda:0","--out",baseline))
         b=read_run(baseline)
@@ -151,12 +157,13 @@ def prepare(args,env):
         j.step("training-smoke",command("train_phase1_qwen35.py","smoke","--config",j.config,"--out",smoke))
         sm=read(smoke/"manifest.json")
         require(sm["status"]=="completed" and sm["mode"]=="smoke","synthetic smoke incomplete")
-        require(sha256(baseline/"pip-freeze.txt")==sha256(smoke/"pip-freeze.txt"),
+        require(sha256(baseline/"pip-freeze.txt")==sha256(smoke/"pip-freeze.txt")==sha256(preflight/"pip-freeze.txt"),
                 "baseline and smoke environment mismatch")
         write_json(j.out/"approval-template.json",review_template(candidate,baseline))
         j.finish("awaiting_independent_approval",candidate_manifest_sha256=sha256(candidate/"manifest.json"),
                  baseline_manifest_sha256=sha256(baseline/"manifest.json"),
                  smoke_manifest_sha256=sha256(smoke/"manifest.json"),
+                 token_preflight_manifest_sha256=sha256(preflight/"manifest.json"),
                  environment_sha256=sha256(smoke/"pip-freeze.txt"))
     except BaseException as exc:
         j.finish("failed",error=repr(exc))
@@ -174,7 +181,13 @@ def prepared_inputs(path,approval):
     for key,directory in (("candidate",candidate),("baseline",baseline),("smoke",smoke)):
         require(sha256(directory/"manifest.json")==state[key+"_manifest_sha256"],
                 key+" manifest changed")
-    for directory in (baseline,smoke):
+    preflight=p/"token-preflight"
+    require(sha256(preflight/"manifest.json")==state["token_preflight_manifest_sha256"],"token preflight manifest changed")
+    token_report=read(preflight/"manifest.json")
+    require(token_report["status"]=="completed" and token_report["passed"]==1035 and
+            token_report["failed"]==0 and token_report["candidate_manifest_sha256"]==state["candidate_manifest_sha256"],
+            "candidate token preflight missing")
+    for directory in (baseline,smoke,preflight):
         require(sha256(directory/"pip-freeze.txt")==state["environment_sha256"],
                 "prepared environment record changed")
     current=subprocess.check_output([sys.executable,"-m","pip","freeze"])
