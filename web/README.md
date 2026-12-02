@@ -50,3 +50,7 @@ The Data Pipeline also shows Phase 1.5.2 positive planner aggregate verification
 Phase 1.5.3 uses direct research assistant generation rather than a separate manual teacher chat. Data Pipeline displays aggregate raw slot progress and provisional review counts only. No raw utterances, packets or gold labels from the generated batches are embedded. No final accepted SFT samples yet.
 
 Data Pipeline now shows the negative plan allocation and raw structural validation counts from the aggregate verification summary; no negative utterances or final accepted examples are embedded.
+
+## H200 handover dashboard update
+
+Overview now presents the completed provisional English pilot and H200 handover status. Review counts are derived from all four positive and one negative ledgers, cross-checked against the combined revision validator. Only counts and reason categories are embedded; never IDs, review text, raw utterances or labels. Dataset Explorer accepts the local exporter audit.jsonl, not candidate.jsonl; preview remains unvalidated and in browser memory. Evaluation lists paired automotive dev and IFEval metrics with no invented scores. The H200 tab links the handover, OMP prompt and independent review procedure, separating implemented code from unexecuted GPU and approval gates. CI builds the static page; real browser interaction is still unverified here.

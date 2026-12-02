@@ -51,8 +51,23 @@ export function makeData(read, validated) {
   const planner=Object.fromEntries(tiers.map(t=>{const a=plans[t.id];assert(a.positive.positive===t.positive&&a.negative.negative===t.no_call,"English plan mismatch");return [t.id,{positive:a.positive.positive,unique_label_families:a.positive.unique_label_families,by_style:a.positive.by_style}];}));
   const generation={raw_positive_slots:active.positive,raw_negative_slots:active.negative,positive_tool_coverage:active.positive_tool_coverage,latest_batch_provisional_pass:progress.latest_batch_provisional_pass,latest_batch_review_needed:progress.latest_batch_review_needed,stress_slots:progress.stress_slots,stress_provisional_pass:progress.stress_provisional_pass,stress_review_needed:progress.stress_review_needed,final_accepted:0,deferred_ko:active.deferred_ko,archived_total:validated.rows};
   const negativePlan={pilot:{count:plans.pilot.negative.negative,by_category:plans.pilot.negative.by_category,by_language:plans.pilot.negative.by_language},main:{count:plans.main.negative.negative,by_category:plans.main.negative.by_category,by_language:plans.main.negative.by_language},structural_pass:active.rows};
-  const trainingSpec={language:"en",positive_styles:spec.positive_styles,tiers,planner,pilot_teacher_batches:Math.ceil(tiers[0].positive/spec.teacher.batch_size_suggested),generation,negativePlan};
-  const result={version:1,tools:rows,groups:new Set(rows.map(r=>r.group)).size,profiles:Object.keys(profileMap),tracks,api,apiSummary:{inventory:api.length,dispositions,operations:ops.operations.length,operationCounts:count(ops.operations,"operation"),domains:count(ops.operations,"domain")},catalog:{repository:lock.repository,tag:lock.tag,commit:lock.commit},pilot:{families:pilot.semantic_families,coverage:pilot.positive_tool_coverage},training:{status:"not_generated",samples:[],specification:trainingSpec},evaluation:{status:"not_measured"}};
+  // Publish aggregate counts only, not review ledgers, utterances, IDs or labels.
+  const qualityDir="training/phase1.5/quality/";
+  const posReviews=[1,2,3,4].flatMap(v=>read(qualityDir+"english-positive-review-partial-v"+v+".json").rows);
+  const negReviews=read(qualityDir+"english-negative-review-v1.json").rows;
+  const combined=validated.combined_revision_candidate;
+  assert(combined?.status==="structural_pass_only"&&combined.final_accepted===0&&combined.semantic_review==="independent_required"&&combined.holdout_leakage==="not_run","combined revision validation missing");
+  const qualityCounts=(list,expected,changed)=>{
+    assert(list.length===expected&&new Set(list.map(r=>r.request_id)).size===expected&&list.every(r=>r.final_accepted===false),"review scope mismatch");
+    const c=count(list,"disposition");
+    assert(c.retain_provisional+c.rewrite_recommended===expected&&c.rewrite_recommended===changed,"review disposition mismatch");
+    return {reviewed:expected,unchanged:c.retain_provisional,revised:c.rewrite_recommended};
+  };
+  const positive=qualityCounts(posReviews,active.positive,combined.rewritten_positive),negative=qualityCounts(negReviews,active.negative,combined.rewritten_negative);
+  assert(positive.revised+negative.revised===combined.rewritten_total&&combined.archive_rows_checked===validated.rows,"revision total mismatch");
+  const quality={positive,negative,reviewed:positive.reviewed+negative.reviewed,unchanged:positive.unchanged+negative.unchanged,revised:combined.rewritten_total,final_accepted:combined.final_accepted,positive_reasons:count(posReviews.filter(r=>r.disposition==="rewrite_recommended"),"reason_code"),negative_reasons:count(negReviews.filter(r=>r.disposition==="rewrite_recommended"),"reason_code"),status:"provisional_candidate",independent_review:"not_run",holdout_leakage:"not_run"};
+  const trainingSpec={quality,language:"en",positive_styles:spec.positive_styles,tiers,planner,pilot_teacher_batches:Math.ceil(tiers[0].positive/spec.teacher.batch_size_suggested),generation,negativePlan};
+  const result={version:1,tools:rows,groups:new Set(rows.map(r=>r.group)).size,profiles:Object.keys(profileMap),tracks,api,apiSummary:{inventory:api.length,dispositions,operations:ops.operations.length,operationCounts:count(ops.operations,"operation"),domains:count(ops.operations,"domain")},catalog:{repository:lock.repository,tag:lock.tag,commit:lock.commit},pilot:{families:pilot.semantic_families,coverage:pilot.positive_tool_coverage},training:{status:"structural_candidate_only",samples:[],specification:trainingSpec},evaluation:{status:"not_measured"}};
   assert(result.groups===split.summary.groups,"group mismatch");
   return result;
 }
