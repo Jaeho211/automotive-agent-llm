@@ -63,3 +63,27 @@ python scripts/compare_phase1_results.py compare \
 ```
 
 Repeat --candidate for epoch checkpoints. Reports contain percentage-point deltas, exact paired improvements/regressions, seen/dev-unseen positive partitions, categories/domains/tools and provisional dev ranking. Ranking priority: macro positive tool exact match, no-call recall, overall exact match, format validity. No automatic claim of acceptance; review regressions and sparse group counts before locking a checkpoint. Conditional argument accuracy can change denominator. Trackio logging is optional and aggregate-only, not a model registry. Baseline and checkpoint evaluation should use the same GPU and software environment for timing comparisons; this comparator does not claim latency equivalence or compare timing. No public test evaluation or tuning. All run paths remain outside the repository. No CUDA validation yet.
+
+## Experiment orchestration
+
+The single-GPU runner separates preparation from actual pilot training. Preparation exports candidate data, evaluates the official English BF16 baseline, and runs one synthetic TRL training step. It emits a deliberately **pending** approval template and stops. An independent reviewer must resolve all semantic checks, private holdout leakage checks and baseline review before training. Never bulk-change pending dispositions merely to satisfy a script.
+
+```sh
+python scripts/run_phase1_experiment.py self-test
+python scripts/run_phase1_experiment.py prepare --gpu 0 \
+  --config training/phase1.6/configs/pilot.yaml \
+  --out ~/automotive-runs/prepared-v1
+# Review candidate/audit.jsonl, baseline/report.json and the private holdout.
+# Create a separate, independently adjudicated approval.json from the pending template.
+python scripts/run_phase1_experiment.py run --gpu 0 \
+  --config training/phase1.6/configs/pilot.yaml \
+  --prepared ~/automotive-runs/prepared-v1 \
+  --approval ~/automotive-runs/approval.json \
+  --out ~/automotive-runs/pilot-v1
+```
+
+The run checks hashes, source commit, environment fingerprint and approval, trains, evaluates every saved epoch checkpoint and final checkpoint on the same English dev subset, then writes comparison.json and local Trackio metrics. The result is a provisional dev ranking, not approval for deployment or final test. Each stage has a log and an experiment.json journal. An error stops the pipeline and preserves artifacts; use a new output directory for a retry. If training completed but evaluation failed, use the evaluate mode with --training-run (the completed training subdirectory) and --baseline (the prepared baseline subdirectory) and a fresh --out. Trainer-state resume after interrupted training is not implemented.
+
+Two allocated H200 devices can run separate experiments concurrently in separate shells, each with its own YAML, GPU token and output directory, sharing the same approved preparation. If a scheduler sets CUDA_VISIBLE_DEVICES, specify only an allocated token or omit --gpu if one device is visible. Never override the scheduler's allocation. No distributed training or automatic hyperparameter scheduler is implemented. Trackio uses its local store; concurrent multi-process behavior and CUDA runtime remain to be tested. Keep all run artifacts outside the public repository. The preparation and run must use the same source commit and identical pip freeze output.
+
+GPU integration is pending. IFEval, private final holdout evaluation and checkpoint resume remain separate work.

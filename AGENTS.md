@@ -52,3 +52,6 @@ Use TRL + Transformers + PyTorch/Accelerate + HF Datasets, Trackio local-only, Y
 
 ## Phase 1.7 and main-first code workflow (2026-12-02)
 Owner requested main-first implementation for small source changes. Record CPU CI and GPU verification separately; do not block source commits on unavailable GPU. Preserve the candidate/expected-head gate for raw data generation. Use expected-head fast-forward updates, no force push. Local checkpoints are evaluated only against the approved English dev baseline using matching prompts, evaluator hashes and decoding protocol. Provisional dev ordering is not final acceptance. Keep test locked and private artifacts outside the repository.
+
+## Phase 1.7 orchestration
+Use scripts/run_phase1_experiment.py prepare for candidate export, English baseline and synthetic CUDA training smoke. It stops at awaiting_independent_approval; never auto-accept the template. Run only with an independently approved hash-bound manifest and private holdout audit; use the same preparation, source commit and dependency environment. Evaluate all recorded checkpoints on dev and report provisional ranking. Separate GPU runs may reuse approved preparation, but must use distinct output directories and scheduler-allocated GPU tokens. No automatic final-test evaluation, no silent retries. See training/phase1.6/README.md.
