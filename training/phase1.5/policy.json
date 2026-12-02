@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "status": "positive_generation_in_progress",
+  "status": "english_first_pilot_generation_in_progress",
   "track": "expanded",
   "student": "Qwen/Qwen3.5-0.8B",
   "teacher": {
@@ -47,5 +47,32 @@
     }
   ],
   "candidate_policy": "seen_only_profile_available_full_list",
-  "holdout": "new_private_final_evaluation_required"
+  "holdout": "new_private_final_evaluation_required",
+  "execution_scope": {
+    "id": "english_first_v1",
+    "active_language": "en",
+    "deferred_languages": [
+      "ko"
+    ],
+    "cutover_commit": "c8e9262045481bb04b61e05292c131be8ef47847",
+    "cutover_batch_count": 28,
+    "cutover_raw_by_language": {
+      "ko": 864,
+      "en": 864
+    },
+    "pilot_target": {
+      "positive": 828,
+      "negative": 207,
+      "total": 1035
+    },
+    "main_target": {
+      "positive": 3312,
+      "negative": 828,
+      "total": 4140
+    },
+    "sft_language": "en",
+    "evaluation_language": "en",
+    "batch_size_max": 128,
+    "main_scaling": "after_english_pilot_review"
+  }
 }

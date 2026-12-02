@@ -1,6 +1,6 @@
 # Phase 1.5.1 — Label-first SFT dataset specification v1
 
-Status: positive generation in progress. Owner decisions (2026-12-01): Korean/English 50:50, direct/conversational/short/indirect speech, uniform per-tool positive allocation, direct utterance generation by the research assistant (supersedes separate ChatGPT UI teacher). ASR noise is a separate experiment. Student: Qwen/Qwen3.5-0.8B, non-thinking SIP. See [policy.json](policy.json). Raw pilot responses exist; no finalized SFT corpus. Phase 1.4 model inference remains pending; do not start main generation or SFT before baseline review.
+Status: English-first pilot generation in progress. The 2026-12-02 English-first execution section below supersedes the historical bilingual generation schedule; the original bilingual plan is retained. Owner decisions (2026-12-01): Korean/English 50:50, direct/conversational/short/indirect speech, uniform per-tool positive allocation, direct utterance generation by the research assistant (supersedes separate ChatGPT UI teacher). ASR noise is a separate experiment. Student: Qwen/Qwen3.5-0.8B, non-thinking SIP. See [policy.json](policy.json). Raw pilot responses exist; no finalized SFT corpus. Phase 1.4 model inference remains pending; do not start main generation or SFT before baseline review.
 
 ## Allocation
 
@@ -169,3 +169,16 @@ For each batch, read the latest main index, select unused IDs from the frozen pa
 ## Pilot generation increment 13 — 128 frozen slots
 
 Added 102 positive and 26 no-call utterances from unused frozen request records (64 Korean / 64 English). Cumulative 1384 positive + 344 no-call = 1728 raw slots; 342 remain. The previous main CI (#30) verified 1600 raw rows and the 470-record frozen snapshot. In-session precheck matched exact IDs and script language and found no normalized duplicates across the prior corpus and new rows after rewriting one duplicate. The new batch self-review recorded 84 provisional passes and 44 review-needed rows, especially mode/area distinctions, omitted required fields and synthetic invalid values. This is not independent semantic acceptance. Official candidate CI must pass before main promotion; the recorded structural-pass count remains the last confirmed count at commit creation. No holdout leakage check, final SFT acceptance or training is claimed.
+
+## Phase 1.5.7 — English-first execution
+
+Owner decision (2026-12-02): preserve existing Korean data, suspend new Korean generation, and complete English-only training and evaluation first. Korean support becomes a separate follow-up feature/experiment. Keep the immutable bilingual planner and frozen requests unchanged; `policy.json.execution_scope` defines the active execution subset. Do not reinterpret the legacy 50:50 weights as a new generation requirement.
+
+| Active tier | English positive | English no-call | English total |
+|---|---:|---:|---:|
+| Pilot | 828 | 207 | 1035 |
+| Main (provisional, gated) | 3312 | 828 | 4140 |
+
+Cutover: 1728 raw records (864 English, 864 Korean); official structural CI passed at [run 46777428047](https://github.com/Jaeho211/automotive-agent-llm/actions/runs/46777428047). English: 692 positive + 172 no-call; remaining 136 positive + 35 no-call. Generate 128 + 43 English records (or smaller if needed) from unused frozen IDs only. Korean: retain all 864 records and defer the remaining 171 slots. Report active English progress separately from archived bilingual totals. The first 28 batches are historical; all subsequent pilot batches must contain English planned IDs only. CI verifies the original snapshot and all raw records plus the active scope.
+
+Before SFT: complete English independent semantic adjudication, resolve duplicates/ambiguities, check private holdout leakage, and run the English Phase 1.4 baseline. Serialize only accepted English rows, with the original SIP and seen-only candidate schema contract. Use the same locked English dev subset for baseline and SFT comparison (runner `--language en`), report explicit denominators and seen/unseen, no-call and argument metrics. Test only after configuration lock; use a fresh independent private English holdout for final claims. Existing public bilingual evaluation data remains unchanged and is not a generation source. A later Korean experiment must define its own acceptance and bilingual regression protocol. No training or independent semantic acceptance is implied by this policy change.

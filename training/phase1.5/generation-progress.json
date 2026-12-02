@@ -8,12 +8,16 @@
   "holdout_leakage_checked": false,
   "raw_negative_slots": 344,
   "raw_total_slots": 1728,
-  "structural_pass": 1600,
+  "structural_pass": 1728,
   "latest_batch_provisional_pass": 84,
   "latest_batch_review_needed": 44,
   "positive_tool_coverage": {
     "covered": 69,
     "total": 69
   },
-  "structural_pass_status": "last confirmed main CI; candidate verification pending at commit creation"
+  "structural_pass_status": "official CI success run 46777428047",
+  "by_language": {
+    "ko": 864,
+    "en": 864
+  }
 }

@@ -231,13 +231,28 @@ function verifyFrozenRequests(plan,negative){
  console.log("Frozen request snapshot verified: "+found.size+" records.");
 }
 
+function verifyExecutionScope(policy,result){
+ const s=policy.execution_scope;if(!s)return;
+ check(s.id==="english_first_v1"&&s.active_language==="en"&&s.sft_language==="en"&&s.evaluation_language==="en","invalid execution scope");
+ const index=parse("training/phase1.5/teacher_responses/batch-index.json");
+ check(s.cutover_batch_count===28&&index.batches.length>=s.cutover_batch_count,"invalid cutover batch count");
+ const old=new Set(index.batches.slice(0,s.cutover_batch_count).flatMap(b=>b.expected_ids));
+ const historical=result.joined.filter(r=>old.has(r.id)),fresh=result.joined.filter(r=>!old.has(r.id));
+ check(old.size===1728&&historical.length===1728&&stable(tally(historical,r=>r.language))===stable(s.cutover_raw_by_language),"historical language count mismatch");
+ check(fresh.every(r=>r.language==="en"),"new non-English row after cutover");
+ const en=result.joined.filter(r=>r.language==="en"),pos=en.filter(r=>r.category==="positive").length,neg=en.length-pos;
+ check(s.pilot_target.positive===828&&s.pilot_target.negative===207&&s.pilot_target.total===1035,"invalid English pilot target");
+ check(pos<=828&&neg<=207,"English pilot quota exceeded");
+ console.log("English-first scope: "+JSON.stringify({positive:pos,negative:neg,total:en.length,target:1035,deferred_ko:historical.filter(r=>r.language==="ko").length}));
+}
+
 function main(){
  const [cmd,tier="pilot",out]=process.argv.slice(2);
  const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
  if(cmd==="self-test"){const r=negativeSelfTest(split,profiles,policy,knownInputs());delete r.first_packet;console.log(JSON.stringify(r,null,2));return}
  check(["pilot","main"].includes(tier),"bad tier");
  const plan=makePlan(split,profiles,policy,tier),bank=tier==="main"?plan:makePlan(split,profiles,policy,"main"),negative=buildNegatives(plan,bank,policy);
- if(cmd==="verify-raw"){if(tier==="pilot"&&policy.teacher.request_source==="frozen_requests_v1")verifyFrozenRequests(plan,negative);const r=validateResponses(plan,negative,knownInputs());console.log(JSON.stringify(r.summary,null,2));return}
+ if(cmd==="verify-raw"){if(tier==="pilot"&&policy.teacher.request_source==="frozen_requests_v1")verifyFrozenRequests(plan,negative);const r=validateResponses(plan,negative,knownInputs());if(tier==="pilot")verifyExecutionScope(policy,r);console.log(JSON.stringify(r.summary,null,2));return}
  check(cmd==="plan"&&out,"Usage: self-test | verify-raw [pilot|main] | plan pilot|main NEW_OUTSIDE_REPO_DIR");
  const dest=resolve(realpathSync(dirname(resolve(out))),resolve(out).split(sep).at(-1)),rel=relative(realpathSync(root),dest);
  check(rel===".."||rel.startsWith(".."+sep)||isAbsolute(rel),"output must be outside repository");

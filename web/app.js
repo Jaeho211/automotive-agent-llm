@@ -23,8 +23,9 @@ function trackSelector(){return field("Research track",[["expanded","Expanded ·
 function count(rows,fn){const m=Object.create(null);for(const row of rows){const k=fn(row);m[k]=(m[k]||0)+1}return m}
 function overview(){
   const t=data.tracks.expanded, s=data.apiSummary, spec=data.training.specification, g=spec.generation;
-  const pilot=spec.tiers.find(x=>x.id==="pilot"), raw=g.raw_positive_slots+g.raw_negative_slots;
-  const pct=(100*raw/pilot.total).toFixed(1);
+  const pilot=spec.tiers.find(x=>x.id==="pilot"), scope=spec.executionScope, active=scope?.active_language==="en";
+  const raw=active?g.by_language.en:g.raw_positive_slots+g.raw_negative_slots, target=active?scope.pilot_target.total:pilot.total;
+  const pct=(100*raw/target).toFixed(1);
   const adCount=t.domains.autonomous_driving, missionCount=t.domains.driving_mission;
   title("RESEARCH OVERVIEW · AUTONOMOUS VEHICLE","차량용 On-device Voice Agent","자율주행 차량에서 탑승자의 자연어 요청을 정확한 Tool Call로 변환하는 경량 LLM 연구");
 
@@ -49,14 +50,14 @@ function overview(){
 
   const current=panel("03. 현재 연구 진행 현황");
   current.append(el("h3","","Phase 1.5 · 학습 데이터 구축 중"));
-  current.append(add(el("div","cards"),card("Raw pilot 발화",fmt(raw)+" / "+fmt(pilot.total),pct+"% 생성"),card("Seen Tool 커버리지",g.positive_tool_coverage.covered+" / "+g.positive_tool_coverage.total,"Positive 발화 기준"),card("최종 승인 SFT",g.final_accepted,"독립 검수 전")));
-  const meter=el("progress");meter.max=pilot.total;meter.value=raw;meter.setAttribute("aria-label","Raw pilot utterance generation progress");meter.style.width="100%";meter.style.accentColor="var(--accent)";current.append(meter,el("p","muted","Positive "+fmt(g.raw_positive_slots)+"개 · No-call "+fmt(g.raw_negative_slots)+"개. 구조 검증과 최종 의미 검수는 별개이며 독립 검수·평가 데이터 누출 검사는 아직 완료되지 않았습니다."));
+  current.append(add(el("div","cards"),card(active?"English pilot 발화":"Raw pilot 발화",fmt(raw)+" / "+fmt(target),pct+"% 생성"),card("Seen Tool 커버리지",g.positive_tool_coverage.covered+" / "+g.positive_tool_coverage.total,"Positive 발화 기준"),card("최종 승인 SFT",g.final_accepted,"독립 검수 전")));
+  const meter=el("progress");meter.max=target;meter.value=raw;meter.setAttribute("aria-label","Raw pilot utterance generation progress");meter.style.width="100%";meter.style.accentColor="var(--accent)";current.append(meter,el("p","muted",(active?"한국어 "+fmt(g.by_language.ko)+"개 보존 · 영어 학습 및 평가 우선. ":"")+"전체 raw Positive "+fmt(g.raw_positive_slots)+"개 · No-call "+fmt(g.raw_negative_slots)+"개. 구조 검증과 최종 의미 검수는 별개이며 독립 검수·평가 데이터 누출 검사는 아직 완료되지 않았습니다."));
   current.append(table(["단계","상태"],[
     ["1.1 · API 선정","산출물 확보"],
     ["1.2 · Tool Schema 및 Profile","산출물 확보"],
     ["1.3 · 평가 Benchmark",fmt(t.pilot.cases)+"개 Pilot · Seen "+t.partitions.seen+" / Dev-unseen "+t.partitions.dev_unseen+" / Test-unseen "+t.partitions.test_unseen],
     ["1.4 · Base model 평가","Runner 구현 · 실제 측정 전"],
-    ["1.5 · SFT Dataset","진행 중 · 한국어/영어 50:50 목표"],
+    ["1.5 · SFT Dataset",active?"진행 중 · 영어 우선 / 한국어 보존":"진행 중 · 한국어/영어 50:50 목표"],
     ["1.6–1.8 · SFT / 비교 / On-device","예정"]
   ]));
   current.append(el("p","muted","다음: Pilot 생성 완료 → 독립 의미·누출 검수 → 학습 데이터 확정. 학습 전 Baseline 측정 후 SFT와 Seen/Unseen 성능을 비교합니다."));
@@ -78,8 +79,9 @@ toolbar.append(trackSelector(),search("Tool / API / group",v=>{q=v;state.selecte
 function pipeline(){title("METHOD / LABEL-FIRST","Data Pipeline","현재 완료된 schema 및 benchmark와 향후 SFT 생성 계획을 구분합니다.");
 const spec=data.training.specification;
 const cfg=panel("Phase 1.5.1 · Dataset specification");
-cfg.append(table(["항목","정책"],[["Language","한국어 50% / English 50%"],["Positive styles",spec.positive_styles.join(" · ")],["Positive distribution","Uniform per seen tool / language / style"],["Teacher","Direct research assistant · v1.1"],["ASR noise","Separate experiment"],["No-call ratio","20% · proposed"]]));
-cfg.append(table(["Tier","Positive","No-call","Total","Per language"],spec.tiers.map(t=>[t.id,t.positive,t.no_call,t.total,t.per_language])),el("small","","계획 수량이며 실제 생성된 데이터가 아닙니다. 생성 후 검증 결과와 분리해 표시합니다."));
+cfg.append(table(["항목","정책"],[["Language",spec.executionScope?"English-first · Korean deferred":"한국어 50% / English 50%"],["Positive styles",spec.positive_styles.join(" · ")],["Positive distribution","Uniform per seen tool / language / style"],["Teacher","Direct research assistant · v1.1"],["ASR noise","Separate experiment"],["No-call ratio","20% · proposed"]]));
+cfg.append(table(["Frozen tier","Positive","No-call","Total","Per language"],spec.tiers.map(t=>[t.id,t.positive,t.no_call,t.total,t.per_language])),el("small","","원래 동결된 이중언어 계획이며 현재 활성 생성 목표와 구분합니다."));
+if(spec.executionScope){const sc=spec.executionScope;cfg.append(table(["Active English tier","Positive","No-call","Total"],[["Pilot",sc.pilot_target.positive,sc.pilot_target.negative,sc.pilot_target.total],["Main (gated)",sc.main_target.positive,sc.main_target.negative,sc.main_target.total]]),el("p","muted","영어 "+fmt(spec.generation.by_language.en)+"개 생성 · 한국어 "+fmt(spec.generation.by_language.ko)+"개 보존."));}
 root.append(cfg);
 const pp=panel("Phase 1.5.2 · Positive label planner");
 pp.append(table(["Tier","Positive slots","Label families","Tool-profile","Numeric boundary","Argument values"],Object.entries(spec.planner).map(([id,v])=>[id,v.positive,v.unique_label_families,v.profile_coverage.join("/"),v.boundary_coverage.join("/"),v.argument_value_coverage.join("/")])),el("small","","실제 Registry 기반 in-session 검증 결과. 경계값/argument coverage는 전체 profile 합산 marginal feature 기준이며 실제 발화나 학습 데이터 수가 아닙니다. Pilot teacher packet "+spec.pilot_teacher_batches+"개 기준 · 원본 생성 슬롯 "+spec.generation.raw_positive_slots+"개 · No-call label 계획 구현."));
@@ -114,7 +116,7 @@ const seen=data.tools.filter(t=>t.partition==="seen");toolbar.append(search("Utt
 function analytics(){title("DATA / DISTRIBUTION","Dataset Analytics","평가 집계와 로컬 학습 preview 통계를 분리해서 표시합니다.");root.append(trackSelector());const t=data.tracks[state.track],p=t.pilot;root.append(add(el("div","cards"),card("Pilot cases",p.cases,"Evaluation only"),card("Positive",p.positive,"Tool calls"),card("No-call",p.negative,"Refusal / unavailable etc.")));
 const items=[["Pilot language",p.by_language],["Pilot split",p.by_split],["Pilot category",p.by_category],["Tool domain",t.domains]];const grid=el("div","grid");for(const [name,values] of items){const x=panel(name);x.append(bars(values));grid.append(x)}root.append(grid);
 const tr=panel("Training preview analytics");if(!state.file)tr.append(notice("SFT 데이터가 아직 없습니다. Dataset Explorer에서 로컬 JSONL을 불러오면 통계가 나타납니다."));else{const rows=state.samples,pos=rows.filter(r=>r.tool_calls.length),covered=new Set(pos.map(r=>r.tool_calls[0].name)).size;const normalized=new Set(rows.map(r=>r.utterance.normalize("NFC").trim().replace(/\s+/g," ").toLowerCase()));tr.append(add(el("div","cards"),card("Imported rows",rows.length,"Unvalidated"),card("Seen tool coverage",covered+" / "+data.tracks.expanded.partitions.seen,"Positive target coverage"),card("Repeated normalized text",rows.length-normalized.size,"Not semantic duplication")));for(const [name,values] of [["Language",count(rows,r=>r.language)],["Type",count(rows,r=>r.tool_calls.length?"positive":"no_call")],["Profile",count(rows,r=>r.profile)],["Positive domain",count(pos,r=>toolsByName.get(r.tool_calls[0].name).domain)],["Positive target",count(pos,r=>r.tool_calls[0].name)]]){tr.append(el("h3","",name),bars(values))}tr.append(el("p","muted","Token 분포, argument 유효성 및 semantic leakage 분석은 실제 생성기 검증과 연동 후 추가합니다."))}root.append(tr)}
-function evaluation(){title("MODEL / EVALUATION","Evaluation","Qwen3.5-0.8B 학습 전후 비교를 위한 평가 계약입니다. 실제 측정 결과는 아직 연결되지 않았습니다.");const p=panel("Baseline configuration");p.append(table(["Item","Protocol"],[["Model","Qwen3.5-0.8B"],["Precision","BF16"],["Prompt","SIP · full eligible candidate list"],["Decoding","Greedy · non-thinking"],["Output","0 or 1 canonical tool call"],["Pilot","Dev only runner · test config lock pending"]]));const m=panel("Metric comparison");m.append(table(["Metric","Pretrained","SFT"],["Exact match","Tool selection accuracy","Argument accuracy (given correct tool)","No-call recall","Unknown / unavailable call rate","TTFT p50 / p95","Decode tokens/s"].map(v=>[v,"Not measured","Not measured"])));root.append(p,m,notice("평가 결과가 확보되면 aggregate report 연동을 별도 추가합니다. Held-out 발화, 정답, raw responses는 포함하지 않습니다."))}
+function evaluation(){title("MODEL / EVALUATION","Evaluation","Qwen3.5-0.8B 학습 전후 비교를 위한 평가 계약입니다. 실제 측정 결과는 아직 연결되지 않았습니다.");const p=panel("Baseline configuration");p.append(table(["Item","Protocol"],[["Model","Qwen3.5-0.8B"],["Precision","BF16"],["Prompt","SIP · full eligible candidate list"],["Decoding","Greedy · non-thinking"],["Output","0 or 1 canonical tool call"],["Pilot",data.training.specification.executionScope?"English dev first · test config lock pending":"Dev only runner · test config lock pending"]]));const m=panel("Metric comparison");m.append(table(["Metric","Pretrained","SFT"],["Exact match","Tool selection accuracy","Argument accuracy (given correct tool)","No-call recall","Unknown / unavailable call rate","TTFT p50 / p95","Decode tokens/s"].map(v=>[v,"Not measured","Not measured"])));root.append(p,m,notice("평가 결과가 확보되면 aggregate report 연동을 별도 추가합니다. Held-out 발화, 정답, raw responses는 포함하지 않습니다."))}
 const pages={overview,api,tools:toolView,pipeline,dataset,analytics,evaluation};
 function navigate(page){if(!Object.hasOwn(pages,page))page="overview";state.page=page;state.selectedTool=null;if(location.hash!=="#"+page)location.hash=page;render()}
 function render(){root.replaceChildren();$("nav").replaceChildren(...menus.map(([key,label])=>{const b=btn(label,()=>navigate(key));if(key===state.page)b.setAttribute("aria-current","page");return b}));pages[state.page]();$("footer").textContent="Artifact revision: "+(data.revision||"local build")+" · Research dashboard · aggregate pilot only"}
