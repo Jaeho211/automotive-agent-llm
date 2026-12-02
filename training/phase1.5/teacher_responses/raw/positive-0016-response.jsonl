@@ -1,0 +1,34 @@
+{"request_id":"train-20261201-001591","utterance":"Front cabin climate power off, please."}
+{"request_id":"train-20261201-001592","utterance":"The air in the front of the cabin feels stale; power up the shared front climate system."}
+{"request_id":"train-20261201-001597","utterance":"Set the left rear seat warmer to heat level one."}
+{"request_id":"train-20261201-001598","utterance":"Would you set the right rear seat heater to the third level?"}
+{"request_id":"train-20261201-001599","utterance":"Front passenger seat heating, level three."}
+{"request_id":"train-20261201-001600","utterance":"My seat feels cold against my back; set the driver's seat heater to level two."}
+{"request_id":"train-20261201-001605","utterance":"Set the front passenger seat ventilation level to zero."}
+{"request_id":"train-20261201-001606","utterance":"Could you put the airflow through the driver's seat at ventilation level three?"}
+{"request_id":"train-20261201-001607","utterance":"Right rear seat ventilation, level one."}
+{"request_id":"train-20261201-001608","utterance":"The left rear passenger wants some air through the seat cushion; set that seat's ventilation to level two."}
+{"request_id":"train-20261201-001613","utterance":"Set the steering wheel heater to its off level."}
+{"request_id":"train-20261201-001614","utterance":"Would you put the steering wheel heating on level three for me?"}
+{"request_id":"train-20261201-001615","utterance":"Steering wheel heat, zero."}
+{"request_id":"train-20261201-001616","utterance":"My fingers are still cold; set the heating in the steering wheel to level three."}
+{"request_id":"train-20261201-001621","utterance":"Select Fahrenheit as the temperature display unit."}
+{"request_id":"train-20261201-001622","utterance":"Could you make the temperature readouts use Celsius instead?"}
+{"request_id":"train-20261201-001623","utterance":"Temperature display: degrees Fahrenheit."}
+{"request_id":"train-20261201-001624","utterance":"I'm used to metric temperature readouts; change the displayed temperature unit to Celsius."}
+{"request_id":"train-20261201-001629","utterance":"Set the front passenger climate target to twenty degrees Celsius."}
+{"request_id":"train-20261201-001630","utterance":"Could you set the driver's climate temperature to twenty point five Celsius?"}
+{"request_id":"train-20261201-001631","utterance":"Front passenger climate setpoint, 19.5 Celsius."}
+{"request_id":"train-20261201-001632","utterance":"I'd like the driver's side a little warmer; set its climate target to 23.5 degrees Celsius."}
+{"request_id":"train-20261201-001637","utterance":"Put the right rear footwell lighting switch in the on position."}
+{"request_id":"train-20261201-001638","utterance":"Could you set the footwell light switch for the left rear seat to off?"}
+{"request_id":"train-20261201-001639","utterance":"Front passenger footwell light switch off."}
+{"request_id":"train-20261201-001640","utterance":"I'd like to see what's around my pedals; set the driver's footwell light switch to on."}
+{"request_id":"train-20261201-001645","utterance":"Disengage the child lock on the right rear window."}
+{"request_id":"train-20261201-001646","utterance":"Could you activate the child safety lock specifically for the left rear window?"}
+{"request_id":"train-20261201-001647","utterance":"Left rear window child lock off."}
+{"request_id":"train-20261201-001648","utterance":"I don't want the child on the right rear seat operating that window; engage its window child lock."}
+{"request_id":"train-20261201-001653","utterance":"Set the right rear window opening position to a raw value of fifteen."}
+{"request_id":"train-20261201-001654","utterance":"Could you set the left rear window position reading to seventy-two on its zero-to-one-hundred scale?"}
+{"request_id":"train-20261201-001655","utterance":"Front passenger window position, raw value twenty-four."}
+{"request_id":"train-20261201-001656","utterance":"I'd like plenty of outside air on the driver's side; set the driver window's position value to eighty-three."}

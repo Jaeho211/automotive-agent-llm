@@ -1,23 +1,24 @@
 {
-  "raw_positive_slots": 1486,
+  "raw_positive_slots": 1520,
   "stress_slots": 32,
   "stress_provisional_pass": 30,
   "stress_review_needed": 2,
   "final_accepted": 0,
   "independent_review": false,
   "holdout_leakage_checked": false,
-  "raw_negative_slots": 370,
-  "raw_total_slots": 1856,
-  "structural_pass": 1728,
-  "latest_batch_provisional_pass": 76,
-  "latest_batch_review_needed": 52,
+  "raw_negative_slots": 379,
+  "raw_total_slots": 1899,
+  "structural_pass": 1856,
+  "latest_batch_provisional_pass": 19,
+  "latest_batch_review_needed": 24,
   "positive_tool_coverage": {
     "covered": 69,
     "total": 69
   },
-  "structural_pass_status": "last confirmed main CI; candidate verification pending",
+  "structural_pass_status": "last confirmed main CI run 46783286969; candidate verification pending",
   "by_language": {
     "ko": 864,
-    "en": 992
-  }
+    "en": 1035
+  },
+  "english_raw_generation_status": "target_reached_pending_ci"
 }

@@ -21,39 +21,39 @@
     "holdout_leakage": "not_run"
   },
   "latest": {
-    "provisional": 76,
-    "reviewNeeded": 52
+    "provisional": 19,
+    "reviewNeeded": 24
   },
   "newNegativeCategories": {
-    "needs_clarification": 6,
-    "out_of_scope": 5,
-    "multi_call_out_of_scope": 5,
-    "unavailable_tool": 5,
-    "unsupported_argument": 5
+    "out_of_scope": 2,
+    "multi_call_out_of_scope": 2,
+    "unavailable_tool": 2,
+    "unsupported_argument": 2,
+    "needs_clarification": 1
   },
   "positive_tool_coverage": {
     "covered": 69,
     "total": 69
   },
-  "validation_method": "Cumulative precheck of 1856 raw rows: unique IDs and normalized utterances verified after rewriting five duplicates in unpublished candidate. Official exact-SHA CI required.",
-  "prepublication_duplicate_rewrites": 5,
+  "validation_method": "Cumulative precheck verified all 1899 raw rows, unique IDs and normalized utterances, exact unused English IDs and language. Official exact-SHA CI required.",
+  "prepublication_duplicate_rewrites": 0,
   "candidate_precheck": {
     "status": "precheck_pass_only",
-    "rows": 1856,
-    "positive": 1486,
-    "negative": 370,
+    "rows": 1899,
+    "positive": 1520,
+    "negative": 379,
     "by_language": {
       "ko": 864,
-      "en": 992
+      "en": 1035
     },
-    "new_rows": 128,
+    "new_rows": 43,
     "duplicate_ids": 0,
     "intra_batch_normalized_duplicates": 0,
     "normalized_duplicate_texts": 0
   },
   "official_ci": {
-    "run_id": 46777428047,
-    "commit": "c8e9262045481bb04b61e05292c131be8ef47847",
+    "run_id": 46783286969,
+    "commit": "3eac4a39bcf895b9d0df0d7ba3a515e541868eaa",
     "conclusion": "success"
   }
 }

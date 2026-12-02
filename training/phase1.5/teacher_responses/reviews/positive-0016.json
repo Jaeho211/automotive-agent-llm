@@ -1,0 +1,221 @@
+{
+  "batch_id": "positive-0016",
+  "generation_mode": "direct_research_assistant",
+  "model": "GPT-6.2",
+  "checkpoint": "unknown",
+  "decoding_settings": "unknown",
+  "date": "2026-12-02",
+  "planner_revision": "3eac4a39bcf895b9d0df0d7ba3a515e541868eaa",
+  "seed": 20261201,
+  "tier": "pilot",
+  "independent_review": false,
+  "holdout_leakage_check": "not_run",
+  "provisional_pass": 15,
+  "review_needed": 19,
+  "rows": [
+    {
+      "request_id": "train-20261201-001591",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001592",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001597",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001598",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001599",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001600",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001605",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001606",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001607",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001608",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001613",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001614",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001615",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001616",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001621",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001622",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001623",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001624",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001629",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001630",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001631",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001632",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001637",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001638",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001639",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001640",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001645",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001646",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001647",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001648",
+      "category": "positive",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "train-20261201-001653",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001654",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001655",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    },
+    {
+      "request_id": "train-20261201-001656",
+      "category": "positive",
+      "disposition": "review_needed",
+      "note": "Check spoken clarity, explicit area or level, read/write distinction and synthetic raw units."
+    }
+  ]
+}

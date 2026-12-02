@@ -190,3 +190,7 @@ Policy v2.0 sets language_weights to {en: 1}. The active positive and negative p
 ## English-only pilot increment 14 — 128 slots
 
 Generated 102 positive and 26 no-call English utterances from the unused English snapshot; active English totals 794 positive + 198 no-call = 992 of 1035, leaving 34 positive + 9 no-call. The 864 historical Korean utterances remain untouched. Combined raw archive: 1856. Same-assistant review: 76 provisional passes, 52 review-needed. Cumulative precheck verified 1856 unique IDs and normalized utterances after rewriting five duplicates in the unpublished candidate. Exact-SHA CI is required before main promotion. No independent semantic acceptance, leakage check or training is claimed.
+
+## English-only pilot increment 15 — final 43 slots
+
+Generated the remaining 34 positive and 9 no-call English utterances from the unused English snapshot. Active English totals: 828 positive + 207 no-call = 1035 of 1035 planned raw utterances. Historical Korean records remain intact (864); combined raw archive: 1899. Same-assistant review: 19 provisional passes, 24 review-needed. Cumulative precheck verified all 1899 raw rows, unique IDs and normalized utterances. Exact-SHA CI is required before main promotion. English raw generation target reached, not final semantic acceptance. Stop further generation; independent English semantic adjudication, leakage checks and baseline evaluation remain mandatory before SFT.

@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "status": "english_first_pilot_generation_in_progress",
+  "status": "english_pilot_raw_target_reached_pending_ci_and_semantic_review",
   "track": "expanded",
   "student": "Qwen/Qwen3.5-0.8B",
   "teacher": {
