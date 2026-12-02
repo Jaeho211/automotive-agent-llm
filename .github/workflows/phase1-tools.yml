@@ -36,3 +36,5 @@ jobs:
       - run: python3 scripts/train_phase1_qwen35.py self-test
       - run: python3 scripts/compare_phase1_results.py self-test
       - run: python3 scripts/run_phase1_experiment.py self-test
+      - run: python3 scripts/phase1_resume.py
+      - run: python3 scripts/sweep_phase1.py self-test

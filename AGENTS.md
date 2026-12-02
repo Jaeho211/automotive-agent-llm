@@ -55,3 +55,6 @@ Owner requested main-first implementation for small source changes. Record CPU C
 
 ## Phase 1.7 orchestration
 Use scripts/run_phase1_experiment.py prepare for candidate export, English baseline and synthetic CUDA training smoke. It stops at awaiting_independent_approval; never auto-accept the template. Run only with an independently approved hash-bound manifest and private holdout audit; use the same preparation, source commit and dependency environment. Evaluate all recorded checkpoints on dev and report provisional ranking. Separate GPU runs may reuse approved preparation, but must use distinct output directories and scheduler-allocated GPU tokens. No automatic final-test evaluation, no silent retries. See training/phase1.6/README.md.
+
+## Resume and sweep
+Only resume stopped interrupted local training from a complete hash-verified Trainer receipt, with identical approved data, YAML, source, environment and base checkpoint. Never load untrusted optimizer/RNG pickle state. Use a fresh output directory; preserve old artifacts. Explicit sweep configurations are bounded, allocated-GPU-only, fail after a failed wave, and rank English dev only. No automatic test or model acceptance. GPU resume continuity and Trackio concurrent operation remain unverified.

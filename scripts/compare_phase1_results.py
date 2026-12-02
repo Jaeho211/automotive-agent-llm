@@ -148,7 +148,7 @@ def main():
                     for k,v in os.environ.items()),"remove inherited TRACKIO_* settings")
         import trackio
         for r in results:
-            trackio.init(project="automotive-agent-llm",name="dev-"+Path(r["run"]).name)
+            trackio.init(project="automotive-agent-llm",name="dev-"+Path(r["run"]).parent.name+"-"+Path(r["run"]).name)
             try:
                 log={}
                 for k,v in dict(r["overall"],macro_positive_tool_exact_match=r["macro_positive_tool_exact_match"]).items():

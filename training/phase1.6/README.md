@@ -44,7 +44,7 @@ CUDA_VISIBLE_DEVICES=0 python scripts/train_phase1_qwen35.py pilot \
 
 Approval is a private manual attestation, not a generated or cryptographically authenticated reviewer identity. Required JSON fields: candidate_manifest_sha256, semantic_review="independent_completed", reviewer (nonempty), holdout_leakage="passed", holdout_audit_sha256, baseline_manifest_sha256, baseline_review="approved_for_pilot", rows (all 1035 objects with id, disposition="accepted", utterance_sha256). Keep the underlying independent review and holdout audit records locally. The runner verifies matching hashes and row coverage; it cannot determine semantic truth or validate an attestation by itself. If any row requires revision, do not fabricate acceptance; revise the candidate and re-audit.
 
-No checkpoint resume yet; checkpoint evaluator source is available. No runtime compatibility claim for the unpinned TRL/Trackio versions; run GPU smoke and freeze a tested dependency set before pilot.
+Checkpoint resume and evaluator source are available. No runtime compatibility claim for the unpinned TRL/Trackio versions; run GPU smoke and freeze a tested dependency set before pilot.
 
 ## Phase 1.7 — paired checkpoint dev evaluation
 
@@ -82,8 +82,31 @@ python scripts/run_phase1_experiment.py run --gpu 0 \
   --out ~/automotive-runs/pilot-v1
 ```
 
-The run checks hashes, source commit, environment fingerprint and approval, trains, evaluates every saved epoch checkpoint and final checkpoint on the same English dev subset, then writes comparison.json and local Trackio metrics. The result is a provisional dev ranking, not approval for deployment or final test. Each stage has a log and an experiment.json journal. An error stops the pipeline and preserves artifacts; use a new output directory for a retry. If training completed but evaluation failed, use the evaluate mode with --training-run (the completed training subdirectory) and --baseline (the prepared baseline subdirectory) and a fresh --out. Trainer-state resume after interrupted training is not implemented.
+The run checks hashes, source commit, environment fingerprint and approval, trains, evaluates every saved epoch checkpoint and final checkpoint on the same English dev subset, then writes comparison.json and local Trackio metrics. The result is a provisional dev ranking, not approval for deployment or final test. Each stage has a log and an experiment.json journal. An error stops the pipeline and preserves artifacts; use a new output directory for a retry. If training completed but evaluation failed, use the evaluate mode with --training-run (the completed training subdirectory) and --baseline (the prepared baseline subdirectory) and a fresh --out. Trainer-state resume is available as described below.
 
-Two allocated H200 devices can run separate experiments concurrently in separate shells, each with its own YAML, GPU token and output directory, sharing the same approved preparation. If a scheduler sets CUDA_VISIBLE_DEVICES, specify only an allocated token or omit --gpu if one device is visible. Never override the scheduler's allocation. No distributed training or automatic hyperparameter scheduler is implemented. Trackio uses its local store; concurrent multi-process behavior and CUDA runtime remain to be tested. Keep all run artifacts outside the public repository. The preparation and run must use the same source commit and identical pip freeze output.
+Two allocated H200 devices can run separate experiments concurrently in separate shells, each with its own YAML, GPU token and output directory, sharing the same approved preparation. If a scheduler sets CUDA_VISIBLE_DEVICES, specify only an allocated token or omit --gpu if one device is visible. Never override the scheduler's allocation. No distributed training is implemented; a bounded explicit sweep is available below. Trackio uses its local store; concurrent multi-process behavior and CUDA runtime remain to be tested. Keep all run artifacts outside the public repository. The preparation and run must use the same source commit and identical pip freeze output.
 
-GPU integration is pending. IFEval, private final holdout evaluation and checkpoint resume remain separate work.
+GPU integration is pending. IFEval and private final holdout evaluation remain separate work.
+
+## Resume and bounded sweep
+
+Every completed epoch checkpoint receives a separate atomic receipt recording the immutable experiment identity (source commit, YAML bytes, approval/baseline/data hashes, environment, base checkpoint and encoded dataset), Trainer step, and hashes of all files including optimizer, scheduler and RNG state. Only checkpoints with a complete receipt can resume. An interrupted save without a receipt is not recoverable by this path. Before resuming, stop the old process, use the same source, environment, approval and YAML, and specify a fresh output directory:
+
+```sh
+python scripts/run_phase1_experiment.py run --gpu 0 \
+  --config training/phase1.6/configs/pilot.yaml \
+  --prepared ~/automotive-runs/prepared-v1 --approval ~/automotive-runs/approval.json \
+  --resume-from ~/automotive-runs/pilot-v1/training/checkpoints/checkpoint-N \
+  --out ~/automotive-runs/pilot-resumed-v1
+```
+
+Replace N with the actual verified step. The runner copies verified earlier checkpoints (including optimizer states, requiring extra disk space) to the new run and uses Trainer.resume_from_checkpoint, without modifying the original. No automatic resume; no change of learning rate/epochs or cross-source resume; no completed-run extension. Trust only locally produced checkpoints, since optimizer/RNG files are PyTorch serialized state. Real Trainer checkpoint/resume and deterministic continuity require GPU smoke on H200. The CPU self-test uses dummy files only.
+
+```sh
+python scripts/sweep_phase1.py plan --sweep training/phase1.6/configs/sweep_lr.yaml
+python scripts/sweep_phase1.py run --sweep training/phase1.6/configs/sweep_lr.yaml \
+  --gpus 0 1 --prepared ~/automotive-runs/prepared-v1 \
+  --approval ~/automotive-runs/approval.json --out ~/automotive-runs/lr-sweep-v1
+```
+
+Use only scheduler-allocated GPUs. The example is three learning rates with fixed epochs/seed, not an optimized search. Each wave launches at most one independent child per explicit GPU. If a child fails, finish the current wave and do not start another. Each experiment has separate YAML, logs and artifacts; sweep.json ranks best checkpoints on identical English dev, without automatic test evaluation. GPU allocation is scoped to this sweep, not a system-wide lock across independently launched sweeps. Trackio concurrent local writes still need runtime verification. All sweep/resume artifacts stay private.

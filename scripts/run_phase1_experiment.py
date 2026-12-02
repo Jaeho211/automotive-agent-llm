@@ -214,8 +214,11 @@ def run_pilot(args,env):
         j.state.update(prepared=str(private_path(args.prepared)),approval_sha256=sha256(approval))
         j.flush()
         training=j.out/"training"
-        j.step("training",command("train_phase1_qwen35.py","pilot","--config",j.config,
-               "--candidate",candidate,"--approval",approval,"--baseline",baseline,"--out",training))
+        cmd=command("train_phase1_qwen35.py","pilot","--config",j.config,
+               "--candidate",candidate,"--approval",approval,"--baseline",baseline,"--out",training)
+        if args.resume_from:
+            cmd.extend(["--resume-from",str(private_path(args.resume_from))])
+        j.step("training",cmd)
         j.finish("completed_dev_review_required",**evaluate(j,training,baseline))
     except BaseException as exc:
         j.finish("failed",error=repr(exc))
@@ -277,11 +280,13 @@ def main():
     p.add_argument("--approval")
     p.add_argument("--training-run")
     p.add_argument("--baseline")
+    p.add_argument("--resume-from",help="verified checkpoint from stopped interrupted pilot")
     args=p.parse_args()
     if args.mode=="self-test":
         self_test()
         return
     if not args.out: p.error("--out is required")
+    if args.resume_from and args.mode!="run": p.error("--resume-from only supported with run")
     if args.mode=="run" and not (args.prepared and args.approval):
         p.error("run requires --prepared and --approval")
     if args.mode=="evaluate" and not (args.training_run and args.baseline):

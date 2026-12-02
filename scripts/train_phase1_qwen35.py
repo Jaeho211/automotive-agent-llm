@@ -12,6 +12,8 @@ from run_phase1_qwen35 import (
     ROOT, MODEL, REVISION, git, strict_load, sha256, write_json, smoke_row, model_files
 )
 from phase1_sft_tokens import encode
+from phase1_resume import receipt, verify, atomic_write
+import shutil
 
 def require(ok, message):
     if not ok:
@@ -136,6 +138,7 @@ def run(args):
     else:
         rows=[dict(smoke_row(),target={"tool_calls":[{"name":"read_sample_counter","arguments":{}}]})]
         provenance={"synthetic_only":True}
+    require(not args.resume_from or args.mode=="pilot","resume requires approved pilot")
     out=private_path(args.out)
     out.mkdir(parents=True,exist_ok=False)
     seed=int(config["experiment"]["seed"])
@@ -178,13 +181,42 @@ def run(args):
         manifest["chat_template_sha256"]=hashlib.sha256(tokenizer.get_chat_template().encode()).hexdigest()
         manifest["token_counts"]={"max":max(len(r["input_ids"]) for r in encoded),
                                    "supervised":sum(sum(y!=-100 for y in r["labels"]) for r in encoded)}
+        identity={"repo_commit":manifest["repo_commit"],"config_sha256":manifest["config_sha256"],
+                  "provenance":provenance,"environment_sha256":sha256(out/"pip-freeze.txt"),
+                  "base_files":manifest["checkpoint_files_sha256"],
+                  "template_sha256":manifest["chat_template_sha256"],
+                  "encoded_sha256":hashlib.sha256(json.dumps(encoded,separators=(",",":")).encode()).hexdigest()}
+        manifest["resume_identity"]=identity
+        resume_path=None
+        if args.resume_from:
+            source=private_path(args.resume_from)
+            original=read_json(source.parent.parent/"manifest.json")
+            require(original["status"] in ("failed","training") and original["mode"]=="pilot",
+                    "resume only from an interrupted pilot; stop old process first")
+            r=verify(source,identity)
+            require(original["resume_identity"]==identity,"original training identity mismatch")
+            # Preserve all verified earlier epoch checkpoints in the new run.
+            (out/"checkpoints").mkdir()
+            (out/"resume-receipts").mkdir()
+            for rec in sorted((source.parent.parent/"resume-receipts").glob("checkpoint-*.json")):
+                old=source.parent/rec.stem
+                if not old.name.split("-")[-1].isdigit() or int(old.name.split("-")[-1])>r["global_step"]:
+                    continue
+                verify(old,identity,allow_finished=True)
+                new=out/"checkpoints"/old.name
+                shutil.copytree(old,new)
+                shutil.copy2(rec,out/"resume-receipts"/rec.name)
+                verify(new,identity,allow_finished=True)
+            resume_path=out/"checkpoints"/source.name
+            require(resume_path.is_dir(),"selected checkpoint was not copied")
+            manifest["resumed_from"]={"path":str(source),"global_step":r["global_step"]}
         dataset=Dataset.from_list(encoded)
         pad=tokenizer.pad_token_id if tokenizer.pad_token_id is not None else eos[0]
         def collate(features):
             return {k:torch.tensor(v,dtype=torch.long) for k,v in padded(features,pad).items()}
         class LocalTracking(TrainerCallback):
             def on_train_begin(self,args,state,control,**kwargs):
-                trackio.init(project=tr["project"],name=config["experiment"]["name"]+"-"+out.name,
+                trackio.init(project=tr["project"],name=config["experiment"]["name"]+"-"+out.parent.name+"-"+out.name,
                              config=config)
             def on_log(self,args,state,control,logs=None,**kwargs):
                 clean={k:v for k,v in (logs or {}).items()
@@ -192,6 +224,10 @@ def run(args):
                 trackio.log(clean,step=state.global_step)
             def on_train_end(self,args,state,control,**kwargs):
                 trackio.finish()
+        class ResumeReceipt(TrainerCallback):
+            def on_save(self,args,state,control,**kwargs):
+                path=Path(args.output_dir)/("checkpoint-"+str(state.global_step))
+                receipt(path,state.global_step,identity)
         settings=SFTConfig(output_dir=str(out/"checkpoints"),bf16=True,fp16=False,
              per_device_train_batch_size=t["per_device_train_batch_size"],
              gradient_accumulation_steps=1 if args.mode=="smoke" else t["gradient_accumulation_steps"],
@@ -201,18 +237,18 @@ def run(args):
              max_length=t["max_length"],packing=False,assistant_only_loss=False,
              completion_only_loss=False,dataset_kwargs={"skip_prepare_dataset":True},
              remove_unused_columns=False,gradient_checkpointing=True,
-             logging_steps=1,save_strategy="epoch",report_to="none",push_to_hub=False,
+             logging_steps=1,save_strategy="epoch",save_only_model=False,report_to="none",push_to_hub=False,
              seed=seed,data_seed=seed)
         trainer=SFTTrainer(model=model,args=settings,train_dataset=dataset,
                            processing_class=tokenizer,data_collator=collate,
-                           callbacks=[LocalTracking()])
+                           callbacks=[LocalTracking(),ResumeReceipt()])
         require(len(trainer.train_dataset)==len(encoded),"trainer changed row count")
         for i, expected in enumerate(encoded):
             require(trainer.train_dataset[i]==expected,"trainer changed tokens or labels")
         require(trainer.data_collator is collate,"trainer replaced collator")
         manifest["status"]="training"
         write_json(mp,manifest)
-        result=trainer.train()
+        result=trainer.train(resume_from_checkpoint=str(resume_path) if resume_path else None)
         require(math.isfinite(result.training_loss),"nonfinite training loss")
         trainer.save_model(str(out/"final"))
         tokenizer.save_pretrained(out/"final")
@@ -240,6 +276,7 @@ def main():
     p.add_argument("--candidate")
     p.add_argument("--approval")
     p.add_argument("--baseline")
+    p.add_argument("--resume-from",help="verified local checkpoint from stopped interrupted run")
     args=p.parse_args()
     if args.mode=="self-test":
         self_test()
