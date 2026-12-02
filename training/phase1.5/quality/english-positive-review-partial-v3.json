@@ -1,0 +1,1595 @@
+{
+  "version": 1,
+  "source_commit": "d192ca3bd32b251f8c2164cd91b942df39f6d864",
+  "status": "provisional_partial_review",
+  "method": "Same-assistant non-blind comparison of displayed utterances and frozen teacher request descriptions/arguments. Explicit areas, values, units, state vs setting, ordered route coordinates and waypoints reviewed. No independent approval.",
+  "scope": {
+    "raw_batches": [
+      "positive-0011",
+      "positive-0012",
+      "positive-0013",
+      "positive-0014",
+      "positive-stress-0001"
+    ],
+    "matched_records": 173
+  },
+  "summary": {
+    "reviewed": 173,
+    "retain_provisional": 167,
+    "rewrite_recommended": 6,
+    "final_accepted": 0
+  },
+  "cumulative_positive_with_partial_v1_v2": {
+    "reviewed": 356,
+    "total": 828,
+    "retain_provisional": 348,
+    "rewrite_recommended": 8,
+    "unreviewed": 472,
+    "final_accepted": 0
+  },
+  "rows": [
+    {
+      "request_id": "train-20261201-000976",
+      "batch_id": "positive-0011",
+      "utterance": "The airflow is warm, so enable the AC compressor for the two front climate zones.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000981",
+      "batch_id": "positive-0011",
+      "utterance": "Disable automatic climate mode for the driver and front passenger zones.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000982",
+      "batch_id": "positive-0011",
+      "utterance": "Would you put both front climate zones into automatic mode?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000983",
+      "batch_id": "positive-0011",
+      "utterance": "Front climate auto mode off for both sides.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000984",
+      "batch_id": "positive-0011",
+      "utterance": "I'd rather not keep adjusting the controls myself; switch both front zones to automatic climate mode.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000989",
+      "batch_id": "positive-0011",
+      "utterance": "Enable the front windshield demisting airflow function.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000990",
+      "batch_id": "positive-0011",
+      "utterance": "Would you switch off the fan-driven defrost for the front glass?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000991",
+      "batch_id": "positive-0011",
+      "utterance": "Turn on front windshield demisting airflow.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000992",
+      "batch_id": "positive-0011",
+      "utterance": "I can see through the front glass clearly now; disable its airflow defrost function.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000997",
+      "batch_id": "positive-0011",
+      "utterance": "Synchronize the temperature settings of the two front climate zones.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000998",
+      "batch_id": "positive-0011",
+      "utterance": "Could you uncouple the temperature settings for the driver and front passenger?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000999",
+      "batch_id": "positive-0011",
+      "utterance": "Front temperature sync off for both zones.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001000",
+      "batch_id": "positive-0011",
+      "utterance": "We want the two front controls to follow the same temperature setting; enable their temperature synchronization.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001005",
+      "batch_id": "positive-0011",
+      "utterance": "Disable the rear windshield electric demister.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001006",
+      "batch_id": "positive-0011",
+      "utterance": "Would you turn on the electric heating element in the rear window?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001007",
+      "batch_id": "positive-0011",
+      "utterance": "Rear window electric defrost off.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001008",
+      "batch_id": "positive-0011",
+      "utterance": "The rear glass is fogging up; switch on its electric defroster.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001013",
+      "batch_id": "positive-0011",
+      "utterance": "Set the front passenger climate blower to level one.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001014",
+      "batch_id": "positive-0011",
+      "utterance": "Would you put the driver's climate fan on level six?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001015",
+      "batch_id": "positive-0011",
+      "utterance": "Passenger climate fan to level three.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001016",
+      "batch_id": "positive-0011",
+      "utterance": "I'd like a lot more air from the driver's vents; set the driver's blower to level seven.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001021",
+      "batch_id": "positive-0011",
+      "utterance": "Activate MAX AC mode for both the driver and front passenger zones.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001022",
+      "batch_id": "positive-0011",
+      "utterance": "Would you take both front climate zones out of maximum cooling mode?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001023",
+      "batch_id": "positive-0011",
+      "utterance": "MAX AC on for both front zones.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001024",
+      "batch_id": "positive-0011",
+      "utterance": "The cabin has cooled enough; disable MAX AC for the two front seats.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001029",
+      "batch_id": "positive-0011",
+      "utterance": "Deactivate maximum defrost for the driver and front passenger zones.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001030",
+      "batch_id": "positive-0011",
+      "utterance": "Would you activate MAX defrost mode for both front climate zones?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001031",
+      "batch_id": "positive-0011",
+      "utterance": "Both front zones' MAX defrost off.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001032",
+      "batch_id": "positive-0011",
+      "utterance": "The glass needs clearing quickly; enable MAX defrost for the climate system serving both front seats.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001037",
+      "batch_id": "positive-0011",
+      "utterance": "Power off the climate control system for the two front seats.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001038",
+      "batch_id": "positive-0011",
+      "utterance": "Would you switch on the HVAC unit serving the driver and front passenger?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001039",
+      "batch_id": "positive-0011",
+      "utterance": "Both front zones' HVAC power on.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001040",
+      "batch_id": "positive-0011",
+      "utterance": "The temperature feels fine without the climate system; switch off its power for both front seats.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001045",
+      "batch_id": "positive-0011",
+      "utterance": "Set the left rear seat heater to level three.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001047",
+      "batch_id": "positive-0011",
+      "utterance": "Passenger seat heat to level two.",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger seat can be ambiguous when rear seats are supported. Suggested: Front passenger seat heat to level two.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001048",
+      "batch_id": "positive-0011",
+      "utterance": "My driver's seat is warm enough now; switch its seat heater off.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001053",
+      "batch_id": "positive-0011",
+      "utterance": "Configure the right rear seat ventilation at level three.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001054",
+      "batch_id": "positive-0011",
+      "utterance": "Would you switch off the ventilation in the left rear seat?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001055",
+      "batch_id": "positive-0011",
+      "utterance": "Driver's seat ventilation level one.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001056",
+      "batch_id": "positive-0011",
+      "utterance": "The front passenger would like some airflow through the seat; set its ventilation to level two.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001061",
+      "batch_id": "positive-0011",
+      "utterance": "Disable the steering wheel heating.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001062",
+      "batch_id": "positive-0011",
+      "utterance": "Would you set steering wheel heating to level three?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001063",
+      "batch_id": "positive-0011",
+      "utterance": "Heated steering wheel, level three.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001064",
+      "batch_id": "positive-0011",
+      "utterance": "My hands aren't cold anymore; turn the heated steering wheel off.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001069",
+      "batch_id": "positive-0011",
+      "utterance": "Select Fahrenheit as the displayed temperature unit.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001070",
+      "batch_id": "positive-0011",
+      "utterance": "Would you set the climate temperature display to Celsius?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001071",
+      "batch_id": "positive-0011",
+      "utterance": "Temperature display in Fahrenheit, please.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001072",
+      "batch_id": "positive-0011",
+      "utterance": "I'd like to read the temperature on the familiar metric scale; select Celsius for the display.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001077",
+      "batch_id": "positive-0011",
+      "utterance": "Set the front passenger climate setpoint to sixteen degrees Celsius.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001078",
+      "batch_id": "positive-0011",
+      "utterance": "Would you adjust the driver's target temperature to twenty-two degrees Celsius?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001079",
+      "batch_id": "positive-0011",
+      "utterance": "Front passenger setpoint, eighteen Celsius.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001080",
+      "batch_id": "positive-0012",
+      "utterance": "I'd like it a little more comfortable on the driver's side; set the driver's climate temperature to 24 degrees Celsius.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001085",
+      "batch_id": "positive-0012",
+      "utterance": "Select the on position of the right rear footwell light switch.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001086",
+      "batch_id": "positive-0012",
+      "utterance": "Would you set the left rear footwell light switch to off?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001087",
+      "batch_id": "positive-0012",
+      "utterance": "Switch driver's footwell light on.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001088",
+      "batch_id": "positive-0012",
+      "utterance": "The glow near the front passenger's feet is distracting; set that footwell light switch to off.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001093",
+      "batch_id": "positive-0012",
+      "utterance": "Engage the child lock on the left rear window controls.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001094",
+      "batch_id": "positive-0012",
+      "utterance": "Would you disable the child lock on the right rear window?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001095",
+      "batch_id": "positive-0012",
+      "utterance": "Release left rear window child lock.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001096",
+      "batch_id": "positive-0012",
+      "utterance": "I don't want the child in the right rear seat playing with the window controls; engage that window's child lock.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001101",
+      "batch_id": "positive-0012",
+      "utterance": "Roll the front passenger window all the way up.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001102",
+      "batch_id": "positive-0012",
+      "utterance": "Would you put the driver's window at position sixty-one?",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Position sixty-one lacks an explicit synthetic raw unit. Suggested: Would you set the driver's window to raw position sixty-one?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001103",
+      "batch_id": "positive-0012",
+      "utterance": "Set left rear window position to fifty-seven.",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Position fifty-seven lacks an explicit synthetic raw unit. Suggested: Set the left rear window to raw position fifty-seven.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001104",
+      "batch_id": "positive-0012",
+      "utterance": "I'd like a little fresh air in the back; set the right rear window's position value to twenty-one.",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Fresh-air motivation and unspecified position units may suggest opening percentage. Suggested: I'd like a little fresh air in the back; set the right rear window to raw position twenty-one.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001109",
+      "batch_id": "positive-0012",
+      "utterance": "Check the actual on or off state of the interior lights.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001110",
+      "batch_id": "positive-0012",
+      "utterance": "Can you tell if the lights in the cabin are illuminated right now?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001111",
+      "batch_id": "positive-0012",
+      "utterance": "Interior lights currently lit?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001112",
+      "batch_id": "positive-0012",
+      "utterance": "I need to find my glasses in the cabin; are the interior lights actually on at the moment?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001117",
+      "batch_id": "positive-0012",
+      "utterance": "Read the mode currently selected on the cabin light switch.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001118",
+      "batch_id": "positive-0012",
+      "utterance": "Would you tell me which position the interior light switch is set to?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001119",
+      "batch_id": "positive-0012",
+      "utterance": "What's the cabin lamp switch set to?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001120",
+      "batch_id": "positive-0012",
+      "utterance": "The interior lights seem to behave differently today; what setting is selected on their switch?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001125",
+      "batch_id": "positive-0012",
+      "utterance": "Identify the vehicle's configured distance display unit.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001126",
+      "batch_id": "positive-0012",
+      "utterance": "Can you check whether the distance display uses miles or kilometers?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001127",
+      "batch_id": "positive-0012",
+      "utterance": "Miles or kilometers on the distance display?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001128",
+      "batch_id": "positive-0012",
+      "utterance": "I'm not used to the distance numbers I'm seeing; tell me which unit is selected for the display.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001133",
+      "batch_id": "positive-0012",
+      "utterance": "Check the child safety lock state of the right rear door.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001134",
+      "batch_id": "positive-0012",
+      "utterance": "Can you tell if the left rear door's child safety lock is engaged?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001135",
+      "batch_id": "positive-0012",
+      "utterance": "Right rear door child safety lock active?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001136",
+      "batch_id": "positive-0012",
+      "utterance": "Before the child gets in on the left in the back, check whether that rear door's child lock is on.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001141",
+      "batch_id": "positive-0012",
+      "utterance": "Tell me the current lock status of the front passenger door.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001142",
+      "batch_id": "positive-0012",
+      "utterance": "Can you check whether the door on the left side of the back seat is locked?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001143",
+      "batch_id": "positive-0012",
+      "utterance": "Driver's door lock status?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001144",
+      "batch_id": "positive-0012",
+      "utterance": "I want to make sure the luggage on the right rear seat is secure; is that rear door locked?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001149",
+      "batch_id": "positive-0012",
+      "utterance": "Tell me how far the front passenger door is currently open.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001150",
+      "batch_id": "positive-0012",
+      "utterance": "Would you check the extent to which the driver's door is open?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001151",
+      "batch_id": "positive-0012",
+      "utterance": "Left rear door opening position?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001152",
+      "batch_id": "positive-0012",
+      "utterance": "I'm concerned that the right rear door isn't fully shut; how far open is it?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001157",
+      "batch_id": "positive-0012",
+      "utterance": "Read the current engine coolant temperature value.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001158",
+      "batch_id": "positive-0012",
+      "utterance": "Can you tell me the temperature of the coolant in the engine right now?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001159",
+      "batch_id": "positive-0012",
+      "utterance": "Engine coolant temperature now?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001160",
+      "batch_id": "positive-0012",
+      "utterance": "I'm keeping an eye on engine warm-up; tell me the current coolant temperature.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001165",
+      "batch_id": "positive-0012",
+      "utterance": "Check the present level of the engine oil.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001166",
+      "batch_id": "positive-0012",
+      "utterance": "Can you tell me the engine oil's current level?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001167",
+      "batch_id": "positive-0012",
+      "utterance": "Engine oil level now?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001168",
+      "batch_id": "positive-0012",
+      "utterance": "Before I arrange a service, I'd like to know the engine oil level at present.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001173",
+      "batch_id": "positive-0012",
+      "utterance": "Tell me the current ambient air temperature outside the vehicle.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001174",
+      "batch_id": "positive-0012",
+      "utterance": "Would you check what temperature the car is measuring outside?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001175",
+      "batch_id": "positive-0012",
+      "utterance": "Temperature outside the car now?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001176",
+      "batch_id": "positive-0012",
+      "utterance": "I'm about to step out and want to dress appropriately; what's the temperature of the air outside the car?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001181",
+      "batch_id": "positive-0012",
+      "utterance": "Tell me the unit currently selected for displaying EV battery energy.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001182",
+      "batch_id": "positive-0012",
+      "utterance": "Can you check which energy unit the battery display is configured to use?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001183",
+      "batch_id": "positive-0013",
+      "utterance": "Which unit is the battery energy display using?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001184",
+      "batch_id": "positive-0013",
+      "utterance": "I want to make sense of the energy figure on the display; what battery energy unit is selected?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001189",
+      "batch_id": "positive-0013",
+      "utterance": "Read out the battery's remaining usable energy in watt-hours.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001190",
+      "batch_id": "positive-0013",
+      "utterance": "Can you check the amount of usable energy left in the battery, measured in watt-hours?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001191",
+      "batch_id": "positive-0013",
+      "utterance": "How many usable watt-hours are left in the battery?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001192",
+      "batch_id": "positive-0013",
+      "utterance": "Before I budget energy for the next trip, tell me the battery's remaining usable energy in watt-hours.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001197",
+      "batch_id": "positive-0013",
+      "utterance": "Read the percentage selected as the battery's charge limit.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001198",
+      "batch_id": "positive-0013",
+      "utterance": "Can you tell me the maximum percentage the battery is configured to charge to?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001199",
+      "batch_id": "positive-0013",
+      "utterance": "What percent is the charge cap set to?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001200",
+      "batch_id": "positive-0013",
+      "utterance": "I want to check whether the car is set to stop charging early; what's the configured charge limit percentage?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001205",
+      "batch_id": "positive-0013",
+      "utterance": "Check the connection state of the vehicle's charging plug.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001206",
+      "batch_id": "positive-0013",
+      "utterance": "Would you see if the charging cable is physically connected to the car?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001207",
+      "batch_id": "positive-0013",
+      "utterance": "Charging plug connected to the car?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001208",
+      "batch_id": "positive-0013",
+      "utterance": "I'm checking the car before leaving; is the charging connector still attached?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001213",
+      "batch_id": "positive-0013",
+      "utterance": "Read the EV's reported charging status.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001214",
+      "batch_id": "positive-0013",
+      "utterance": "Can you check how the charging session is progressing right now?",
+      "disposition": "rewrite_recommended",
+      "reason_code": "charging_state_ambiguity",
+      "note": "How charging is progressing can mean charge percentage, time remaining, or charging state. Suggested: Can you check the current reported charging state of the EV?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001215",
+      "batch_id": "positive-0013",
+      "utterance": "Battery charging state now?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001216",
+      "batch_id": "positive-0013",
+      "utterance": "I'm not sure whether the charge is progressing or has stopped; tell me the current charging state.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001221",
+      "batch_id": "positive-0013",
+      "utterance": "Read out the estimated remaining duration of the charging session.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001222",
+      "batch_id": "positive-0013",
+      "utterance": "Can you check how much longer the battery is expected to take to finish charging?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001223",
+      "batch_id": "positive-0013",
+      "utterance": "Estimated time until charge completion?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001224",
+      "batch_id": "positive-0013",
+      "utterance": "I'm trying to plan when to come back to the car; how much longer is charging expected to take?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001229",
+      "batch_id": "positive-0013",
+      "utterance": "Read out the present total usable battery capacity in watt-hours.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001230",
+      "batch_id": "positive-0013",
+      "utterance": "Can you tell me how many watt-hours the battery can currently hold as usable energy when fully charged?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001231",
+      "batch_id": "positive-0013",
+      "utterance": "Current total usable battery capacity in watt-hours?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001232",
+      "batch_id": "positive-0013",
+      "utterance": "I'm interested in how much usable energy the battery can hold nowadays, not how much is left; tell me its full usable capacity in watt-hours.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001237",
+      "batch_id": "positive-0013",
+      "utterance": "Read the current hazard warning light state.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001238",
+      "batch_id": "positive-0013",
+      "utterance": "Can you check whether the emergency flashers are currently operating?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001239",
+      "batch_id": "positive-0013",
+      "utterance": "Hazard warning lights flashing now?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001240",
+      "batch_id": "positive-0013",
+      "utterance": "Before I get out, I want to know whether the car's hazard warning flashers are on.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001245",
+      "batch_id": "positive-0013",
+      "utterance": "Check whether the driver's head-up display feature is enabled.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001246",
+      "batch_id": "positive-0013",
+      "utterance": "Can you tell if the head-up display setting for the driver's seat is on?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001247",
+      "batch_id": "positive-0013",
+      "utterance": "Is the driver-side HUD enabled?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001248",
+      "batch_id": "positive-0013",
+      "utterance": "I want to understand why the projected display is missing; check whether the driver's HUD feature is enabled.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001253",
+      "batch_id": "positive-0013",
+      "utterance": "Read the actual on or off state of the headlights.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001254",
+      "batch_id": "positive-0013",
+      "utterance": "Can you check if the car's headlamps are currently illuminated?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001255",
+      "batch_id": "positive-0013",
+      "utterance": "Headlights currently illuminated?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001256",
+      "batch_id": "positive-0013",
+      "utterance": "The light outside has changed; I want to know whether our headlamps are lit now.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001261",
+      "batch_id": "positive-0013",
+      "utterance": "Check the actual illumination state of the high beam lights.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001262",
+      "batch_id": "positive-0013",
+      "utterance": "Can you tell whether the high beam headlights are currently lit?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001263",
+      "batch_id": "positive-0013",
+      "utterance": "High beam lamps lit now?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001264",
+      "batch_id": "positive-0013",
+      "utterance": "I'm trying to work out why the road is so brightly illuminated; are our high beams on at the moment?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001269",
+      "batch_id": "positive-0013",
+      "utterance": "Check the air conditioning compressor enable setting for the two front climate zones.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001270",
+      "batch_id": "positive-0013",
+      "utterance": "Can you tell whether the compressor setting for the driver and front passenger climate zones is on?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001271",
+      "batch_id": "positive-0013",
+      "utterance": "AC enabled for the two front climate zones?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001272",
+      "batch_id": "positive-0013",
+      "utterance": "I'd like to know whether we're using the compressor rather than just the fan; is the AC setting on for both front seats?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001277",
+      "batch_id": "positive-0013",
+      "utterance": "Check the automatic climate mode setting for the climate controller serving both front seats.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001278",
+      "batch_id": "positive-0013",
+      "utterance": "Can you tell if automatic climate mode is selected for the two front zones?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001279",
+      "batch_id": "positive-0013",
+      "utterance": "Is auto climate mode enabled for both front seats?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001280",
+      "batch_id": "positive-0013",
+      "utterance": "The fan speed seems to be changing on its own; is the automatic climate setting active for both front zones?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001285",
+      "batch_id": "positive-0013",
+      "utterance": "Check whether the front windshield's airflow-based defrost function is enabled.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001381",
+      "batch_id": "positive-0014",
+      "utterance": "Read the front passenger climate target temperature in Celsius.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001382",
+      "batch_id": "positive-0014",
+      "utterance": "Would you check the temperature setpoint selected for the driver's zone?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001383",
+      "batch_id": "positive-0014",
+      "utterance": "Driver climate target in Celsius?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001384",
+      "batch_id": "positive-0014",
+      "utterance": "Before I make it cooler for the front passenger, tell me the current target temperature for that zone.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000526",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Could you set the front passenger's temperature to 22 degrees Celsius?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000528",
+      "batch_id": "positive-stress-0001",
+      "utterance": "I'd like it a little cozier; set the driver's temperature to 28 degrees Celsius.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000549",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Close the right rear window all the way.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000551",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Driver's window position to 50, please.",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Position 50 could be interpreted as opening percentage. Suggested: Driver's window raw position to 50, please.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001046",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Would you turn off the right rear seat heater?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000496",
+      "batch_id": "positive-stress-0001",
+      "utterance": "I'd rather not have the extra heat, so turn off the left rear seat heater.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000421",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Turn off the air conditioning for both front seats.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000423",
+      "batch_id": "positive-stress-0001",
+      "utterance": "AC on for both front seats.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000374",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Could you switch the cabin light setting to off?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000928",
+      "batch_id": "positive-stress-0001",
+      "utterance": "I'd like to keep the cabin lights on, so set the light switch to on.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000357",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Pull over safely at the roadside.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000359",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Stay in this lane.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000342",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Could you change our destination to Maple Plaza and go via Willow Park, then Cedar Library?",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000344",
+      "batch_id": "positive-stress-0001",
+      "utterance": "I'd rather end up at Cedar Library; change the destination and go through Maple Plaza first, then Willow Park.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000349",
+      "batch_id": "positive-stress-0001",
+      "utterance": "Set a new route to x ten, y twenty, via x fifty, y sixty, then x thirty, y forty.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000351",
+      "batch_id": "positive-stress-0001",
+      "utterance": "New route to x fifty, y sixty, via x thirty, y forty, then x ten, y twenty.",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation, polarity and supplied arguments align with frozen request; full-profile alternative interpretations and independent adjudication remain pending.",
+      "final_accepted": false
+    }
+  ],
+  "limitations": [
+    "No full-profile blind inference.",
+    "No changes to raw or gold labels.",
+    "No private holdout leakage audit.",
+    "Wording recommendations are not proof of label error."
+  ]
+}
