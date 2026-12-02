@@ -1,0 +1,1090 @@
+{
+  "version": 1,
+  "source_commit": "782531499503a27ca09a5ff070d4779d981e0f43",
+  "status": "provisional_partial_review",
+  "method": "Same-assistant non-blind review of displayed source utterances against matching frozen teacher request records, including intent, required area/value, polarity, units, explicit place text and waypoint order. Not a full-profile independent reverse-inference review.",
+  "scope": {
+    "frozen_requests": [
+      "positive-frozen-001.json",
+      "positive-frozen-002.json",
+      "positive-frozen-003.json"
+    ],
+    "english_requests": [
+      "positive-english-001.json",
+      "positive-english-002.json",
+      "positive-english-003.json",
+      "positive-english-004.json"
+    ],
+    "raw_batches": [
+      "positive-0014",
+      "positive-0015"
+    ],
+    "matched_records": 149,
+    "excluded": "Only matched English rows listed in this ledger; no claim for other rows."
+  },
+  "summary": {
+    "reviewed": 149,
+    "retain_provisional": 148,
+    "rewrite_recommended": 1,
+    "final_accepted": 0
+  },
+  "cumulative_positive_with_partial_v1": {
+    "reviewed": 183,
+    "total": 828,
+    "retain_provisional": 181,
+    "rewrite_recommended": 2,
+    "unreviewed": 645,
+    "final_accepted": 0
+  },
+  "rows": [
+    {
+      "request_id": "train-20261201-001286",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001287",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001288",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001293",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001294",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001295",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001296",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001301",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001302",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001303",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001304",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001309",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001310",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001311",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001312",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001317",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001318",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001319",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001320",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001325",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001326",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001327",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001328",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001333",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001334",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001335",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001336",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001341",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001342",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001343",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001344",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001349",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001350",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001351",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001352",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001357",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001358",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001359",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001360",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001365",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001366",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001367",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001368",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001373",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001374",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001375",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001376",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001389",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001390",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001391",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001392",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001397",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001398",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001399",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001400",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001405",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001406",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001407",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001408",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001413",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001414",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001415",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001416",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001421",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001422",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001423",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001424",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001429",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001430",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001431",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001432",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001437",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001438",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001439",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001440",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001445",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001446",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001447",
+      "disposition": "rewrite_recommended",
+      "reason_code": "destination_intent_ambiguity",
+      "note": "'New destination' may refer to replacing an existing destination; frozen intent is SET_DESTINATION, not CHANGE_DESTINATION. Proposed: Start a new trip to Maple Plaza via Silverleaf Museum and then Cedar Library. Keep waypoint order; no gold or raw modification.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001448",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001453",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001454",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001455",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001456",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001461",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001462",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001463",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001464",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001469",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001470",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001471",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001472",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001477",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001478",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001479",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001480",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001485",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001486",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001487",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001488",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001493",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001494",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001495",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001496",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001501",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001502",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001503",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001504",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001509",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001510",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001511",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001512",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001517",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001518",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001519",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001520",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001525",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001526",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001527",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001528",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001533",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001534",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001535",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001536",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001541",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001542",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001543",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001544",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001549",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001550",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001551",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001552",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001557",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001558",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001559",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001560",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001565",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001566",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001567",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001568",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001573",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001574",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001575",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001576",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001581",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001582",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001583",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001584",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001589",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001590",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed operation and explicitly requested argument(s), if any, align with the frozen teacher packet; full candidate-schema alternatives and independent adjudication still pending.",
+      "final_accepted": false
+    }
+  ],
+  "limitations": [
+    "No independent reviewer or private holdout audit.",
+    "No full-profile ambiguity certification.",
+    "No raw utterance or gold-label modifications.",
+    "Lexical CI pass is structural evidence only; no similarity pair counts obtained here."
+  ]
+}
