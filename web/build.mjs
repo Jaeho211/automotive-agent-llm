@@ -2,7 +2,7 @@ import {readFileSync,writeFileSync,mkdirSync} from "node:fs";
 import {resolve,dirname} from "node:path";
 import {fileURLToPath} from "node:url";
 import {execFileSync} from "node:child_process";
-export function makeData(read) {
+export function makeData(read, validated) {
   const split=read("benchmarks/phase1.3/tool-split.json"), policy=read("benchmarks/phase1.3/policy.json");
   const pilot=read("benchmarks/phase1.3/pilot-summary.json");
   const review=read("selection/phase1.1/property-review.json");
@@ -59,8 +59,10 @@ export function makeData(read) {
   const generation={raw_positive_slots:progress.raw_positive_slots,raw_negative_slots:progress.raw_negative_slots,positive_tool_coverage:progress.positive_tool_coverage,latest_batch_provisional_pass:progress.latest_batch_provisional_pass,latest_batch_review_needed:progress.latest_batch_review_needed,stress_slots:progress.stress_slots,stress_provisional_pass:progress.stress_provisional_pass,stress_review_needed:progress.stress_review_needed,final_accepted:progress.final_accepted};
   const negativeVerification=read("training/phase1.5/negative-verification.json");
   assert(negativeVerification.pilot.negative===tiers.find(t=>t.id==="pilot").no_call&&negativeVerification.main.negative===tiers.find(t=>t.id==="main").no_call,"negative plan mismatch");
-  assert(negativeVerification.validated.positive===generation.raw_positive_slots&&negativeVerification.validated.negative===generation.raw_negative_slots&&negativeVerification.validated.final_accepted===0,"structural summary mismatch");
-  const negativePlan={pilot:{count:negativeVerification.pilot.negative,by_category:negativeVerification.pilot.by_category,by_language:negativeVerification.pilot.by_language},main:{count:negativeVerification.main.negative,by_category:negativeVerification.main.by_category,by_language:negativeVerification.main.by_language},structural_pass:negativeVerification.validated.rows};
+  // The committed verification snapshot can lag raw batch generation. Use the
+  // validator result from this exact checkout, not the historical snapshot.
+  assert(validated?.status==="structural_pass_only"&&validated.positive===generation.raw_positive_slots&&validated.negative===generation.raw_negative_slots&&validated.rows===validated.positive+validated.negative&&validated.rows===progress.raw_total_slots&&validated.final_accepted===generation.final_accepted,"current structural validation mismatch");
+  const negativePlan={pilot:{count:negativeVerification.pilot.negative,by_category:negativeVerification.pilot.by_category,by_language:negativeVerification.pilot.by_language},main:{count:negativeVerification.main.negative,by_category:negativeVerification.main.by_category,by_language:negativeVerification.main.by_language},structural_pass:validated.rows};
   const trainingSpec={positive_styles:spec.positive_styles,tiers,planner,pilot_teacher_batches:verified.pilot_teacher_batches,generation,negativePlan};
   const result={version:1,tools:rows,groups:new Set(rows.map(r=>r.group)).size,profiles:Object.keys(profileMap),tracks,api,apiSummary:{inventory:api.length,dispositions,operations:ops.operations.length,operationCounts:count(ops.operations,"operation"),domains:count(ops.operations,"domain")},catalog:{repository:lock.repository,tag:lock.tag,commit:lock.commit},pilot:{families:pilot.semantic_families,coverage:pilot.positive_tool_coverage},training:{status:"not_generated",samples:[],specification:trainingSpec},evaluation:{status:"not_measured"}};
   assert(result.groups===split.summary.groups,"group mismatch");
@@ -69,7 +71,13 @@ export function makeData(read) {
 const web=dirname(fileURLToPath(import.meta.url)),root=resolve(web,"..");
 export function build(){
   const read=p=>JSON.parse(readFileSync(resolve(root,p),"utf8"));
-  const data=makeData(read);
+  const verification=execFileSync(process.execPath,["scripts/validate_phase1_training.mjs","verify-raw","pilot"],{cwd:root,encoding:"utf8"});
+  // The frozen request check may print a status line before the JSON summary.
+  const lines=verification.trim().split(/\r?\n/);
+  const summaryStart=lines.findIndex(line=>line==="{");
+  if(summaryStart<0)throw Error("missing current structural validation summary");
+  const validated=JSON.parse(lines.slice(summaryStart).join("\n"));
+  const data=makeData(read,validated);
   data.revision=execFileSync("git",["rev-parse","HEAD"],{cwd:root,encoding:"utf8"}).trim();
   // Embed JSON safely inside an inert script element; no remote assets or fetch.
   const safe=JSON.stringify(data).replace(/</g,"\\u003c").replace(/\u2028/g,"\\u2028").replace(/\u2029/g,"\\u2029");
