@@ -1,0 +1,4264 @@
+{
+  "version": 1,
+  "source_commit": "a63620e2233f47b328470be7fee89bfbf9959a0b",
+  "scope": "English pilot positives only",
+  "status": "provisional_review_complete_initial_packet_replay_pending",
+  "review_method": "Same-assistant non-blind semantic comparison of 812 raw English positives against stored original teacher records, grouped by intent and explicitly supplied arguments. First 16 raw English positives inspected but original packet not tracked; planner replay verifies inferred read intents and areas separately. Rewrite recommendations are not automatic relabeling or final acceptance.",
+  "summary": {
+    "total": 828,
+    "raw_utterances_inspected": 828,
+    "stored_packet_comparisons": 812,
+    "retain_provisional": 782,
+    "retain_pending_packet_replay": 16,
+    "rewrite_recommended": 30,
+    "final_accepted": 0,
+    "by_reason": {
+      "compressor_vs_hvac": 8,
+      "area_precision": 9,
+      "tool_precision": 2,
+      "display_unit_vs_read": 1,
+      "raw_position_unit": 6,
+      "charging_state_vs_time": 2,
+      "destination_intent": 1,
+      "map_pose_precision": 1
+    }
+  },
+  "policy": "Phase 1 single-turn exactly one tool call; preserve explicit area, value, intent, optional argument order and read/write distinction. Numeric window position setters require explicit synthetic raw unit; fully open/closed and position read requests need no synthetic numeric unit. Do not force technical terms where ordinary spoken intent is already unambiguous.",
+  "limitations": [
+    "Original first positive request packet is not tracked; CI must compare inferred intents and values with frozen planner.",
+    "No independent blind adjudication, semantic embedding or private holdout leakage evaluation; no model evaluation.",
+    "Suggested utterances are not applied and have not undergone duplicate or final semantic validation."
+  ],
+  "rows": [
+    {
+      "request_id": "train-20261201-000005",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000006",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000007",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000008",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000013",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000014",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000015",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000016",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000021",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000022",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000023",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000024",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000029",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000030",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000031",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000032",
+      "disposition": "retain_pending_packet_replay",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000037",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000038",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000039",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000040",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000045",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000046",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000047",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000048",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000053",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000054",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000055",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000056",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000061",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000062",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000063",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000064",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000069",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000070",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000071",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000072",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000077",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000078",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000079",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000080",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000085",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000086",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000087",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000088",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000093",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000094",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000095",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000096",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000101",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000102",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000103",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000104",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000109",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000110",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000111",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000112",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000117",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000118",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000119",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000120",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000125",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000126",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000127",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000128",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000133",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000134",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000135",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000136",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000141",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000142",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000143",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000144",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000149",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000150",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000151",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000152",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000157",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000158",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000159",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000160",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000165",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000166",
+      "disposition": "rewrite_recommended",
+      "reason_code": "compressor_vs_hvac",
+      "note": "A/C setting may mean HVAC power.",
+      "suggested_utterance": "Could you see if the A/C compressor setting for both front seats is on?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000167",
+      "disposition": "rewrite_recommended",
+      "reason_code": "compressor_vs_hvac",
+      "note": "A/C enabled is not explicitly compressor enable.",
+      "suggested_utterance": "Both front seats' A/C compressor enabled?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000168",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000173",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000174",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000175",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000176",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000181",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000182",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000183",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000184",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000189",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000190",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000191",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000192",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000197",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000198",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000199",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000200",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000205",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000206",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000207",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger-side does not explicitly identify front row.",
+      "suggested_utterance": "What's the front passenger's fan level?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000208",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000213",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000214",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000215",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000216",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000221",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000222",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000223",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000224",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000229",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000230",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000231",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000232",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000237",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000238",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000239",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000240",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000245",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000246",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000247",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000248",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000253",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000254",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000255",
+      "disposition": "rewrite_recommended",
+      "reason_code": "tool_precision",
+      "note": "Wheel heater should explicitly identify steering wheel.",
+      "suggested_utterance": "What's the steering wheel heater level?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000256",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000261",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000262",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000263",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000264",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger side may include rear.",
+      "suggested_utterance": "The front passenger side feels cooler than expected; what temperature is the sensor measuring in that climate zone?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000269",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000270",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000271",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000272",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000277",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000278",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000279",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger side does not explicitly identify front zone.",
+      "suggested_utterance": "Front passenger target temperature?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000280",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000285",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000286",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000287",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000288",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000293",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000294",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000295",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000296",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000301",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000302",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000303",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000304",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000309",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000310",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000311",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000312",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000317",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000318",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000319",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000320",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000325",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000326",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000327",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000328",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000333",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000334",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000335",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000336",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000341",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000342",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000343",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000344",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000349",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000350",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000351",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000352",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000357",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000358",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000359",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000360",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000365",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000366",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000367",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000368",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000373",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000374",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000375",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000376",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000381",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000382",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000383",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000384",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000389",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000390",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000391",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000392",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000397",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000398",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000399",
+      "disposition": "rewrite_recommended",
+      "reason_code": "display_unit_vs_read",
+      "note": "Show energy in Wh can mean reading energy rather than setting its display unit.",
+      "suggested_utterance": "Battery energy display unit to watt-hours.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000400",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000405",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000406",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000407",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000408",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000413",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000414",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000415",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000416",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000421",
+      "disposition": "rewrite_recommended",
+      "reason_code": "compressor_vs_hvac",
+      "note": "Turning off air conditioning could mean HVAC power.",
+      "suggested_utterance": "Switch off the A/C compressor for both front seats.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000422",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000423",
+      "disposition": "rewrite_recommended",
+      "reason_code": "compressor_vs_hvac",
+      "note": "A/C on may mean HVAC power.",
+      "suggested_utterance": "Front seats' A/C compressor on.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000424",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000429",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000430",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000431",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000432",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000437",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000438",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000439",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000440",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000445",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000446",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000447",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000448",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000453",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000454",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000455",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000456",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000461",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000462",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000463",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000464",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000469",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000470",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000471",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000472",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000477",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000478",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000479",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000480",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000485",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000486",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000487",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000488",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000493",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000494",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000495",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000496",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000501",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000502",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000503",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000504",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000509",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000510",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000511",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000512",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000517",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000518",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000519",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000520",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000525",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000526",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000527",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger alone is underspecified for the front passenger area.",
+      "suggested_utterance": "Set front passenger temperature to 26 Celsius.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000528",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000533",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000534",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000535",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000536",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000541",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000542",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000543",
+      "disposition": "rewrite_recommended",
+      "reason_code": "tool_precision",
+      "note": "Explicitly identify the window child lock rather than generic window control unlock.",
+      "suggested_utterance": "Right rear window child lock, release it.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000544",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000549",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000550",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000551",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicitly identify raw position rather than assumed percentage.",
+      "suggested_utterance": "Driver's window raw position to fifty, please.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000552",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000557",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000558",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000559",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000560",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000565",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000566",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000567",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000568",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000573",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000574",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000575",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000576",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000581",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000582",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000583",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000584",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000589",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000590",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000591",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000592",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000597",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000598",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000599",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000600",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000605",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000606",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000607",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000608",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000613",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000614",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000615",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000616",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000621",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000622",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000623",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000624",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000629",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000630",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000631",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000632",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000637",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000638",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000639",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000640",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000645",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000646",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000647",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000648",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000653",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000654",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000655",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000656",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000661",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000662",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000663",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000664",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000669",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000670",
+      "disposition": "rewrite_recommended",
+      "reason_code": "charging_state_vs_time",
+      "note": "Time left on this charge could mean battery runtime rather than charge completion.",
+      "suggested_utterance": "Would you check how much longer it will take to finish charging?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000671",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000672",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000677",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000678",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000679",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000680",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000685",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000686",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000687",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000688",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000693",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000694",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000695",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000696",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000701",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000702",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000703",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000704",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000709",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000710",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000711",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000712",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000717",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000718",
+      "disposition": "rewrite_recommended",
+      "reason_code": "compressor_vs_hvac",
+      "note": "A/C setting should identify compressor.",
+      "suggested_utterance": "Would you check whether the A/C compressor is enabled for both front seats?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000719",
+      "disposition": "rewrite_recommended",
+      "reason_code": "compressor_vs_hvac",
+      "note": "A/C setting may mean HVAC power.",
+      "suggested_utterance": "Both front zones' A/C compressor setting on?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000720",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000725",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000726",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Name front passenger explicitly in the combined area.",
+      "suggested_utterance": "Would you check whether the driver and front passenger climate zones are in automatic mode?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000727",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000728",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000733",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000734",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000735",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000736",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000741",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000742",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000743",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000744",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000749",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000750",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000751",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000752",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000757",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000758",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000759",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000760",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000765",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000766",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000767",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000768",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000773",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000774",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000775",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000776",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000781",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000782",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000783",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000784",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000789",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000790",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000791",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000792",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000797",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000798",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000799",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000800",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000805",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000806",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000807",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000808",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000813",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000814",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000815",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger-side does not explicitly identify front row.",
+      "suggested_utterance": "Front passenger measured air temperature?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000816",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000821",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000822",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000823",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000824",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000829",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000830",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000831",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000832",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000837",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000838",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000839",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000840",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000845",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000846",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000847",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000848",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000853",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000854",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000855",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000856",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000861",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000862",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000863",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000864",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000869",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000870",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000871",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000872",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000877",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000878",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000879",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000880",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000885",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000886",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000887",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000888",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000893",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000894",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000895",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000896",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000901",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000902",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000903",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000904",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000909",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000910",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000911",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000912",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000917",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000918",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000919",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000920",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000925",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000926",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000927",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000928",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000933",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000934",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000935",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000936",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000941",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000942",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000943",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000944",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000949",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000950",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000951",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000952",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000957",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000958",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000959",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000960",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000965",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000966",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000967",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000968",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000973",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000974",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000975",
+      "disposition": "rewrite_recommended",
+      "reason_code": "compressor_vs_hvac",
+      "note": "A/C setting off could disable HVAC power.",
+      "suggested_utterance": "Both front zones' A/C compressor off, please.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000976",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000981",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000982",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000983",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000984",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000989",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000990",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000991",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000992",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000997",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000998",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000999",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001000",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001005",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001006",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001007",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001008",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001013",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001014",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001015",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger area should be front passenger.",
+      "suggested_utterance": "Front passenger climate fan to level three.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001016",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001021",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001022",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001023",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001024",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001029",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001030",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001031",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001032",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001037",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001038",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001039",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001040",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001045",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001046",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001047",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger seat could refer to another seat.",
+      "suggested_utterance": "Front passenger seat heat to level two.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001048",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001053",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001054",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001055",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001056",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001061",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001062",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001063",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001064",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001069",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001070",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001071",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001072",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001077",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001078",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001079",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001080",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001085",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001086",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001087",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001088",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001093",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001094",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001095",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001096",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001101",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001102",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Specify raw position value 61.",
+      "suggested_utterance": "Would you put the driver's window at a raw position of sixty-one?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001103",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Specify raw position value 57.",
+      "suggested_utterance": "Left rear window raw position to fifty-seven.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001104",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Specify raw position value 21.",
+      "suggested_utterance": "I'd like a little fresh air in the back; set the right rear window's raw position to twenty-one.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001109",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001110",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001111",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001112",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001117",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001118",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001119",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001120",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001125",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001126",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001127",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001128",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001133",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001134",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001135",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001136",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001141",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001142",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001143",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001144",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001149",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001150",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001151",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001152",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001157",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001158",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001159",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001160",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001165",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001166",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001167",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001168",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001173",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001174",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001175",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001176",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001181",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001182",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001183",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001184",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001189",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001190",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001191",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001192",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001197",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001198",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001199",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001200",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001205",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001206",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001207",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001208",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001213",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001214",
+      "disposition": "rewrite_recommended",
+      "reason_code": "charging_state_vs_time",
+      "note": "Charging progress may refer to charge level or time remaining rather than reported state.",
+      "suggested_utterance": "Can you check what state the charging session is in right now?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001215",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001216",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001221",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001222",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001223",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001224",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001229",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001230",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001231",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001232",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001237",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001238",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001239",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001240",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001245",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001246",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001247",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001248",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001253",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001254",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001255",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001256",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001261",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001262",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001263",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001264",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001269",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001270",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001271",
+      "disposition": "rewrite_recommended",
+      "reason_code": "compressor_vs_hvac",
+      "note": "Identify compressor, not generic A/C.",
+      "suggested_utterance": "A/C compressor enabled for the two front climate zones?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001272",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001277",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001278",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001279",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001280",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001285",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001286",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001287",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001288",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001293",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001294",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001295",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001296",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001301",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001302",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001303",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001304",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001309",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001310",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001311",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001312",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001317",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001318",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001319",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001320",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001325",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001326",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001327",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001328",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001333",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001334",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001335",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001336",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001341",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001342",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001343",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001344",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001349",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001350",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001351",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001352",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001357",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001358",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001359",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001360",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001365",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001366",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001367",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001368",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001373",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001374",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001375",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001376",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001381",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001382",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001383",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001384",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001389",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001390",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001391",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001392",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001397",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001398",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001399",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001400",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001405",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001406",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001407",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001408",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001413",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001414",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001415",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001416",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001421",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001422",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001423",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001424",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001429",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001430",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001431",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001432",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001437",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001438",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001439",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001440",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001445",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001446",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001447",
+      "disposition": "rewrite_recommended",
+      "reason_code": "destination_intent",
+      "note": "New destination alone may mean replacement rather than new trip.",
+      "suggested_utterance": "Start new trip to Maple Plaza via Silverleaf Museum then Cedar Library.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001448",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001453",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001454",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001455",
+      "disposition": "rewrite_recommended",
+      "reason_code": "map_pose_precision",
+      "note": "Identify map coordinates and their x/y components explicitly.",
+      "suggested_utterance": "New map route to x ten y twenty via x thirty y forty.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001456",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001461",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001462",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001463",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001464",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001469",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001470",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001471",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001472",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001477",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001478",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001479",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001480",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001485",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001486",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001487",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001488",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001493",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001494",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001495",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001496",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001501",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001502",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001503",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001504",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001509",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001510",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001511",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001512",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001517",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001518",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001519",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001520",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001525",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001526",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001527",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001528",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001533",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001534",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001535",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001536",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001541",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001542",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001543",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001544",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001549",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001550",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001551",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001552",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001557",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001558",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001559",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001560",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001565",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001566",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001567",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001568",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001573",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001574",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001575",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001576",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Express shared front climate scope in action, not only motivation.",
+      "suggested_utterance": "It's getting quite hot in the front; enable maximum A/C mode for the front climate system.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001581",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001582",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001583",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001584",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001589",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001590",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001591",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001592",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001597",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001598",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001599",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001600",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001605",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001606",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001607",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001608",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001613",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001614",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001615",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001616",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001621",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001622",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001623",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001624",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001629",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001630",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001631",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001632",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001637",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001638",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001639",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001640",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001645",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001646",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001647",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001648",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001653",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001654",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "A position reading is normally read-only; identify requested raw position 72.",
+      "suggested_utterance": "Could you set the left rear window to a raw position of seventy-two?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001655",
+      "disposition": "retain_provisional",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001656",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Specify raw position value 83.",
+      "suggested_utterance": "I'd like plenty of outside air on the driver's side; set the driver's window to a raw position of eighty-three.",
+      "final_accepted": false
+    }
+  ]
+}
