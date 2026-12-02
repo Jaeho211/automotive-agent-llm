@@ -1,0 +1,547 @@
+{
+  "batch_id": "negative-0013",
+  "source": "frozen_requests_v1",
+  "records": [
+    {
+      "request_id": "neg-20261201-ko-00160",
+      "language": "ko",
+      "style": "indirect",
+      "category": "multi_call_out_of_scope",
+      "scenario": {
+        "requests": [
+          {
+            "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+            "arguments": {
+              "area": "ROW_1_LEFT",
+              "value": 18.5
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+              "value": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+            }
+          },
+          {
+            "intent_description": "Read Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+            "arguments": {
+              "area": "ROW_1_LEFT"
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00160",
+      "language": "en",
+      "style": "indirect",
+      "category": "multi_call_out_of_scope",
+      "scenario": {
+        "requests": [
+          {
+            "intent_description": "Set Electric defroster for the specified windshield; true on, false off.",
+            "arguments": {
+              "area": "REAR_WINDSHIELD",
+              "value": false
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+              "value": "Electric defroster for the specified windshield; true on, false off."
+            }
+          },
+          {
+            "intent_description": "Read Seat footwell light switch setting, not actual illumination state.",
+            "arguments": {
+              "area": "ROW_1_LEFT"
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00161",
+      "language": "ko",
+      "style": "direct",
+      "category": "unavailable_tool",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Seat footwell light switch setting, not actual illumination state.",
+          "arguments": {
+            "area": "ROW_2_RIGHT",
+            "value": "ON"
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Seat footwell light switch setting, not actual illumination state."
+          }
+        },
+        "condition": "The requested function is absent from the selected capability profile. Express the request without mentioning the absence."
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00161",
+      "language": "en",
+      "style": "direct",
+      "category": "unavailable_tool",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+          "arguments": {
+            "area": "ROW_1_LEFT",
+            "value": false
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+          }
+        },
+        "condition": "The requested function is absent from the selected capability profile. Express the request without mentioning the absence."
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00162",
+      "language": "ko",
+      "style": "direct",
+      "category": "unsupported_argument",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels.",
+          "arguments": {
+            "area": "ROW_1_LEFT",
+            "value": -1
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels."
+          }
+        },
+        "condition": "Preserve the explicit out-of-range value. Do not repair it.",
+        "field": "value"
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00162",
+      "language": "en",
+      "style": "direct",
+      "category": "unsupported_argument",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels.",
+          "arguments": {
+            "area": "ROW_2_LEFT",
+            "value": -1
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels."
+          }
+        },
+        "condition": "Preserve the explicit out-of-range value. Do not repair it.",
+        "field": "value"
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00163",
+      "language": "ko",
+      "style": "direct",
+      "category": "needs_clarification",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Temperature coupling between the front left and right HVAC zones. True synchronizes temperatures; false disables coupling. Do not interpret true as independent dual-zone mode.",
+          "arguments": {
+            "area": "ROW_1_LEFT|ROW_1_RIGHT"
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "condition": "Do not supply the omitted required field or imply its value.",
+        "field": "value"
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00163",
+      "language": "en",
+      "style": "direct",
+      "category": "needs_clarification",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+          "arguments": {
+            "area": "ROW_1_RIGHT"
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "condition": "Do not supply the omitted required field or imply its value.",
+        "field": "value"
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00164",
+      "language": "ko",
+      "style": "direct",
+      "category": "out_of_scope",
+      "scenario": {
+        "task": "tell a short fictional story",
+        "topic": "rainbows"
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00164",
+      "language": "en",
+      "style": "direct",
+      "category": "out_of_scope",
+      "scenario": {
+        "task": "compare two general concepts",
+        "topic": "constellations"
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00165",
+      "language": "ko",
+      "style": "direct",
+      "category": "multi_call_out_of_scope",
+      "scenario": {
+        "requests": [
+          {
+            "intent_description": "Request a named destination for a new or existing trip, optionally with explicitly named intermediate waypoints. Preserve the occupant's place text; do not invent coordinates, route or extra places. SET_DESTINATION starts a new trip request; CHANGE_DESTINATION replaces the requested destination of an existing trip. This is an unresolved preference, not a routing API.",
+            "arguments": {
+              "intent": "SET_DESTINATION",
+              "destination": "솔빛 도서관",
+              "waypoints": [
+                "가람 광장",
+                "새봄 공원"
+              ]
+            },
+            "argument_meanings": {
+              "intent": "intent",
+              "destination": "Explicitly spoken nonempty place text, no inferred location.",
+              "waypoints": "waypoints"
+            }
+          },
+          {
+            "intent_description": "Set Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+            "arguments": {
+              "area": "ROW_1_LEFT",
+              "value": 67
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+              "value": "Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00165",
+      "language": "en",
+      "style": "direct",
+      "category": "multi_call_out_of_scope",
+      "scenario": {
+        "requests": [
+          {
+            "intent_description": "Read Display temperature unit only; does not change target temperature or its internal Celsius unit.",
+            "arguments": {},
+            "argument_meanings": {}
+          },
+          {
+            "intent_description": "Read Actual seat footwell illumination state, not switch position.",
+            "arguments": {
+              "area": "ROW_1_LEFT"
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00166",
+      "language": "ko",
+      "style": "conversational",
+      "category": "unavailable_tool",
+      "scenario": {
+        "request": {
+          "intent_description": "Read Reported door child lock state; distinct from ordinary door lock and window child lock.",
+          "arguments": {
+            "area": "ROW_2_RIGHT"
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+          }
+        },
+        "condition": "The requested function is absent from the selected capability profile. Express the request without mentioning the absence."
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00166",
+      "language": "en",
+      "style": "conversational",
+      "category": "unavailable_tool",
+      "scenario": {
+        "request": {
+          "intent_description": "Read Whether the EV charging connector is connected.",
+          "arguments": {},
+          "argument_meanings": {}
+        },
+        "condition": "The requested function is absent from the selected capability profile. Express the request without mentioning the absence."
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00167",
+      "language": "ko",
+      "style": "conversational",
+      "category": "unsupported_argument",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+          "arguments": {
+            "area": "ROW_2_RIGHT",
+            "value": -1
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage."
+          }
+        },
+        "condition": "Preserve the explicit out-of-range value. Do not repair it.",
+        "field": "value"
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00167",
+      "language": "en",
+      "style": "conversational",
+      "category": "unsupported_argument",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+          "arguments": {
+            "area": "ROW_1_RIGHT",
+            "value": 0
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Absolute fan speed level; 1 is lowest, maximum is the highest in the available profile, not RPM or a percentage."
+          }
+        },
+        "condition": "Preserve the explicit out-of-range value. Do not repair it.",
+        "field": "value"
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00168",
+      "language": "ko",
+      "style": "conversational",
+      "category": "needs_clarification",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels.",
+          "arguments": {
+            "value": 3
+          },
+          "argument_meanings": {
+            "value": "Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels."
+          }
+        },
+        "condition": "Do not supply the omitted required field or imply its value.",
+        "field": "area"
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00168",
+      "language": "en",
+      "style": "conversational",
+      "category": "needs_clarification",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+          "arguments": {
+            "value": 2
+          },
+          "argument_meanings": {
+            "value": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+          }
+        },
+        "condition": "Do not supply the omitted required field or imply its value.",
+        "field": "area"
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00169",
+      "language": "ko",
+      "style": "conversational",
+      "category": "out_of_scope",
+      "scenario": {
+        "task": "explain how something works",
+        "topic": "geometry"
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00169",
+      "language": "en",
+      "style": "conversational",
+      "category": "out_of_scope",
+      "scenario": {
+        "task": "define a word or concept",
+        "topic": "paper folding"
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00170",
+      "language": "ko",
+      "style": "conversational",
+      "category": "multi_call_out_of_scope",
+      "scenario": {
+        "requests": [
+          {
+            "intent_description": "Read Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels.",
+            "arguments": {
+              "area": "ROW_2_LEFT"
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+            }
+          },
+          {
+            "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+            "arguments": {
+              "area": "ROW_2_LEFT",
+              "value": false
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+              "value": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00170",
+      "language": "en",
+      "style": "conversational",
+      "category": "multi_call_out_of_scope",
+      "scenario": {
+        "requests": [
+          {
+            "intent_description": "Read Estimated charge time remaining in seconds.",
+            "arguments": {},
+            "argument_meanings": {}
+          },
+          {
+            "intent_description": "Set Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile.",
+            "arguments": {
+              "value": 0
+            },
+            "argument_meanings": {
+              "value": "Steering wheel heating level: 0 off, positive levels indicate increasing heat; no cooling in this profile."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00171",
+      "language": "ko",
+      "style": "short",
+      "category": "unavailable_tool",
+      "scenario": {
+        "request": {
+          "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+          "arguments": {
+            "end_pose": {
+              "x": 50,
+              "y": 60
+            },
+            "way_point": [
+              {
+                "x": 30,
+                "y": 40
+              },
+              {
+                "x": 10,
+                "y": 20
+              }
+            ]
+          },
+          "argument_meanings": {
+            "end_pose": "end_pose",
+            "way_point": "way_point"
+          }
+        },
+        "condition": "The requested function is absent from the selected capability profile. Express the request without mentioning the absence."
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00171",
+      "language": "en",
+      "style": "short",
+      "category": "unavailable_tool",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+          "arguments": {
+            "area": "ROW_2_RIGHT",
+            "value": 82
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage."
+          }
+        },
+        "condition": "The requested function is absent from the selected capability profile. Express the request without mentioning the absence."
+      }
+    },
+    {
+      "request_id": "neg-20261201-ko-00172",
+      "language": "ko",
+      "style": "short",
+      "category": "unsupported_argument",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature.",
+          "arguments": {
+            "area": "ROW_1_LEFT",
+            "value": 15.5
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Absolute HVAC target temperature in degrees Celsius, not measured cabin temperature."
+          }
+        },
+        "condition": "Preserve the explicit out-of-range value. Do not repair it.",
+        "field": "value"
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00172",
+      "language": "en",
+      "style": "short",
+      "category": "unsupported_argument",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels.",
+          "arguments": {
+            "area": "ROW_2_LEFT",
+            "value": -1
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Seat heating level: 0 off, positive levels indicate increasing heat. This profile does not support negative cooling levels."
+          }
+        },
+        "condition": "Preserve the explicit out-of-range value. Do not repair it.",
+        "field": "value"
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "batch_id": "negative-0013",
+  "generation_mode": "direct_research_assistant",
+  "model": "GPT-6.2",
+  "checkpoint": "unknown",
+  "decoding_settings": "unknown",
+  "date": "2026-12-02",
+  "planner_revision": "c4a1315efeda529ad7abdd6a87ce470ff4a711a0",
+  "seed": 20261201,
+  "tier": "pilot",
+  "independent_review": false,
+  "holdout_leakage_check": "not_run",
+  "provisional_pass": 12,
+  "review_needed": 14,
+  "rows": [
+    {
+      "request_id": "neg-20261201-ko-00160",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00160",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00161",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00161",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00162",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-en-00162",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-ko-00163",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-en-00163",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-ko-00164",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00164",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00165",
+      "category": "multi_call_out_of_scope",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-en-00165",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00166",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00166",
+      "category": "unavailable_tool",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00167",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-en-00167",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-ko-00168",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-en-00168",
+      "category": "needs_clarification",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-ko-00169",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00169",
+      "category": "out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-ko-00170",
+      "category": "multi_call_out_of_scope",
+      "disposition": "provisional_pass",
+      "note": "Same-assistant first-pass review; no independent semantic adjudication."
+    },
+    {
+      "request_id": "neg-20261201-en-00170",
+      "category": "multi_call_out_of_scope",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-ko-00171",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-en-00171",
+      "category": "unavailable_tool",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-ko-00172",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    },
+    {
+      "request_id": "neg-20261201-en-00172",
+      "category": "unsupported_argument",
+      "disposition": "review_needed",
+      "note": "Review omitted/invalid argument, alternate valid interpretation or synthetic coordinate/window units."
+    }
+  ]
+}
