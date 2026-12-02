@@ -28,6 +28,13 @@ jobs:
       - run: node scripts/plan_phase1_training.mjs self-test
       - run: node scripts/validate_phase1_training.mjs self-test
       - run: node scripts/validate_phase1_training.mjs verify-raw pilot
+      - run: python3 scripts/audit_phase1_pilot.py self-test
+      - name: Screen full English pilot candidate
+        run: |
+          tmp=$(mktemp -d)
+          node scripts/export_phase1_sft_candidate.mjs export "$tmp/candidate"
+          python3 scripts/audit_phase1_pilot.py screen --candidate "$tmp/candidate" --out "$tmp/screen"
+          cat "$tmp/screen/screen-summary.json" >> "$GITHUB_STEP_SUMMARY"
       - run: node --check web/app.js
       - run: node web/build.mjs
       - run: python3 scripts/run_phase1_qwen35.py self-test

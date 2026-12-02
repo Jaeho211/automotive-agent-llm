@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "source_commit": "f0e193915fb046bccf2ef6030477791b65724f45",
+  "scope": "positive-0016: 34 English raw utterances versus final English request packets",
+  "status": "provisional_partial_review",
+  "method": "Same-assistant non-blind intent and argument review; no independent inference or acceptance.",
+  "summary": {
+    "reviewed": 34,
+    "retain_provisional": 33,
+    "rewrite_recommended": 1,
+    "positive_total": 828,
+    "final_accepted": 0
+  },
+  "rows": [
+    {
+      "request_id": "train-20261201-001591",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001592",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001597",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001598",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001599",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001600",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001605",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001606",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001607",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001608",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001613",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001614",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001615",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001616",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001621",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001622",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001623",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001624",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001629",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001630",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001631",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001632",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001637",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001638",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001639",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001640",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001645",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001646",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001647",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001648",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001653",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001654",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001655",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Explicit intended operation and required area/value match the original packet; independent review with full profile still required.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-001656",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicit raw unit is preferable to an ambiguous position value, and the motivation suggests open percentage. Suggested wording: I'd like some outside air on my side; set the driver's window to raw position eighty-three. Candidate not modified.",
+      "final_accepted": false
+    }
+  ]
+}

@@ -133,3 +133,23 @@ python scripts/run_phase1_ifeval.py compare \
 ```
 
 Replace final with the actual locked dev-selected checkpoint name. Do not tune on IFEval examples or select epochs using this diagnostic. No hard regression threshold has been approved; report percentage-point changes and review before deciding if general data mixing is necessary. Smoke uses 8 cases, cannot be compared with full results. No actual lm-eval/Transformers GPU integration or full evaluation has run; verify HFLM constructor, chat rendering, NLTK resources and metric/result format on H200. CPU tests cover metric extraction, coverage fingerprint and pair rejection only. No data or logs uploaded externally.
+
+## Pilot quality audit
+
+The new CPU audit operates on the exported candidate and checks all 1,035 rows against its hashed audit metadata. It flags normalized exact matches and one-token-edit pairs (minimum four tokens), separated into same target, differing target and positive/no-call contrasts, with priority for differing targets under the same tool schemas. These are lexical review hints, not semantic duplicate detection or grounds for deletion.
+
+```sh
+python scripts/audit_phase1_pilot.py self-test
+python scripts/audit_phase1_pilot.py screen \
+  --candidate ~/automotive-runs/prepared-v1/candidate --out ~/automotive-runs/quality-screen-v1
+python scripts/audit_phase1_pilot.py prepare \
+  --candidate ~/automotive-runs/prepared-v1/candidate --out ~/automotive-runs/blind-review-v1
+# After separate independent per-row reverse inference:
+python scripts/audit_phase1_pilot.py reconcile \
+  --candidate ~/automotive-runs/prepared-v1/candidate \
+  --review-dir ~/automotive-runs/blind-review-v1 \
+  --responses ~/automotive-runs/reviewer-responses.jsonl \
+  --out ~/automotive-runs/review-evidence-v1.json
+```
+
+See training/phase1.5/quality/independent-review.md. The randomized review inputs exclude IDs encoding labels, expected calls, metadata and evaluation cases. Keep the private key separate. Reconciliation reports agreement, disagreement, uncertainty and missing rows but never accepts the dataset. The latest positive batch of 34 has a partial non-blind review ledger (33 provisional retain, 1 wording recommendation); no data were revised. Existing 207 negative review and 29-revision overlay remain provisional. Full positive review, independent reverse inference, semantic duplicate adjudication and private holdout audit are pending. Do not create an approval until those checks and baseline review are actually complete.

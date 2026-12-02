@@ -61,3 +61,6 @@ Only resume stopped interrupted local training from a complete hash-verified Tra
 
 ## IFEval diagnostic
 Use scripts/run_phase1_ifeval.py for full 541-case English IFEval before/after SFT, non-thinking BF16 and 16K with 2048 output budget. This is a separate regression diagnostic, not a checkpoint selection objective. Run smoke and verify dependency versions on H200; do not claim measured results before execution. Never expose IFEval samples in training/teacher prompts or tune on the benchmark. Report strict and loose metrics plus strict mean, with paired fingerprints and local Trackio only.
+
+## Pilot quality evidence
+Use scripts/audit_phase1_pilot.py for full candidate lexical screening, opaque randomized blind input export and post-review reconciliation. No automated agreement, same-assistant review, or lexical scan constitutes independent approval. Preserve profile-conditional and minimal-pair contrasts. Keep review keys and private holdout outside repo. Independent reviewer must not see gold/planner/other rows. Existing negative and partial positive review ledgers are provisional. No training approval generated.
