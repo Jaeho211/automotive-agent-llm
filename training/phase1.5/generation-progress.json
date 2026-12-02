@@ -1,18 +1,19 @@
 {
-  "raw_positive_slots": 1282,
+  "raw_positive_slots": 1384,
   "stress_slots": 32,
   "stress_provisional_pass": 30,
   "stress_review_needed": 2,
   "final_accepted": 0,
   "independent_review": false,
   "holdout_leakage_checked": false,
-  "raw_negative_slots": 318,
-  "raw_total_slots": 1600,
+  "raw_negative_slots": 344,
+  "raw_total_slots": 1728,
   "structural_pass": 1600,
-  "latest_batch_provisional_pass": 89,
-  "latest_batch_review_needed": 39,
+  "latest_batch_provisional_pass": 84,
+  "latest_batch_review_needed": 44,
   "positive_tool_coverage": {
     "covered": 69,
     "total": 69
-  }
+  },
+  "structural_pass_status": "last confirmed main CI; candidate verification pending at commit creation"
 }
