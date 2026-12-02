@@ -1,7 +1,7 @@
 "use strict";
 const data=JSON.parse(document.getElementById("research-data").textContent);
 const $=id=>document.getElementById(id), root=$("content");
-const menus=[["overview","Overview"],["api","API Catalog"],["tools","Tool Registry"],["pipeline","Data Pipeline"],["dataset","Dataset Explorer"],["analytics","Dataset Analytics"],["evaluation","Evaluation"]];
+const menus=[["overview","연구 요약"],["api","API 선정"],["tools","Tool 목록"],["pipeline","데이터 구축"],["dataset","Dataset 탐색"],["analytics","데이터 통계"],["evaluation","모델 평가"]];
 const state={page:"overview",track:"expanded",samples:[],file:null,selectedTool:null};
 const toolsByName=new Map(data.tools.map(t=>[t.name,t]));
 const fmt=v=>v===null||v===undefined?"—":typeof v==="number"?v.toLocaleString():String(v);
@@ -21,12 +21,48 @@ function bars(values){const wrap=el("div"),max=Math.max(1,...Object.values(value
 function stack(values){const total=Object.values(values).reduce((a,b)=>a+b,0),b=el("div","stack"),legend=el("div","legend");const colors=["var(--seen)","var(--dev)","var(--test)"];Object.entries(values).forEach(([k,v],i)=>{const color=colors[i%3],s=el("span"),iEl=el("i");s.style.background=color;s.style.width=(total?v/total*100:0)+"%";s.title=k+": "+v;b.append(s);iEl.style.background=color;legend.append(add(el("span"),iEl,document.createTextNode(k+" "+fmt(v))))});return add(el("div"),b,legend)}
 function trackSelector(){return field("Research track",[["expanded","Expanded · source + derived"],["source_only","Source-only"]],v=>{state.track=v;render()},state.track)[0]}
 function count(rows,fn){const m=Object.create(null);for(const row of rows){const k=fn(row);m[k]=(m[k]||0)+1}return m}
-function overview(){const t=data.tracks[state.track];title("PHASE 1 / RESEARCH OVERVIEW","자동차 음성 에이전트 연구","API 근거부터 Tool Schema, 데이터 구성, 모델 평가까지 하나의 연구 작업공간에서 확인합니다.");
-root.append(trackSelector(),add(el("div","cards"),card("Tool registry",t.total,"선택된 track"),card("Semantic families",data.groups,"전체 registry 기준"),card("SFT training",state.file?state.samples.length:0,state.file?"로컬 import · 미검증":"저장소 학습 데이터 미생성"),card("Pilot benchmark",t.pilot.cases,"평가 전용 · 학습 제외")));
-const a=panel("Tool schema holdout");a.append(stack({seen:t.partitions.seen,dev_unseen:t.partitions.dev_unseen,test_unseen:t.partitions.test_unseen}),el("p","muted","Dev/Test unseen schema는 primary SFT에서 제외합니다."));
-const b=panel("Vehicle capability profiles");b.append(bars(t.profiles),el("small","","프로필 전체 가용 Tool 수 · split 적용 전"));
-root.append(add(el("div","grid"),a,b));
-const p=panel("현재 연구 상태");p.append(table(["Milestone","상태"],[["1.1 API selection","Artifact available"],["1.2 Registry + AD extension","Artifact available"],["1.3 Pilot benchmark","Artifact available"],["1.4 Qwen3.5 baseline","Runner authored · results unavailable"],["1.5 SFT dataset","Positive planner implemented · raw generation in progress"],["1.6 SFT","Not started"]]));root.append(p,notice("이 페이지는 연구 artifact 탐색용입니다. 모든 차량 기능은 시뮬레이션 요청이며 실제 차량 제어·실행은 수행하지 않습니다."))}
+function overview(){
+  const t=data.tracks.expanded, s=data.apiSummary, spec=data.training.specification, g=spec.generation;
+  const pilot=spec.tiers.find(x=>x.id==="pilot"), raw=g.raw_positive_slots+g.raw_negative_slots;
+  const pct=(100*raw/pilot.total).toFixed(1);
+  const adCount=t.domains.autonomous_driving, missionCount=t.domains.driving_mission;
+  title("RESEARCH OVERVIEW · AUTONOMOUS VEHICLE","차량용 On-device Voice Agent","자율주행 차량에서 탑승자의 자연어 요청을 정확한 Tool Call로 변환하는 경량 LLM 연구");
+
+  const goal=panel("01. 연구 목표");
+  goal.append(el("p","","Qwen3.5-0.8B 기반 Non-thinking 모델로 차량 기능과 자율주행 요청을 이해하고, 학습하지 않은 Tool에도 일반화할 수 있는지 검증합니다."));
+  goal.append(add(el("div","steps"),
+    add(el("div","step"),el("div","step-no","1"),add(el("div"),el("h3","","현재 연구: Single-turn Tool Calling"),el("p","muted","사용자 발화 + 사용 가능한 Tool Schema → 정확한 Tool 및 Argument 또는 No-call."))),
+    add(el("div","step"),el("div","step-no","2"),add(el("div"),el("h3","","최종 지향점: 차량용 음성 Agent"),el("p","muted","Context-aware · Multi-turn · Multi-step으로 확장하고 INT4 및 On-device 성능을 검증.")))));
+  goal.append(el("small","","LLM은 고수준 요청만 생성합니다. 실제 차량 제어와 안전 판단은 별도 시스템의 책임이며 현재 연구는 시뮬레이션 전용입니다."));
+  root.append(goal);
+
+  const selection=panel("02. Tool 선정 방법");
+  selection.append(el("p","","임의로 Tool을 정의하지 않고, 공개 표준·소스 코드에서 검증 가능한 API를 선별한 뒤 기본적으로 API operation과 Tool을 1:1로 매핑합니다."));
+  selection.append(add(el("div","steps"),
+    add(el("div","step"),el("div","step-no","1"),add(el("div"),el("h3","","AAOS 원본 API 조사"),el("p","muted",fmt(s.inventory)+"개 Property 전수 검토 · ID 일치, 접근 권한, Read/Write, deprecated 및 source conflict 여부 확인."))),
+    add(el("div","step"),el("div","step-no","2"),add(el("div"),el("h3","",fmt(s.dispositions.selected)+"개 Property → "+fmt(s.operations)+"개 Tool"),el("p","muted",fmt(s.operationCounts.read)+" Read + "+fmt(s.operationCounts.write)+" Write. 안전·상태 의존 기능과 근거 부족 API는 제외 또는 보류."))),
+    add(el("div","step"),el("div","step-no","3"),add(el("div"),el("h3","","자율주행 및 주행 미션 확장"),el("p","muted","Apollo·Autoware 검토 기반: 자율주행 "+adCount+"개 + 주행 미션 "+missionCount+"개 추가. 원본 API와 별도로 연구용 Derived 요청을 구분.")))));
+  selection.append(add(el("div","cards"),card("최종 Tool Registry",t.total,"차량 기능 + 주행 요청"),card("Source-backed",data.tracks.source_only.total,"API 근거 기반"),card("Derived",t.total-data.tracks.source_only.total,"연구용 고수준 요청")));
+  selection.append(el("p","muted","차량별 Capability Profile로 지원 기능·인자 범위를 제한합니다. Audio·통신 등은 초기 Registry 범위 밖입니다."));
+  selection.append(add(el("div","toolbar"),btn("API 선정 근거 보기 →",()=>navigate("api")),btn("Tool 목록 보기 →",()=>navigate("tools"))));
+  root.append(selection);
+
+  const current=panel("03. 현재 연구 진행 현황");
+  current.append(el("h3","","Phase 1.5 · 학습 데이터 구축 중"));
+  current.append(add(el("div","cards"),card("Raw pilot 발화",fmt(raw)+" / "+fmt(pilot.total),pct+"% 생성"),card("Seen Tool 커버리지",g.positive_tool_coverage.covered+" / "+g.positive_tool_coverage.total,"Positive 발화 기준"),card("최종 승인 SFT",g.final_accepted,"독립 검수 전")));
+  const meter=el("progress");meter.max=pilot.total;meter.value=raw;meter.setAttribute("aria-label","Raw pilot utterance generation progress");meter.style.width="100%";meter.style.accentColor="var(--accent)";current.append(meter,el("p","muted","Positive "+fmt(g.raw_positive_slots)+"개 · No-call "+fmt(g.raw_negative_slots)+"개. 구조 검증과 최종 의미 검수는 별개이며 독립 검수·평가 데이터 누출 검사는 아직 완료되지 않았습니다."));
+  current.append(table(["단계","상태"],[
+    ["1.1 · API 선정","산출물 확보"],
+    ["1.2 · Tool Schema 및 Profile","산출물 확보"],
+    ["1.3 · 평가 Benchmark",fmt(t.pilot.cases)+"개 Pilot · Seen "+t.partitions.seen+" / Dev-unseen "+t.partitions.dev_unseen+" / Test-unseen "+t.partitions.test_unseen],
+    ["1.4 · Base model 평가","Runner 구현 · 실제 측정 전"],
+    ["1.5 · SFT Dataset","진행 중 · 한국어/영어 50:50 목표"],
+    ["1.6–1.8 · SFT / 비교 / On-device","예정"]
+  ]));
+  current.append(el("p","muted","다음: Pilot 생성 완료 → 독립 의미·누출 검수 → 학습 데이터 확정. 학습 전 Baseline 측정 후 SFT와 Seen/Unseen 성능을 비교합니다."));
+  current.append(add(el("div","toolbar"),btn("데이터 구축 상세 →",()=>navigate("pipeline")),btn("평가 계획 보기 →",()=>navigate("evaluation"))));
+  root.append(current);
+}
 function api(){title("SOURCE / API CATALOG","API Catalog","AAOS 원본 카탈로그의 Phase 1.1 선별 결과와 Tool 연결을 탐색합니다. AD 확장 출처는 Tool Registry에서 확인합니다.");
 const s=data.apiSummary;root.append(add(el("div","cards"),card("Properties",s.inventory,"원본 리뷰 범위"),card("Selected",s.dispositions.selected,"distinct properties"),card("Operations",s.operations,"Read + Write")));
 const a=panel("Selection disposition");a.append(bars(s.dispositions));const b=panel("Selected operations by domain");b.append(bars(s.domains));root.append(add(el("div","grid"),a,b));
