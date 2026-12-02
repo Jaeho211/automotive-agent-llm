@@ -32,5 +32,5 @@ const data=wire.map(r=>JSON.stringify(r)).join("\n")+"\n";
 const audit=rows.map(({tools,...r})=>JSON.stringify(r)).join("\n")+"\n";
 writeFileSync(resolve(dest,"candidate.jsonl"),data,{flag:"wx"});
 writeFileSync(resolve(dest,"audit.jsonl"),audit,{flag:"wx"});
-writeFileSync(resolve(dest,"manifest.json"),JSON.stringify({version:1,status:"structural_candidate_only",language:"en",tier:"pilot",...counts,repo_commit:git("rev-parse","HEAD"),files_sha256:{"candidate.jsonl":sha(data),"audit.jsonl":sha(audit)},final_accepted:0,semantic_review:"independent_required",holdout_leakage:"not_run"},null,2)+"\n",{flag:"wx"});
+writeFileSync(resolve(dest,"manifest.json"),JSON.stringify({version:1,status:"structural_candidate_only",language:"en",tier:"pilot",...counts,revision_overlay:{positive:13,negative:29,total:42},repo_commit:git("rev-parse","HEAD"),files_sha256:{"candidate.jsonl":sha(data),"audit.jsonl":sha(audit)},final_accepted:0,semantic_review:"independent_required",holdout_leakage:"not_run"},null,2)+"\n",{flag:"wx"});
 console.log(JSON.stringify(counts));

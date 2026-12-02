@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "source_commit": "bab1d7bef2a11f01fc674adafc3dcd4a6ad8bc75",
+  "status": "provisional_revision_candidate",
+  "final_accepted": 0,
+  "source_reviews": [
+    "english-positive-review-partial-v1.json",
+    "english-positive-review-partial-v2.json",
+    "english-positive-review-partial-v3.json",
+    "english-positive-review-partial-v4.json"
+  ],
+  "summary": {
+    "reviewed_scope": 828,
+    "retained": 815,
+    "rewritten": 13
+  },
+  "method": "Targeted same-assistant wording revisions following complete provisional review. No gold, profile, family, style or raw archive changes. Independent review still required.",
+  "rows": [
+    {
+      "request_id": "train-20261201-000255",
+      "reason_code": "tool_precision",
+      "original_utterance": "What's the wheel heater level?",
+      "utterance": "What's the steering wheel heater level?"
+    },
+    {
+      "request_id": "train-20261201-000341",
+      "reason_code": "destination_intent_ambiguity",
+      "original_utterance": "Set our destination to Willow Park, with stops at Silverleaf Museum and then Maple Plaza.",
+      "utterance": "Start a new trip to Willow Park, with stops at Silverleaf Museum and then Maple Plaza."
+    },
+    {
+      "request_id": "train-20261201-000399",
+      "reason_code": "display_setting_ambiguity",
+      "original_utterance": "Show battery energy in watt-hours.",
+      "utterance": "Set the battery energy display unit to watt-hours."
+    },
+    {
+      "request_id": "train-20261201-000527",
+      "reason_code": "area_precision",
+      "original_utterance": "Set passenger temperature to 26 Celsius.",
+      "utterance": "Set the front passenger climate temperature to 26 Celsius."
+    },
+    {
+      "request_id": "train-20261201-000551",
+      "reason_code": "raw_position_unit",
+      "original_utterance": "Driver's window position to 50, please.",
+      "utterance": "Driver's window raw position to 50, please."
+    },
+    {
+      "request_id": "train-20261201-000893",
+      "reason_code": "destination_intent_ambiguity",
+      "original_utterance": "Set a new destination at Willow Park via Cedar Library and then Silverleaf Museum.",
+      "utterance": "Start a new trip to Willow Park via Cedar Library and then Silverleaf Museum."
+    },
+    {
+      "request_id": "train-20261201-001047",
+      "reason_code": "area_precision",
+      "original_utterance": "Passenger seat heat to level two.",
+      "utterance": "Front passenger seat heat to level two."
+    },
+    {
+      "request_id": "train-20261201-001102",
+      "reason_code": "raw_position_unit",
+      "original_utterance": "Would you put the driver's window at position sixty-one?",
+      "utterance": "Would you set the driver's window to raw position sixty-one?"
+    },
+    {
+      "request_id": "train-20261201-001103",
+      "reason_code": "raw_position_unit",
+      "original_utterance": "Set left rear window position to fifty-seven.",
+      "utterance": "Set the left rear window to raw position fifty-seven."
+    },
+    {
+      "request_id": "train-20261201-001104",
+      "reason_code": "raw_position_unit",
+      "original_utterance": "I'd like a little fresh air in the back; set the right rear window's position value to twenty-one.",
+      "utterance": "I'd like a little fresh air in the back; set the right rear window to raw position twenty-one."
+    },
+    {
+      "request_id": "train-20261201-001214",
+      "reason_code": "charging_state_ambiguity",
+      "original_utterance": "Can you check how the charging session is progressing right now?",
+      "utterance": "Can you check the current reported charging state of the EV?"
+    },
+    {
+      "request_id": "train-20261201-001447",
+      "reason_code": "destination_intent_ambiguity",
+      "original_utterance": "New destination Maple Plaza, via Silverleaf Museum then Cedar Library.",
+      "utterance": "Start a new trip to Maple Plaza via Silverleaf Museum and then Cedar Library."
+    },
+    {
+      "request_id": "train-20261201-001656",
+      "reason_code": "raw_position_unit",
+      "original_utterance": "I'd like plenty of outside air on the driver's side; set the driver window's position value to eighty-three.",
+      "utterance": "I'd like some outside air on my side; set the driver's window to raw position eighty-three."
+    }
+  ]
+}

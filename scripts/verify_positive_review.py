@@ -13,6 +13,10 @@ def require(ok, message):
 def main():
     rows, audit, _ = load_candidate(sys.argv[1])
     positive = {r["id"]:r for r in rows if r["target"]["tool_calls"]}
+    revision_path = ROOT / "training/phase1.5/quality/english-positive-revisions-v1.json"
+    revision_rows = strict_load(revision_path.read_text(encoding="utf-8"))["rows"]
+    revised = {r["request_id"]:r for r in revision_rows}
+    require(len(revised)==len(revision_rows)==13,"invalid revision coverage")
     seen = {}
     inferred = 0
     for v in range(1,5):
@@ -23,8 +27,17 @@ def main():
             require(i in positive and i not in seen, "invalid or duplicate review ID "+i)
             require(r["disposition"] in ("retain_provisional","rewrite_recommended")
                     and r["final_accepted"] is False, "invalid provisional disposition "+i)
+            current = positive[i]["messages"][1]["content"]
+            if i in revised:
+                rev = revised[i]
+                require(r["disposition"]=="rewrite_recommended" and r["reason_code"]==rev["reason_code"]
+                        and current==rev["utterance"],"revision mismatch "+i)
+                original = rev["original_utterance"]
+            else:
+                require(r["disposition"]!="rewrite_recommended","missing revision "+i)
+                original = current
             if "utterance" in r:
-                require(r["utterance"] == positive[i]["messages"][1]["content"], "utterance mismatch "+i)
+                require(r["utterance"] == original, "original utterance mismatch "+i)
             if "batch_id" in r:
                 require(r["batch_id"] == audit[i]["batch_id"], "batch mismatch "+i)
             if "expected_tool_calls" in r:
@@ -37,7 +50,7 @@ def main():
     counts=Counter(seen.values())
     require(inferred==16 and counts=={"retain_provisional":815,"rewrite_recommended":13},
             "unexpected provisional totals")
-    print("English positive review coverage: 828/828; packet review plus initial 16 replay matches; "
-          "815 retain provisional, 13 rewrite recommended; final accepted 0")
+    print("English positive review coverage: 828/828; initial 16 replay matches; "
+          "815 unchanged, 13 provisional revisions applied; final accepted 0")
 if __name__=="__main__":
     main()

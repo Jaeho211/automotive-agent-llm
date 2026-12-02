@@ -64,3 +64,6 @@ Use scripts/run_phase1_ifeval.py for full 541-case English IFEval before/after S
 
 ## Pilot quality evidence
 Use scripts/audit_phase1_pilot.py for full candidate lexical screening, opaque randomized blind input export and post-review reconciliation. No automated agreement, same-assistant review, or lexical scan constitutes independent approval. Preserve profile-conditional and minimal-pair contrasts. Keep review keys and private holdout outside repo. Independent reviewer must not see gold/planner/other rows. Existing negative and partial positive review ledgers are provisional. No training approval generated.
+
+## Combined pilot revision candidate
+Apply the exact 13 positive and 29 negative provisional wording overlays through the existing structural validator and candidate exporter. Never edit raw archives or fixed labels; revalidate all 1,899 raw/overlay records and English coverage. Full same-assistant review is not independent semantic approval. Do not scale or start pilot SFT without the existing approval and baseline gates.

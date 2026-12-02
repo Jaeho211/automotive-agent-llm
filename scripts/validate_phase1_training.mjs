@@ -288,6 +288,40 @@ function applyEnglishNegativeRevisions(inputs,negative){
 }
 
 
+function applyEnglishPositiveRevisions(inputs,plan){
+ const dir="training/phase1.5/quality/",ledger=parse(dir+"english-positive-revisions-v1.json");
+ check(ledger.version===1&&ledger.status==="provisional_revision_candidate"&&ledger.final_accepted===0,"invalid positive revision status");
+ const reviews=[1,2,3,4].flatMap(v=>parse(dir+"english-positive-review-partial-v"+v+".json").rows);
+ const eligible=new Set(plan.rows.filter(r=>r.language==="en").map(r=>r.request_id));
+ check(eligible.size===828&&reviews.length===828&&new Set(reviews.map(r=>r.request_id)).size===828&&reviews.every(r=>eligible.has(r.request_id)&&r.final_accepted===false),"positive review coverage");
+ const expected=new Map(reviews.filter(r=>r.disposition==="rewrite_recommended").map(r=>[r.request_id,r]));
+ check(expected.size===13&&ledger.rows.length===13&&new Set(ledger.rows.map(r=>r.request_id)).size===13,"positive revision coverage");
+ const revisions=new Map(ledger.rows.map(r=>[r.request_id,r])),seen=new Set();
+ for(const r of ledger.rows){
+  check(Object.keys(r).sort().join(",")==="original_utterance,reason_code,request_id,utterance","unexpected positive revision fields");
+  check(expected.has(r.request_id)&&r.reason_code===expected.get(r.request_id).reason_code,"unreviewed positive revision");
+  if(Object.hasOwn(expected.get(r.request_id),"utterance"))check(expected.get(r.request_id).utterance===r.original_utterance,"review source mismatch");
+  parseRawLine(JSON.stringify({request_id:r.request_id,utterance:r.utterance}));
+  check(typeof r.original_utterance==="string"&&normalized(r.original_utterance)!==normalized(r.utterance),"unchanged positive revision");
+ }
+ const revised=inputs.map(b=>({...b,text:parseRaw(b.text).map(r=>{
+  const revision=revisions.get(r.request_id);
+  if(!revision)return JSON.stringify(r);
+  check(r.utterance===revision.original_utterance&&!seen.has(r.request_id),"positive raw provenance mismatch "+r.request_id);
+  seen.add(r.request_id);
+  return JSON.stringify({request_id:r.request_id,utterance:revision.utterance});
+ }).join("\n")+"\n"}));
+ check(seen.size===13,"missing positive revision source");
+ return revised;
+}
+
+function verifyCombinedRevisions(raw,revised){
+ check(revised.joined.length===raw.joined.length&&revised.joined.every((x,i)=>stable({...x,utterance:raw.joined[i].utterance})===stable(raw.joined[i])),"revision changed fixed metadata");
+ const changed=revised.joined.filter((x,i)=>x.utterance!==raw.joined[i].utterance);
+ check(changed.length===42&&changed.every(r=>r.language==="en")&&changed.filter(r=>r.category==="positive").length===13&&changed.filter(r=>r.category!=="positive").length===29,"combined revision count mismatch");
+ return {status:"structural_pass_only",english_positive:828,english_negative:207,rewritten_positive:13,rewritten_negative:29,rewritten_total:42,archive_rows_checked:raw.joined.length,final_accepted:0,semantic_review:"independent_required",holdout_leakage:"not_run"};
+}
+
  // Read-only candidate export; never upgrades structural validation to acceptance.
 export function englishPilotCandidate(){
  const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
@@ -299,8 +333,8 @@ export function englishPilotCandidate(){
  verifyEnglishRequests(plan,negative,raw,policy);
  const overlay=applyEnglishNegativeRevisions(inputs,negative);
  check(overlay,"revision candidate missing");
- const revised=validateResponses(historic,oldNeg,overlay);
- check(revised.joined.length===raw.joined.length&&revised.joined.every((x,i)=>stable({...x,utterance:raw.joined[i].utterance})===stable(raw.joined[i])),"revision changed metadata");
+ const revised=validateResponses(historic,oldNeg,applyEnglishPositiveRevisions(overlay,plan));
+ verifyCombinedRevisions(raw,revised);
  const rows=revised.joined.filter(r=>r.language==="en").sort((a,b)=>a.id.localeCompare(b.id));
  const slots=new Map([...plan.rows,...negative.rows].map(r=>[r.request_id,r]));
  check(rows.length===1035&&slots.size===1035&&rows.filter(r=>r.category==="positive").length===828,"incomplete English pilot");
@@ -320,7 +354,7 @@ function main(){
  if(cmd==="self-test"){const r=negativeSelfTest(split,profiles,legacyPolicy(policy),knownInputs());delete r.first_packet;const pilot=makePlan(split,profiles,policy,"pilot"),main=makePlan(split,profiles,policy,"main"),a=buildNegatives(pilot,main,policy),b=buildNegatives(main,main,policy);check(a.rows.length===207&&b.rows.length===828&&stable(a.rows)===stable(b.rows.slice(0,207)),"English negative nested allocation");console.log(JSON.stringify({legacy:r,english:{pilot:a.summary,main:b.summary}},null,2));return}
  check(["pilot","main"].includes(tier),"bad tier");
  const plan=makePlan(split,profiles,policy,tier),bank=tier==="main"?plan:makePlan(split,profiles,policy,"main"),negative=buildNegatives(plan,bank,policy);
- if(cmd==="verify-raw"){const historic=plan.legacy??plan,oldNeg=negative.legacy??negative;if(tier==="pilot")verifyFrozenRequests(historic,oldNeg);const inputs=knownInputs(),r=validateResponses(historic,oldNeg,inputs);if(tier==="pilot"){const revised=applyEnglishNegativeRevisions(inputs,negative);if(revised){const candidate=validateResponses(historic,oldNeg,revised);const en=candidate.joined.filter(x=>x.language==="en"&&x.category!=="positive");check(en.length===207&&en.every(x=>x.tool_calls.length===0),"revised English no-call contract");check(candidate.joined.length===r.joined.length&&candidate.joined.every((x,i)=>{const y=r.joined[i];return stable({...x,utterance:y.utterance})===stable(y)}),"revision changed fixed metadata");r.summary.revision_candidate={status:"structural_pass_only",english_negative:en.length,rewritten:29,retained:178,archive_rows_checked:candidate.joined.length,final_accepted:0,semantic_review:"independent_required",holdout_leakage:"not_run"};}}if(tier==="pilot"&&policy.teacher.request_source==="english_requests_v1"){r.summary.active=verifyEnglishRequests(plan,negative,r,policy);r.summary.active_plan={pilot:{positive:plan.summary,negative:negative.summary},main:{positive:bank.summary,negative:buildNegatives(bank,bank,policy).summary}};for(const x of Object.values(r.summary.active_plan))delete x.positive.coverage;}console.log(JSON.stringify(r.summary,null,2));return}
+ if(cmd==="verify-raw"){const historic=plan.legacy??plan,oldNeg=negative.legacy??negative;if(tier==="pilot")verifyFrozenRequests(historic,oldNeg);const inputs=knownInputs(),r=validateResponses(historic,oldNeg,inputs);if(tier==="pilot"){const revised=applyEnglishNegativeRevisions(inputs,negative);if(revised){const candidate=validateResponses(historic,oldNeg,applyEnglishPositiveRevisions(revised,plan));r.summary.combined_revision_candidate=verifyCombinedRevisions(r,candidate);const en=candidate.joined.filter(x=>x.language==="en"&&x.category!=="positive");check(en.length===207&&en.every(x=>x.tool_calls.length===0),"revised English no-call contract");check(candidate.joined.length===r.joined.length&&candidate.joined.every((x,i)=>{const y=r.joined[i];return stable({...x,utterance:y.utterance})===stable(y)}),"revision changed fixed metadata");r.summary.revision_candidate={status:"structural_pass_only",english_negative:en.length,rewritten:29,retained:178,archive_rows_checked:candidate.joined.length,final_accepted:0,semantic_review:"independent_required",holdout_leakage:"not_run"};}}if(tier==="pilot"&&policy.teacher.request_source==="english_requests_v1"){r.summary.active=verifyEnglishRequests(plan,negative,r,policy);r.summary.active_plan={pilot:{positive:plan.summary,negative:negative.summary},main:{positive:bank.summary,negative:buildNegatives(bank,bank,policy).summary}};for(const x of Object.values(r.summary.active_plan))delete x.positive.coverage;}console.log(JSON.stringify(r.summary,null,2));return}
  check(cmd==="plan"&&out,"Usage: self-test | verify-raw [pilot|main] | plan pilot|main NEW_OUTSIDE_REPO_DIR");
  const dest=resolve(realpathSync(dirname(resolve(out))),resolve(out).split(sep).at(-1)),rel=relative(realpathSync(root),dest);
  check(rel===".."||rel.startsWith(".."+sep)||isAbsolute(rel),"output must be outside repository");
