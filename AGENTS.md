@@ -70,3 +70,6 @@ Apply the exact 13 positive and 29 negative provisional wording overlays through
 
 ## H200 handover
 Start with docs/h200-handover.md and docs/h200-omp-goal.md. Prepare must pass actual pinned Qwen token preflight for all 1,035 rows before baseline/smoke and approval gate; no truncation or fabricated evidence. No GPU or independent-review claim before actual execution. Do not override scheduler allocation or company network/storage policies.
+
+## H200 execution target
+Owner confirmed SLURM sbatch + Enroot. Use docs/h200-slurm-enroot.md and scripts/slurm/h200-job.sh inside approved container. No login-node training or driver changes, no guessed partition/account/GPU IDs, no automatic training submission after prepare. Preserve immutable image and source, identical environment and shared private mounts. Separate one-GPU jobs by default; site runtime still unverified.

@@ -157,3 +157,7 @@ See training/phase1.5/quality/independent-review.md. The randomized review input
 ## Handover entrypoint
 
 See [H200 handover](../../docs/h200-handover.md) and [OMP goal](../../docs/h200-omp-goal.md). Actual pinned-tokenizer preflight is integrated into preparation; CPU self-test uses synthetic tokenizer only. Actual tokenizer, CUDA and independent review remain unexecuted.
+
+## SLURM / Enroot
+
+The primary H200 environment uses sbatch and Enroot. See [container batch workflow](../../docs/h200-slurm-enroot.md) and scripts/slurm/h200-job.sh. Use immutable image/source and private shared mounts; prepare and approved pilot are separate jobs. For sweeps, prefer independent scheduler jobs rather than claiming physical GPU indices. No site-specific runtime validation yet.

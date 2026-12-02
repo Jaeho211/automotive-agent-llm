@@ -49,3 +49,5 @@ jobs:
       - run: python3 scripts/sweep_phase1.py self-test
       - run: python3 scripts/run_phase1_ifeval.py self-test
       - run: python3 scripts/preflight_phase1_tokens.py self-test
+      - run: bash -n scripts/slurm/h200-job.sh
+      - run: bash scripts/slurm/h200-job.sh --help
