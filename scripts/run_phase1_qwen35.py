@@ -196,6 +196,7 @@ def run(args):
     out.mkdir(parents=True, exist_ok=False)
     manifest = {"status": "initializing", "model": MODEL, "revision": args.revision,
                 "repo_commit": git("rev-parse", "HEAD"), "track": args.track,
+                "language": args.language,
                 "split": "dev" if args.mode == "dev" else "synthetic",
                 "device": str(device), "device_name": torch.cuda.get_device_name(device),
                 "dtype": "bfloat16", "python": sys.version, "platform": platform.platform(),
@@ -351,12 +352,13 @@ def run(args):
 
         prompts_path = out / "prompts.jsonl"
         subprocess.run(["node", "scripts/evaluate_phase1.mjs", "export",
-                        args.track, "dev", str(prompts_path)], cwd=ROOT, check=True)
+                        args.track, "dev", str(prompts_path), args.language], cwd=ROOT, check=True)
         rows = [strict_load(s) for s in prompts_path.read_text(encoding="utf-8").splitlines()]
         for row in rows:
             validate_row(row)
-        expected = {"expanded": 54, "source_only": 46}[args.track]
-        if len(rows) != expected or len({r["id"] for r in rows}) != expected:
+        expected_full = {"expanded": 54, "source_only": 46}[args.track]
+        expected = expected_full if args.language == "all" else len(rows)
+        if not rows or len(rows) > expected_full or len(rows) != expected or len({r["id"] for r in rows}) != expected:
             raise RuntimeError("frozen dev coverage mismatch")
         # Preflight all lengths before any benchmark generation; never truncate.
         for row in rows:
@@ -380,7 +382,7 @@ def run(args):
                 records.append(rec)
                 print(f"{i+1}/{expected} {rec['output_status']}", flush=True)
         subprocess.run(["node", "scripts/evaluate_phase1.mjs", "score", args.track,
-                        "dev", str(out / "responses.jsonl"), str(out / "report.json")],
+                        "dev", str(out / "responses.jsonl"), str(out / "report.json"), args.language],
                        cwd=ROOT, check=True)
         write_json(out / "timing-summary.json", summarize(records))
         manifest["status"] = "completed"
@@ -400,6 +402,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["self-test", "smoke", "dev"])
     parser.add_argument("--track", choices=["expanded", "source_only"], default="expanded")
+    parser.add_argument("--language", choices=["all", "en", "ko"], default="en")
     parser.add_argument("--revision", default=REVISION)
     parser.add_argument("--device", default="cuda:0")
     parser.add_argument("--out", help="new directory outside repository")

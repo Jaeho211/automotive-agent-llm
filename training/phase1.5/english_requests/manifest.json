@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "language": "en",
+  "tier": "pilot",
+  "seed": 20261201,
+  "base_commit": "a0fda347b5d6647b53f51775e2e1033405a0a177",
+  "base_batch_count": 28,
+  "base_completed": 1728,
+  "remaining": {
+    "positive": 136,
+    "negative": 35,
+    "en": 171
+  },
+  "packets": [
+    {
+      "file": "positive-english-001.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-english-002.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-english-003.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-english-004.json",
+      "kind": "positive",
+      "count": 32
+    },
+    {
+      "file": "positive-english-005.json",
+      "kind": "positive",
+      "count": 8
+    },
+    {
+      "file": "negative-english-001.json",
+      "kind": "negative",
+      "count": 32
+    },
+    {
+      "file": "negative-english-002.json",
+      "kind": "negative",
+      "count": 3
+    }
+  ],
+  "source": "english projection of frozen_requests v1; exact IDs and labels preserved"
+}

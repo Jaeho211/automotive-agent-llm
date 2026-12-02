@@ -28,3 +28,6 @@ jobs:
       - run: node scripts/plan_phase1_training.mjs self-test
       - run: node scripts/validate_phase1_training.mjs self-test
       - run: node scripts/validate_phase1_training.mjs verify-raw pilot
+      - run: node --check web/app.js
+      - run: node web/build.mjs
+      - run: python3 scripts/run_phase1_qwen35.py self-test

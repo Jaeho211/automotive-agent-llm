@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "status": "positive_generation_in_progress",
+  "version": "2.0",
+  "status": "english_first_pilot_generation_in_progress",
   "track": "expanded",
   "student": "Qwen/Qwen3.5-0.8B",
   "teacher": {
@@ -10,15 +10,14 @@
       "request_id",
       "utterance"
     ],
-    "batch_size_suggested": 32,
+    "batch_size_suggested": 128,
     "independent_review_required_for_final_acceptance": true,
     "context_isolation_guaranteed": false,
-    "request_source": "frozen_requests_v1",
+    "request_source": "english_requests_v1",
     "official_validation": "candidate_branch_ci_before_main"
   },
   "language_weights": {
-    "ko": 0.5,
-    "en": 0.5
+    "en": 1
   },
   "positive_styles": [
     "direct",
@@ -47,5 +46,40 @@
     }
   ],
   "candidate_policy": "seen_only_profile_available_full_list",
-  "holdout": "new_private_final_evaluation_required"
+  "holdout": "new_private_final_evaluation_required",
+  "execution_scope": {
+    "id": "english_primary_v2",
+    "active_language": "en",
+    "deferred_languages": [
+      "ko"
+    ],
+    "cutover_commit": "a0fda347b5d6647b53f51775e2e1033405a0a177",
+    "cutover_batch_count": 28,
+    "cutover_raw_by_language": {
+      "ko": 864,
+      "en": 864
+    },
+    "pilot_target": {
+      "positive": 828,
+      "negative": 207,
+      "total": 1035
+    },
+    "main_target": {
+      "positive": 3312,
+      "negative": 828,
+      "total": 4140
+    },
+    "sft_language": "en",
+    "evaluation_language": "en",
+    "batch_size_max": 128,
+    "main_scaling": "after_english_pilot_review"
+  },
+  "legacy_replay": {
+    "language_weights": {
+      "ko": 0.5,
+      "en": 0.5
+    },
+    "request_source": "frozen_requests_v1",
+    "purpose": "reproduce historical IDs, labels and archived Korean rows only"
+  }
 }

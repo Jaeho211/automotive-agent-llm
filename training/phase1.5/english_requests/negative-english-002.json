@@ -1,0 +1,76 @@
+{
+  "packet_id": "negative-english-002",
+  "records": [
+    {
+      "request_id": "neg-20261201-en-00205",
+      "language": "en",
+      "style": "direct",
+      "category": "multi_call_out_of_scope",
+      "scenario": {
+        "requests": [
+          {
+            "intent_description": "Set Seat footwell light switch setting, not actual illumination state.",
+            "arguments": {
+              "area": "ROW_2_LEFT",
+              "value": "ON"
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+              "value": "Seat footwell light switch setting, not actual illumination state."
+            }
+          },
+          {
+            "intent_description": "Read Absolute fan speed level; 1 is lowest, maximum is the highest in this profile, not RPM or a percentage.",
+            "arguments": {
+              "area": "ROW_1_RIGHT"
+            },
+            "argument_meanings": {
+              "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00206",
+      "language": "en",
+      "style": "conversational",
+      "category": "unavailable_tool",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage.",
+          "arguments": {
+            "area": "ROW_1_LEFT",
+            "value": 69
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Absolute window position in synthetic raw position units: 0 fully closed, 100 fully open. AAOS does not standardize this as a percentage."
+          }
+        },
+        "condition": "The requested function is absent from the selected capability profile. Express the request without mentioning the absence."
+      }
+    },
+    {
+      "request_id": "neg-20261201-en-00207",
+      "language": "en",
+      "style": "conversational",
+      "category": "unsupported_argument",
+      "scenario": {
+        "request": {
+          "intent_description": "Set Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling.",
+          "arguments": {
+            "area": "ROW_1_LEFT",
+            "value": 4
+          },
+          "argument_meanings": {
+            "area": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls.",
+            "value": "Seat ventilation level: 0 off, positive levels indicate increasing airflow; not seat temperature or cooling."
+          }
+        },
+        "condition": "Preserve the explicit out-of-range value. Do not repair it.",
+        "field": "value"
+      }
+    }
+  ]
+}

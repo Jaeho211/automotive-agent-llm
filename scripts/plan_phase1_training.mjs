@@ -101,7 +101,7 @@ function teacherRecord(row,ctx){
  return {request_id:row.request_id,language:row.language,style:row.style,intent_description:fn.description,
   arguments:Object.fromEntries(Object.entries(args).map(([k,v])=>[k,{value:v,meaning:fn.parameters.properties[k].description||({end_pose:"Explicit fictional map x/y coordinates",way_point:"Ordered fictional map waypoint coordinates"}[k]||k)}]))};
 }
-function makePlan(split,profiles,policy,tier,seed=20261201){
+function makeLegacyPlan(split,profiles,policy,tier,seed=20261201){
  assert(Number.isSafeInteger(seed)&&seed>=0,"invalid seed");
  assert(policy.track==="expanded"&&key(policy.positive_styles)===key(STYLES)&&policy.language_weights.ko===0.5&&policy.language_weights.en===0.5,"policy mismatch");
  const rounds=policy.tiers.find(t=>t.id===tier)?.slots_per_tool_language_style;
@@ -153,8 +153,29 @@ function makePlan(split,profiles,policy,tier,seed=20261201){
  const summary={tier,seed,status:"positive_plan_only",positive:rows.length,no_call_planned:Math.round(rows.length*policy.no_call_fraction/(1-policy.no_call_fraction)),teacher_utterances:0,by_language:count(rows,r=>r.language),by_style:count(rows,r=>r.style),by_tool:byTool,by_profile:count(rows,r=>r.profile),unique_label_families:familyIds.size,coverage};
  return {rows,summary,ctx};
 }
+function legacyPolicy(policy){return {...policy,language_weights:{ko:0.5,en:0.5},teacher:{...policy.teacher,request_source:"frozen_requests_v1"}}}
+function makePlan(split,profiles,policy,tier,seed=20261201){
+ if(policy.language_weights.ko===0.5&&policy.language_weights.en===0.5)return makeLegacyPlan(split,profiles,policy,tier,seed);
+ assert(key(policy.language_weights)===key({en:1}),"English-only policy required");
+ // Project the deterministic historical plan rather than regenerate existing IDs
+ // or alter their arguments. The legacy plan is never exported by the active CLI.
+ const legacy=makeLegacyPlan(split,profiles,legacyPolicy(policy),tier,seed);
+ const rows=legacy.rows.filter(r=>r.language==="en");
+ const count=(fn)=>rows.reduce((o,r)=>(o[fn(r)]=(o[fn(r)]||0)+1,o),{});
+ const rounds=policy.tiers.find(t=>t.id===tier).slots_per_tool_language_style;
+ const byTool=count(r=>r.tool_calls[0].name),cells=count(r=>r.tool_calls[0].name+"|"+r.style);
+ assert(rows.length===69*4*rounds&&Object.keys(cells).length===69*4&&Object.values(cells).every(n=>n===rounds),"English allocation");
+ const coverage=legacy.ctx.seen.map(r=>{
+  const possible=new Set(),hits=new Set();
+  for(const [profile,list] of Object.entries(legacy.ctx.byProfile)){const fn=list.get(r.name);if(!fn)continue;for(const args of domain(fn.parameters,"en").filter(a=>coherent(r.name,a)))for(const [f] of features(profile,args,fn.parameters))possible.add(f);}
+  for(const row of rows.filter(x=>x.tool_calls[0].name===r.name))for(const f of row.sampling_tags)hits.add(f);
+  const metric=prefix=>({available:[...possible].filter(f=>f.startsWith(prefix)).length,covered:[...possible].filter(f=>f.startsWith(prefix)&&hits.has(f)).length});
+  return {tool:r.name,positive:byTool[r.name],profiles:metric("profile:"),sampled_labels:metric("label:"),argument_values:metric("value:"),boundaries:metric("boundary:"),optional_presence:metric("presence:"),array_lengths:metric("length:"),missing_features:[...possible].filter(f=>!hits.has(f))};
+ });
+ return {rows,ctx:legacy.ctx,legacy,summary:{tier,seed,status:"positive_plan_only",positive:rows.length,no_call_planned:Math.round(rows.length*policy.no_call_fraction/(1-policy.no_call_fraction)),teacher_utterances:0,by_language:{en:rows.length},by_style:count(r=>r.style),by_tool:byTool,by_profile:count(r=>r.profile),unique_label_families:new Set(rows.map(r=>r.family_id)).size,coverage}};
+}
 function makePackets(plan,batchSize=32){
- assert(Number.isInteger(batchSize)&&batchSize>=1&&batchSize<=64,"batch size out of bounds");
+ assert(Number.isInteger(batchSize)&&batchSize>=1&&batchSize<=128,"batch size out of bounds");
  const out=[];
  for(let i=0;i<plan.rows.length;i+=batchSize){
   const records=plan.rows.slice(i,i+batchSize).map(r=>teacherRecord(r,plan.ctx));
@@ -162,7 +183,7 @@ function makePackets(plan,batchSize=32){
  }
  return out;
 }
-function selfTest(split,profiles,policy){
+function legacySelfTest(split,profiles,policy){
  const pilot=makePlan(split,profiles,policy,"pilot"),main=makePlan(split,profiles,policy,"main");
  assert(pilot.rows.length===1656&&main.rows.length===6624,"unexpected tier size");
  assert(key(main.rows.slice(0,pilot.rows.length))===key(pilot.rows),"main is not nested");
@@ -189,7 +210,19 @@ function selfTest(split,profiles,policy){
  return {pilot:pilot.summary,main:main.summary,packets:packets.length};
 }
 
-export {makePlan,makePackets,selfTest,validatePlanRow,teacherRecord,domain};
+function selfTest(split,profiles,policy){
+ if(policy.language_weights.ko===0.5)return legacySelfTest(split,profiles,policy);
+ const pilot=makePlan(split,profiles,policy,"pilot"),main=makePlan(split,profiles,policy,"main");
+ assert(pilot.rows.length===828&&main.rows.length===3312,"English tier sizes");
+ assert(key(main.rows.slice(0,pilot.rows.length))===key(pilot.rows),"English nested prefix");
+ assert(pilot.rows.every(r=>r.language==="en")&&main.rows.every(r=>r.language==="en"),"English only");
+ assert(key(pilot.rows)===key(makePlan(split,profiles,policy,"pilot").rows),"English deterministic");
+ const packets=makePackets(pilot,policy.teacher.batch_size_suggested);
+ assert(packets.flatMap(p=>p.records).length===828&&packets.every(p=>p.records.every(r=>r.language==="en")),"English teacher packets");
+ legacySelfTest(split,profiles,legacyPolicy(policy));
+ return {pilot:pilot.summary,main:main.summary,packets:packets.length};
+}
+export {makePlan,makeLegacyPlan,legacyPolicy,makePackets,selfTest,validatePlanRow,teacherRecord,domain};
 const root=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const digest=b=>createHash("sha256").update(b).digest("hex");
 const json=v=>JSON.stringify(v,null,2)+"\n";

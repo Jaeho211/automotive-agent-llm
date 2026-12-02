@@ -1,20 +1,20 @@
 {
   "validated": {
     "status": "structural_pass_only",
-    "rows": 1600,
-    "positive": 1282,
-    "negative": 318,
+    "rows": 1728,
+    "positive": 1384,
+    "negative": 344,
     "by_language": {
-      "ko": 800,
-      "en": 800
+      "ko": 864,
+      "en": 864
     },
     "by_category": {
-      "positive": 1282,
-      "unavailable_tool": 64,
-      "unsupported_argument": 64,
-      "needs_clarification": 64,
-      "out_of_scope": 64,
-      "multi_call_out_of_scope": 62
+      "positive": 1384,
+      "unavailable_tool": 70,
+      "unsupported_argument": 70,
+      "needs_clarification": 68,
+      "out_of_scope": 68,
+      "multi_call_out_of_scope": 68
     },
     "final_accepted": 0,
     "semantic_review": "separate_required",
@@ -35,7 +35,7 @@
     "covered": 69,
     "total": 69
   },
-  "validation_method": "Prior main CI run #30 verified 1600 rows and 470 frozen requests. Candidate precheck: exact IDs, language/script, nonempty strings, global normalized duplicates across 1600 prior raw rows and 128 new rows. Official candidate CI pending at commit creation; no Node execution in-session.",
+  "validation_method": "Official CI run 46777428047 on promoted commit c8e9262045481bb04b61e05292c131be8ef47847 verified all 1728 raw rows and 470 frozen requests; independent review and holdout checks pending.",
   "prepublication_duplicate_rewrites": 1,
   "candidate_precheck": {
     "status": "precheck_pass_only",
@@ -49,5 +49,10 @@
     "new_rows": 128,
     "duplicate_ids": 0,
     "normalized_duplicate_texts": 0
+  },
+  "official_ci": {
+    "run_id": 46777428047,
+    "commit": "c8e9262045481bb04b61e05292c131be8ef47847",
+    "conclusion": "success"
   }
 }

@@ -1,0 +1,461 @@
+{
+  "packet_id": "positive-english-002",
+  "records": [
+    {
+      "request_id": "train-20261201-001453",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 30,
+            "y": 40
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 50,
+              "y": 60
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001454",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 50,
+            "y": 60
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 30,
+              "y": 40
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001455",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 10,
+            "y": 20
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 30,
+              "y": 40
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001456",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request a new route to an explicitly specified fictional map pose, optionally through specified fictional waypoint poses. Only use coordinates explicitly supplied in the request. Never infer coordinates from place names. No route or movement is executed.",
+      "arguments": {
+        "end_pose": {
+          "value": {
+            "x": 30,
+            "y": 40
+          },
+          "meaning": "Explicit fictional map x/y coordinates"
+        },
+        "way_point": {
+          "value": [
+            {
+              "x": 50,
+              "y": 60
+            }
+          ],
+          "meaning": "Ordered fictional map waypoint coordinates"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001461",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "FOLLOW",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001462",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_LEFT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001463",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "PULL_OVER",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001464",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request current-lane preference (FOLLOW), left/right lane change (CHANGE_LEFT/CHANGE_RIGHT), or safe roadside stop (PULL_OVER) in simulation. A request is not approval or completed motion.",
+      "arguments": {
+        "command": {
+          "value": "CHANGE_RIGHT",
+          "meaning": "command"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001469",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "RESUME_EXISTING_TRIP",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001470",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001471",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "PAUSE_AT_SAFE_PLACE",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001472",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Request an ordinary trip pause at a safe place or resume an existing paused trip, when supported by the synthetic profile. Not emergency braking, MRM, planner cancellation, mode change or permission to move.",
+      "arguments": {
+        "action": {
+          "value": "RESUME_EXISTING_TRIP",
+          "meaning": "action"
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001477",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "AUTOMATIC",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001478",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "AUTOMATIC",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001479",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "ON",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001480",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Cabin light switch setting, not actual illumination state.",
+      "arguments": {
+        "value": {
+          "value": "OFF",
+          "meaning": "Cabin light switch setting, not actual illumination state."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001485",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001486",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "MILE",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001487",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001488",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Display distance unit only.",
+      "arguments": {
+        "value": {
+          "value": "KILOMETER",
+          "meaning": "Display distance unit only."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001493",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001494",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_RIGHT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001495",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_1_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": false,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001496",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Door lock for the specified door; true locked, false unlocked; does not open or close the door.",
+      "arguments": {
+        "area": {
+          "value": "ROW_2_LEFT",
+          "meaning": "Exact vehicle area in this synthetic profile. ROW_1_LEFT is driver; ROW_1_RIGHT is front passenger. A combined area is one raw Area ID, not multiple calls."
+        },
+        "value": {
+          "value": true,
+          "meaning": "Door lock for the specified door; true locked, false unlocked; does not open or close the door."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001501",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001502",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001503",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "KILOWATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001504",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Display EV energy unit only; does not convert battery readings.",
+      "arguments": {
+        "value": {
+          "value": "WATT_HOUR",
+          "meaning": "Display EV energy unit only; does not convert battery readings."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001509",
+      "language": "en",
+      "style": "direct",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 80,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001510",
+      "language": "en",
+      "style": "conversational",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 70,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001511",
+      "language": "en",
+      "style": "short",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 90,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    },
+    {
+      "request_id": "train-20261201-001512",
+      "language": "en",
+      "style": "indirect",
+      "intent_description": "Set Maximum charging threshold in percent, not current battery charge; supported values are profile-specific.",
+      "arguments": {
+        "value": {
+          "value": 60,
+          "meaning": "Maximum charging threshold in percent, not current battery charge; supported values are profile-specific."
+        }
+      }
+    }
+  ]
+}

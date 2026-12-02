@@ -3,7 +3,7 @@ import {resolve,dirname,relative,sep,isAbsolute} from "node:path";
 import {fileURLToPath} from "node:url";
 import {createHash} from "node:crypto";
 import {load,validSchema} from "./phase1_benchmark.mjs";
-import {makePlan,domain,validatePlanRow,teacherRecord} from "./plan_phase1_training.mjs";
+import {makePlan,legacyPolicy,domain,validatePlanRow,teacherRecord} from "./plan_phase1_training.mjs";
 const STYLES=["direct","conversational","short","indirect"];
 const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==="object"?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
 const key=x=>JSON.stringify(canonical(x));
@@ -52,7 +52,7 @@ function negValidate(row,ctx){
   check(typeof c.arguments[s.field]==="number"&&Number.isFinite(c.arguments[s.field])&&Number.isFinite(prop.minimum)&&Number.isFinite(prop.maximum)&&(c.arguments[s.field]<prop.minimum||c.arguments[s.field]>prop.maximum),"not explicit out-of-range numeric");
  }
 }
-function buildNegatives(positive,bank,policy){
+function buildLegacyNegatives(positive,bank,policy){
  const ctx=positive.ctx,seed=positive.summary.seed,tier=positive.summary.tier;
  const total=positive.summary.no_call_planned;
  check(total%2===0,"negative language balance impossible");
@@ -105,6 +105,13 @@ function buildNegatives(positive,bank,policy){
  // Interleave languages to preserve a nested prefix.
  const rows=[];for(let i=0;i<total/2;i++)rows.push(all[i],all[total/2+i]);
  return {rows,summary:{tier,negative:rows.length,by_language:tally(rows,r=>r.language),by_category:tally(rows,r=>r.category),by_style:tally(rows,r=>r.style),scenario_semantics:"not independently adjudicated"}};
+}
+function buildNegatives(positive,bank,policy){
+ if(!positive.legacy)return buildLegacyNegatives(positive,bank,policy);
+ const legacy=buildLegacyNegatives(positive.legacy,bank.legacy,legacyPolicy(policy));
+ const rows=legacy.rows.filter(r=>r.language==="en");
+ check(rows.length===positive.summary.no_call_planned&&rows.every(r=>r.language==="en"),"English negative quota");
+ return {rows,legacy,summary:{tier:positive.summary.tier,negative:rows.length,by_language:{en:rows.length},by_category:tally(rows,r=>r.category),by_style:tally(rows,r=>r.style),scenario_semantics:"not independently adjudicated"}};
 }
 function describeCall(ctx,profile,c){
  const fn=schemaFor(ctx,profile,c.name);check(fn,"missing scenario definition");
@@ -231,13 +238,32 @@ function verifyFrozenRequests(plan,negative){
  console.log("Frozen request snapshot verified: "+found.size+" records.");
 }
 
+function verifyEnglishRequests(plan,negative,result,policy){
+ const dir="training/phase1.5/english_requests/",manifest=parse(dir+"manifest.json"),index=parse("training/phase1.5/teacher_responses/batch-index.json");
+ check(manifest.version===1&&manifest.language==="en"&&manifest.seed===plan.summary.seed&&manifest.base_batch_count===28&&manifest.base_completed===1728,"English snapshot metadata");
+ const old=new Set(index.batches.slice(0,manifest.base_batch_count).flatMap(b=>b.expected_ids));
+ const historical=result.joined.filter(r=>old.has(r.id)),fresh=result.joined.filter(r=>!old.has(r.id));
+ check(old.size===1728&&historical.length===1728&&stable(tally(historical,r=>r.language))===stable({ko:864,en:864}),"historic corpus mismatch");
+ check(fresh.every(r=>r.language==="en"),"Korean generation is deferred");
+ const remaining=[...plan.rows,...negative.rows].filter(r=>!old.has(r.request_id)),expected=new Map(remaining.map(r=>[r.request_id,r])),found=new Set();
+ check(remaining.length===171&&remaining.filter(r=>r.category==="positive").length===136&&stable(manifest.remaining)===stable({positive:136,negative:35,en:171}),"English snapshot quota");
+ for(const p of manifest.packets){
+  check(/^(positive|negative)-english-\d{3}\.json$/.test(p.file),"English snapshot path");
+  const packet=parse(dir+p.file);check(packet.packet_id===p.file.slice(0,-5)&&packet.records.length===p.count&&p.count<=32,"English packet metadata");
+  for(const rec of packet.records){const r=expected.get(rec.request_id);check(r&&!found.has(rec.request_id)&&rec.language==="en"&&p.kind===(r.category==="positive"?"positive":"negative"),"English snapshot ID/kind");check(stable(rec)===stable(r.category==="positive"?teacherRecord(r,plan.ctx):negativePacket(r,plan.ctx)),"English snapshot projection");found.add(rec.request_id);}
+ }
+ check(found.size===expected.size&&fresh.every(r=>found.has(r.id)),"English snapshot completeness");
+ const en=result.joined.filter(r=>r.language==="en"),pos=en.filter(r=>r.category==="positive"),neg=en.filter(r=>r.category!=="positive");
+ check(pos.length<=828&&neg.length<=207,"English pilot quota exceeded");
+ return {language:"en",rows:en.length,positive:pos.length,negative:neg.length,target:1035,deferred_ko:historical.filter(r=>r.language==="ko").length,positive_tool_coverage:{covered:new Set(pos.map(r=>r.tool_calls[0].name)).size,total:69},by_category:tally(en,r=>r.category)};
+}
 function main(){
  const [cmd,tier="pilot",out]=process.argv.slice(2);
  const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
- if(cmd==="self-test"){const r=negativeSelfTest(split,profiles,policy,knownInputs());delete r.first_packet;console.log(JSON.stringify(r,null,2));return}
+ if(cmd==="self-test"){const r=negativeSelfTest(split,profiles,legacyPolicy(policy),knownInputs());delete r.first_packet;const pilot=makePlan(split,profiles,policy,"pilot"),main=makePlan(split,profiles,policy,"main"),a=buildNegatives(pilot,main,policy),b=buildNegatives(main,main,policy);check(a.rows.length===207&&b.rows.length===828&&stable(a.rows)===stable(b.rows.slice(0,207)),"English negative nested allocation");console.log(JSON.stringify({legacy:r,english:{pilot:a.summary,main:b.summary}},null,2));return}
  check(["pilot","main"].includes(tier),"bad tier");
  const plan=makePlan(split,profiles,policy,tier),bank=tier==="main"?plan:makePlan(split,profiles,policy,"main"),negative=buildNegatives(plan,bank,policy);
- if(cmd==="verify-raw"){if(tier==="pilot"&&policy.teacher.request_source==="frozen_requests_v1")verifyFrozenRequests(plan,negative);const r=validateResponses(plan,negative,knownInputs());console.log(JSON.stringify(r.summary,null,2));return}
+ if(cmd==="verify-raw"){const historic=plan.legacy??plan,oldNeg=negative.legacy??negative;if(tier==="pilot")verifyFrozenRequests(historic,oldNeg);const r=validateResponses(historic,oldNeg,knownInputs());if(tier==="pilot"&&policy.teacher.request_source==="english_requests_v1"){r.summary.active=verifyEnglishRequests(plan,negative,r,policy);r.summary.active_plan={pilot:{positive:plan.summary,negative:negative.summary},main:{positive:bank.summary,negative:buildNegatives(bank,bank,policy).summary}};for(const x of Object.values(r.summary.active_plan))delete x.positive.coverage;}console.log(JSON.stringify(r.summary,null,2));return}
  check(cmd==="plan"&&out,"Usage: self-test | verify-raw [pilot|main] | plan pilot|main NEW_OUTSIDE_REPO_DIR");
  const dest=resolve(realpathSync(dirname(resolve(out))),resolve(out).split(sep).at(-1)),rel=relative(realpathSync(root),dest);
  check(rel===".."||rel.startsWith(".."+sep)||isAbsolute(rel),"output must be outside repository");

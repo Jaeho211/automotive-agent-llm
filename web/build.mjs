@@ -44,26 +44,14 @@ export function makeData(read, validated) {
   const dispositions=count(api,"decision");
   for(const [k,v] of Object.entries(review.summary.property_disposition))assert(dispositions[k]===v,"disposition mismatch");
   const spec=read("training/phase1.5/policy.json");
-  assert(spec.track==="expanded"&&spec.language_weights.ko===0.5&&spec.language_weights.en===0.5,"training language policy");
-  const tiers=spec.tiers.map(t=>{
-    const positive=tracks.expanded.partitions.seen*2*spec.positive_styles.length*t.slots_per_tool_language_style;
-    const total=Math.round(positive/(1-spec.no_call_fraction));
-    assert(total%2===0&&Math.abs((total-positive)/total-spec.no_call_fraction)<1e-9,"training tier balance");
-    return {id:t.id,positive,no_call:total-positive,total,per_language:total/2};
-  });
-  const verified=read("training/phase1.5/planner-verification.json");
-  assert(verified.teacher_utterances===0&&verified.pilot.positive===tiers.find(t=>t.id==="pilot").positive&&verified.main.positive===tiers.find(t=>t.id==="main").positive,"planner verification count mismatch");
-  const planner=Object.fromEntries(["pilot","main"].map(id=>{const t=verified[id];return [id,{positive:t.positive,unique_label_families:t.unique_label_families,profile_coverage:t.profile_coverage,boundary_coverage:t.boundary_coverage,argument_value_coverage:t.argument_value_coverage}]}));
-  const progress=read("training/phase1.5/generation-progress.json");
-  assert(Number.isInteger(progress.raw_positive_slots)&&progress.raw_positive_slots<=tiers.find(t=>t.id==="pilot").positive&&progress.final_accepted===0,"generation progress mismatch");
-  const generation={raw_positive_slots:progress.raw_positive_slots,raw_negative_slots:progress.raw_negative_slots,positive_tool_coverage:progress.positive_tool_coverage,latest_batch_provisional_pass:progress.latest_batch_provisional_pass,latest_batch_review_needed:progress.latest_batch_review_needed,stress_slots:progress.stress_slots,stress_provisional_pass:progress.stress_provisional_pass,stress_review_needed:progress.stress_review_needed,final_accepted:progress.final_accepted};
-  const negativeVerification=read("training/phase1.5/negative-verification.json");
-  assert(negativeVerification.pilot.negative===tiers.find(t=>t.id==="pilot").no_call&&negativeVerification.main.negative===tiers.find(t=>t.id==="main").no_call,"negative plan mismatch");
-  // The committed verification snapshot can lag raw batch generation. Use the
-  // validator result from this exact checkout, not the historical snapshot.
-  assert(validated?.status==="structural_pass_only"&&validated.positive===generation.raw_positive_slots&&validated.negative===generation.raw_negative_slots&&validated.rows===validated.positive+validated.negative&&validated.rows===progress.raw_total_slots&&validated.final_accepted===generation.final_accepted,"current structural validation mismatch");
-  const negativePlan={pilot:{count:negativeVerification.pilot.negative,by_category:negativeVerification.pilot.by_category,by_language:negativeVerification.pilot.by_language},main:{count:negativeVerification.main.negative,by_category:negativeVerification.main.by_category,by_language:negativeVerification.main.by_language},structural_pass:validated.rows};
-  const trainingSpec={positive_styles:spec.positive_styles,tiers,planner,pilot_teacher_batches:verified.pilot_teacher_batches,generation,negativePlan};
+  assert(spec.track==="expanded"&&spec.language_weights.en===1&&!Object.hasOwn(spec.language_weights,"ko"),"English training policy");
+  const tiers=spec.tiers.map(t=>{const positive=tracks.expanded.partitions.seen*spec.positive_styles.length*t.slots_per_tool_language_style;const total=Math.round(positive/(1-spec.no_call_fraction));return {id:t.id,positive,no_call:total-positive,total,per_language:total};});
+  const progress=read("training/phase1.5/generation-progress.json"),active=validated?.active,plans=validated?.active_plan;
+  assert(validated?.status==="structural_pass_only"&&validated.rows===progress.raw_total_slots&&validated.positive===progress.raw_positive_slots&&validated.negative===progress.raw_negative_slots&&validated.final_accepted===0&&active?.language==="en"&&active.rows===validated.by_language.en&&active.deferred_ko===validated.by_language.ko,"current validation mismatch");
+  const planner=Object.fromEntries(tiers.map(t=>{const a=plans[t.id];assert(a.positive.positive===t.positive&&a.negative.negative===t.no_call,"English plan mismatch");return [t.id,{positive:a.positive.positive,unique_label_families:a.positive.unique_label_families,by_style:a.positive.by_style}];}));
+  const generation={raw_positive_slots:active.positive,raw_negative_slots:active.negative,positive_tool_coverage:active.positive_tool_coverage,latest_batch_provisional_pass:progress.latest_batch_provisional_pass,latest_batch_review_needed:progress.latest_batch_review_needed,stress_slots:progress.stress_slots,stress_provisional_pass:progress.stress_provisional_pass,stress_review_needed:progress.stress_review_needed,final_accepted:0,deferred_ko:active.deferred_ko,archived_total:validated.rows};
+  const negativePlan={pilot:{count:plans.pilot.negative.negative,by_category:plans.pilot.negative.by_category,by_language:plans.pilot.negative.by_language},main:{count:plans.main.negative.negative,by_category:plans.main.negative.by_category,by_language:plans.main.negative.by_language},structural_pass:active.rows};
+  const trainingSpec={language:"en",positive_styles:spec.positive_styles,tiers,planner,pilot_teacher_batches:Math.ceil(tiers[0].positive/spec.teacher.batch_size_suggested),generation,negativePlan};
   const result={version:1,tools:rows,groups:new Set(rows.map(r=>r.group)).size,profiles:Object.keys(profileMap),tracks,api,apiSummary:{inventory:api.length,dispositions,operations:ops.operations.length,operationCounts:count(ops.operations,"operation"),domains:count(ops.operations,"domain")},catalog:{repository:lock.repository,tag:lock.tag,commit:lock.commit},pilot:{families:pilot.semantic_families,coverage:pilot.positive_tool_coverage},training:{status:"not_generated",samples:[],specification:trainingSpec},evaluation:{status:"not_measured"}};
   assert(result.groups===split.summary.groups,"group mismatch");
   return result;
