@@ -34,6 +34,7 @@ jobs:
           tmp=$(mktemp -d)
           node scripts/export_phase1_sft_candidate.mjs export "$tmp/candidate"
           python3 scripts/audit_phase1_pilot.py screen --candidate "$tmp/candidate" --out "$tmp/screen"
+          python3 scripts/verify_positive_review.py "$tmp/candidate" >> "$GITHUB_STEP_SUMMARY"
           cat "$tmp/screen/screen-summary.json" >> "$GITHUB_STEP_SUMMARY"
       - run: node --check web/app.js
       - run: node web/build.mjs

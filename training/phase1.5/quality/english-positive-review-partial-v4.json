@@ -1,0 +1,3907 @@
+{
+  "version": 1,
+  "source_commit": "8e75af3940f6ddeaf489582ebcce488a6869e2c6",
+  "status": "provisional_review_pending_first_batch_replay",
+  "method": "Same-assistant non-blind packet comparison for 456 displayed English rows; explicit utterance inference for 16 initial rows, to be matched against replay in CI. Not independent acceptance.",
+  "summary": {
+    "reviewed_against_packet": 456,
+    "initial_inferred_pending_replay": 16,
+    "retain_provisional": 467,
+    "rewrite_recommended": 5,
+    "final_accepted": 0
+  },
+  "cumulative_if_replay_passes": {
+    "reviewed": 828,
+    "retain_provisional": 815,
+    "rewrite_recommended": 13,
+    "unreviewed": 0,
+    "final_accepted": 0
+  },
+  "rows": [
+    {
+      "request_id": "train-20261201-000037",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000038",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000039",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000040",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000045",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000046",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000047",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000048",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000053",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000054",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000055",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000056",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000061",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000062",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000063",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000064",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000069",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000070",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000071",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000072",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000077",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000078",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000079",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000080",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000085",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000086",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000087",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000088",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000093",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000094",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000095",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000096",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000101",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000102",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000103",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000104",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000109",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000110",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000111",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000112",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000117",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000118",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000119",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000120",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000125",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000126",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000127",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000128",
+      "batch_id": "positive-0002",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000133",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000134",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000135",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000136",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000141",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000142",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000143",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000144",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000149",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000150",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000151",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000152",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000157",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000158",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000159",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000160",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000165",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000166",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000167",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000168",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000173",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000174",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000175",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000176",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000181",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000182",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000183",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000184",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000189",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000190",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000191",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000192",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000197",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000198",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000199",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000200",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000205",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000206",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000207",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000208",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000213",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000214",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000215",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000216",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000221",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000222",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000223",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000224",
+      "batch_id": "positive-0003",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000229",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000230",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000231",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000232",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000237",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000238",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000239",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000240",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000245",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000246",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000247",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000248",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000253",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000254",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000255",
+      "batch_id": "positive-0004",
+      "disposition": "rewrite_recommended",
+      "reason_code": "tool_precision",
+      "note": "'Wheel heater' is less precise than steering wheel heater. Suggested: What's the steering wheel heater level?",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000256",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000261",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000262",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000263",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000264",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000269",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000270",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000271",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000272",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000277",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000278",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000279",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000280",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000285",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000286",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000287",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000288",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000293",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000294",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000295",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000296",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000301",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000302",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000303",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000304",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000309",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000310",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000311",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000312",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000317",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000318",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000319",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000320",
+      "batch_id": "positive-0004",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000325",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000326",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000327",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000328",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000333",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000334",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000335",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000336",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000341",
+      "batch_id": "positive-0005",
+      "disposition": "rewrite_recommended",
+      "reason_code": "destination_intent_ambiguity",
+      "note": "Setting a destination could replace an existing destination; explicitly start a new trip. Suggested: Start a new trip to Willow Park, with stops at Silverleaf Museum and then Maple Plaza.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000343",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000350",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000352",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000358",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000360",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000365",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000366",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000367",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000368",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000373",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000375",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000376",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000381",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000382",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000383",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000384",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000389",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000390",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000391",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000392",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000397",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000398",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000399",
+      "batch_id": "positive-0005",
+      "disposition": "rewrite_recommended",
+      "reason_code": "display_setting_ambiguity",
+      "note": "'Show battery energy in watt-hours' can request a current energy reading rather than a display-unit change. Suggested: Set the battery energy display unit to watt-hours.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000400",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000405",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000406",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000407",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000408",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000413",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000414",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000415",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000416",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000422",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000424",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000429",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000430",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000431",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000432",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000437",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000438",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000439",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000440",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000445",
+      "batch_id": "positive-0005",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000446",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000447",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000448",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000453",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000454",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000455",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000456",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000461",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000462",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000463",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000464",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000469",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000470",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000471",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000472",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000477",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000478",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000479",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000480",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000485",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000486",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000487",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000488",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000493",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000494",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000495",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000501",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000502",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000503",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000504",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000509",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000510",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000511",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000512",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000517",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000518",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000519",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000520",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000525",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000527",
+      "batch_id": "positive-0006",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Passenger temperature conventionally means front passenger, but explicit front is preferred under the no-default policy. Suggested: Set the front passenger climate temperature to 26 Celsius.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000533",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000534",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000535",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000536",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000541",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000542",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000543",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000544",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000550",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000552",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000557",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000558",
+      "batch_id": "positive-0006",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000559",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000560",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000565",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000566",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000567",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000568",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000573",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000574",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000575",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000576",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000581",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000582",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000583",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000584",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000589",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000590",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000591",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000592",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000597",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000598",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000599",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000600",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000605",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000606",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000607",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000608",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000613",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000614",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000615",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000616",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000621",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000622",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000623",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000624",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000629",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000630",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000631",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000632",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000637",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000638",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000639",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000640",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000645",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000646",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000647",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000648",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000653",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000654",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000655",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000656",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000661",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000662",
+      "batch_id": "positive-0007",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000663",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000664",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000669",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000670",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000671",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000672",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000677",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000678",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000679",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000680",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000685",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000686",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000687",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000688",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000693",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000694",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000695",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000696",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000701",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000702",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000703",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000704",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000709",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000710",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000711",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000712",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000717",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000718",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000719",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000720",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000725",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000726",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000727",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000728",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000733",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000734",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000735",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000736",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000741",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000742",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000743",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000744",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000749",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000750",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000751",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000752",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000757",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000758",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000759",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000760",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000765",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000766",
+      "batch_id": "positive-0008",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000767",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000768",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000773",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000774",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000775",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000776",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000781",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000782",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000783",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000784",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000789",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000790",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000791",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000792",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000797",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000798",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000799",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000800",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000805",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000806",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000807",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000808",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000813",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000814",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000815",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000816",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000821",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000822",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000823",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000824",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000829",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000830",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000831",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000832",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000837",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000838",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000839",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000840",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000845",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000846",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000847",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000848",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000853",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000854",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000855",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000856",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000861",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000862",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000863",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000864",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000869",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000870",
+      "batch_id": "positive-0009",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000871",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000872",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000877",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000878",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000879",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000880",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000885",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000886",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000887",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000888",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000893",
+      "batch_id": "positive-0010",
+      "disposition": "rewrite_recommended",
+      "reason_code": "destination_intent_ambiguity",
+      "note": "New destination may mean changing an existing trip. Suggested: Start a new trip to Willow Park via Cedar Library and then Silverleaf Museum.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000894",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000895",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000896",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000901",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000902",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000903",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000904",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000909",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000910",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000911",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000912",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000917",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000918",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000919",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000920",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000925",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000926",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000927",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000933",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000934",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000935",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000936",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000941",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000942",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000943",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000944",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000949",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000950",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000951",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000952",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000957",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000958",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000959",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000960",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000965",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000966",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000967",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000968",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000973",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000974",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000975",
+      "batch_id": "positive-0010",
+      "disposition": "retain_provisional",
+      "reason_code": "packet_consistent",
+      "note": "Displayed utterance matches the intended operation and required arguments in the original packet; independent full-schema review remains pending.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000005",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_cabin_lights_state",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000006",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_cabin_lights_state",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000007",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_cabin_lights_state",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000008",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_cabin_lights_state",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000013",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_cabin_lights_switch",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000014",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_cabin_lights_switch",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000015",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_cabin_lights_switch",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000016",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_cabin_lights_switch",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000021",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_distance_display_units",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000022",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_distance_display_units",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000023",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_distance_display_units",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000024",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_distance_display_units",
+          "arguments": {}
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000029",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_door_child_lock_enabled",
+          "arguments": {
+            "area": "ROW_2_RIGHT"
+          }
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000030",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_door_child_lock_enabled",
+          "arguments": {
+            "area": "ROW_2_LEFT"
+          }
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000031",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_door_child_lock_enabled",
+          "arguments": {
+            "area": "ROW_2_RIGHT"
+          }
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "train-20261201-000032",
+      "batch_id": "positive-0001",
+      "disposition": "retain_provisional",
+      "reason_code": "utterance_inference_pending_ci_replay",
+      "expected_tool_calls": [
+        {
+          "name": "get_door_child_lock_enabled",
+          "arguments": {
+            "area": "ROW_2_LEFT"
+          }
+        }
+      ],
+      "note": "Explicit intent inferred from displayed raw utterance and canonical tool registry; original request packet not stored. Exact label comparison against deterministic planner replay is mandatory in CI.",
+      "final_accepted": false
+    }
+  ],
+  "limitations": [
+    "No raw or gold changes.",
+    "Initial 16 require successful replay check.",
+    "No independent semantic adjudication or private holdout audit."
+  ]
+}
