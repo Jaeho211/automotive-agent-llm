@@ -40,6 +40,8 @@ python -c 'import torch; print(torch.__version__,torch.version.cuda,torch.cuda.i
 
 Set an approved local Trackio directory if supported by the installed version. Verify local dashboard and no external synchronization. Never pass API keys or inherited remote tracking settings. Use the host's approved network access; expose dashboards on loopback only or via approved access controls. Capture package lock and host facts privately. Confirm HF and NLTK IFEval resources before freezing pip environment.
 
+For the approved Docker-to-Enroot build, follow [training image guide](h200-training-image.md). Build on an approved image-building host, not the login node. Actual image build and GPU smoke are required.
+
 ## B. CPU verification and prepare
 
 Run the exact current CI verification commands in .github/workflows/phase1-tools.yml (including dataset export, positive review and lexical screen) locally or confirm exact-SHA CI. Do not assume prior commit CI covers modified sources. Fix genuine bugs, test, commit source only; rerun preparation after any source or dependency change.

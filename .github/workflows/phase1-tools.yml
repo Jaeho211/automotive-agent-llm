@@ -53,3 +53,5 @@ jobs:
       - run: bash scripts/slurm/h200-job.sh --help
       - run: bash -n scripts/slurm/h200-enroot.sbatch scripts/slurm/enroot-command.rc
       - run: bash scripts/slurm/h200-enroot.sbatch --help
+      - run: bash -n scripts/slurm/build-training-image.sh
+      - run: bash scripts/slurm/build-training-image.sh --help

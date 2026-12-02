@@ -139,7 +139,7 @@ function handover(){
  [["Environment","SLURM sbatch + Enroot create/start/remove · 오프라인 캐시 · 이미지 고정"],["Prepare","후보 Export → 1,035개 실제 Tokenizer → Baseline → CUDA smoke"],["Approval gate","독립 의미 검증 · Private Holdout audit · Baseline 승인. 미충족 시 중단."],["Pilot","승인 후 SFT → 모든 Checkpoint Dev 비교 → 잠정 순위"],["Regression","Dev 선정 모델의 IFEval-541 진단"],["Additional experiments","첫 Pilot 검토 후 승인된 Sweep / Resume 검증"]].forEach(([a,b],i)=>steps.append(add(el("div","step"),el("div","step-no",i+1),add(el("div"),el("h3","",a),el("p","muted",b)))));
  flow.append(steps);
  const d=panel("실행 문서");
- d.append(add(el("div","doc-links"),repoLink("H200 Handover Guide","docs/h200-handover.md"),repoLink("SLURM / Enroot","docs/h200-slurm-enroot.md"),repoLink("OMP Goal Prompt","docs/h200-omp-goal.md"),repoLink("Training Protocol","training/phase1.6/README.md"),repoLink("Independent Review","training/phase1.5/quality/independent-review.md")));
+ d.append(add(el("div","doc-links"),repoLink("H200 Handover Guide","docs/h200-handover.md"),repoLink("SLURM / Enroot","docs/h200-slurm-enroot.md"),repoLink("Docker / Enroot Image","docs/h200-training-image.md"),repoLink("OMP Goal Prompt","docs/h200-omp-goal.md"),repoLink("Training Protocol","training/phase1.6/README.md"),repoLink("Independent Review","training/phase1.5/quality/independent-review.md")));
  d.append(el("h3","","OMP 시작 지시"),el("pre","","Read AGENTS.md, docs/h200-handover.md, and docs/h200-omp-goal.md.\nExecute the defined goal. Do not bypass validation or approval gates."));
  root.append(p,status,flow,d,notice("모든 실험 산출물 및 Private Holdout은 공개 저장소 밖에 보관합니다. 실제 환경의 라이브러리 호환성 검증 후 의존성을 고정합니다."));
 }

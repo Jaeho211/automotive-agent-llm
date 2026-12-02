@@ -8,6 +8,10 @@ The site uses a host sbatch script with enroot create -n, enroot start --rw, and
 
 The existing vLLM serving image is not a verified training environment. Select an approved PyTorch/CUDA training .sqsh including Node 22, Git, Python, Transformers, TRL, Trackio, lm-eval and the other requirements. Build/validate it through the site's approved process, capture its SHA-256, and do not pip install in individual jobs. The launcher checks the image digest each time. A shared immutable clean checkout (including .git) is mounted read-only; runs and HF cache are separate writable shared mounts. Supply site-specific account, partition, QOS, mail settings and paths locally; never commit internal infrastructure details or personal addresses.
 
+## Build the training image
+
+Follow [Docker → Enroot image build](h200-training-image.md). The checked-in Dockerfile and build-training-image.sh create the training .sqsh and provenance from an approved Docker base. Use the resulting image and digest in the existing batch launcher.
+
 ## Offline prerequisites
 
 The current runners use Hugging Face snapshot_download with an immutable model revision, so stage the HF cache, not merely a flat model directory. In an approved connected environment download Qwen/Qwen3.5-0.8B at revision e2ef7817335642e36630277239ea21d48f4e9fb4, including safetensors, tokenizer and configs. Transfer the complete standard cache tree (including hub/models--Qwen--Qwen3.5-0.8B/blobs and snapshots/<revision>, preserving symlinks) to the approved shared storage. Populate lm-eval's IFEval dataset and NLTK resources using the same dependency versions and cache layout before offline runs. If a flat local checkpoint exists, verify its pinned revision provenance and stage it in standard HF cache layout; do not silently substitute unverified weights. The job sets HF_HUB_OFFLINE, TRANSFORMERS_OFFLINE and HF_DATASETS_OFFLINE to 1; missing resources fail instead of downloading. No credentials are needed in offline jobs. Verify actual cache reads in smoke. Trackio and NLTK use shared run paths; check installed Trackio behavior and local-only settings.

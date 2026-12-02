@@ -163,3 +163,7 @@ See [H200 handover](../../docs/h200-handover.md) and [OMP goal](../../docs/h200-
 The primary H200 environment uses sbatch and Enroot. See [container batch workflow](../../docs/h200-slurm-enroot.md) and scripts/slurm/h200-job.sh. Use immutable image/source and private shared mounts; prepare and approved pilot are separate jobs. For sweeps, prefer independent scheduler jobs rather than claiming physical GPU indices. No site-specific runtime validation yet.
 
 Use `scripts/slurm/h200-enroot.sbatch` for the confirmed direct Enroot lifecycle; no Pyxis required. Stage the immutable HF cache and training image before submission, with site-specific options supplied locally. See the updated SLURM guide.
+
+## Training image
+
+The [Docker → Enroot guide](../../docs/h200-training-image.md) covers training/phase1.6/Dockerfile and scripts/slurm/build-training-image.sh, immutable base digests, preserved CUDA PyTorch and the offline batch handoff. CPU CI only checks script syntax/help; image build and H200 integration still need execution.
