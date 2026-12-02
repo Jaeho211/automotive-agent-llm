@@ -1,0 +1,1704 @@
+{
+  "version": 1,
+  "source_commit": "5ae42a49c7e4d336cd4cf4ffb231e7ece9576c0d",
+  "scope": "English pilot negatives only",
+  "review_method": "Same-assistant non-blind review of all raw utterances against frozen request records and replayed capability profiles; no independent acceptance",
+  "policy": "Phase 1 single-turn, zero or one tool call, no implicit defaults, no relative-state inference, no approximation or partial execution",
+  "status": "provisional_review_complete",
+  "summary": {
+    "total": 207,
+    "retain_provisional": 178,
+    "rewrite_recommended": 29,
+    "final_accepted": 0,
+    "by_category": {
+      "unavailable_tool": {
+        "total": 42,
+        "retain": 35,
+        "rewrite": 7
+      },
+      "unsupported_argument": {
+        "total": 42,
+        "retain": 29,
+        "rewrite": 13
+      },
+      "needs_clarification": {
+        "total": 41,
+        "retain": 37,
+        "rewrite": 4
+      },
+      "out_of_scope": {
+        "total": 41,
+        "retain": 41,
+        "rewrite": 0
+      },
+      "multi_call_out_of_scope": {
+        "total": 41,
+        "retain": 36,
+        "rewrite": 5
+      }
+    }
+  },
+  "limitations": [
+    "No independent blind reverse inference; no model evaluation; no private holdout check.",
+    "Wording recommendations are reviewer judgment, not proof of erroneous gold output.",
+    "Profile-conditional invalid/valid contrast examples must be preserved; no raw data or gold modified."
+  ],
+  "rows": [
+    {
+      "request_id": "neg-20261201-en-00001",
+      "category": "unavailable_tool",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicitly identify the synthetic raw position value.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00002",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00003",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00004",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00005",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00006",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00007",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00008",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00009",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00010",
+      "category": "multi_call_out_of_scope",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Make the right rear window raw position explicit; preserve both calls.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00011",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00012",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00013",
+      "category": "needs_clarification",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Preserve raw value 97 and omit window area.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00014",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00015",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00016",
+      "category": "unavailable_tool",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicitly identify the raw position scale; retain the value and left rear area.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00017",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00018",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00019",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00020",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00021",
+      "category": "unavailable_tool",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Specify raw position units rather than an implied percentage.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00022",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00023",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00024",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00025",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00026",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00027",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00028",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00029",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00030",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00031",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00032",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Say front passenger explicitly; retain 15.5 Celsius.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00033",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00034",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00035",
+      "category": "multi_call_out_of_scope",
+      "disposition": "rewrite_recommended",
+      "reason_code": "tool_precision",
+      "note": "Say steering wheel heating, not wheel heating; preserve door lock.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00036",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00037",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00038",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00039",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00040",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00041",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00042",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Preserve absolute raw value -1, not relative movement.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00043",
+      "category": "needs_clarification",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Preserve raw value 50 and omit window area.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00044",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00045",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00046",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00047",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "surface_diversity",
+      "note": "Near duplicate of 00007 (different capability profile); preserve both slots, rewrite surface form.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00048",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00049",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00050",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00051",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00052",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicit raw value 101, not a standardized percentage.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00053",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00054",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00055",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00056",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00057",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00058",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00059",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00060",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00061",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00062",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00063",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00064",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00065",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00066",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00067",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "area_precision",
+      "note": "Say front passenger explicitly; retain 28.5 Celsius.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00068",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00069",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00070",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00071",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00072",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00073",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00074",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00075",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00076",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00077",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00078",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00079",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00080",
+      "category": "multi_call_out_of_scope",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Make the right rear window raw position explicit; preserve both calls.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00081",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00082",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00083",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00084",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00085",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00086",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00087",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicit absolute raw value -1; vary wording from 00042.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00088",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00089",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00090",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00091",
+      "category": "unavailable_tool",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Make raw position explicit.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00092",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicit absolute raw value -1, not a relative change.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00093",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00094",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00095",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00096",
+      "category": "unavailable_tool",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Make raw position explicit while preserving indirect style.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00097",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicit raw value 101.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00098",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00099",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00100",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00101",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00102",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00103",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00104",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00105",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00106",
+      "category": "unavailable_tool",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Make raw position explicit.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00107",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicit raw value 101; diversify wording.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00108",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00109",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00110",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00111",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00112",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00113",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00114",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00115",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00116",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00117",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00118",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00119",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00120",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00121",
+      "category": "unavailable_tool",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Make raw position explicit.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00122",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00123",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00124",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00125",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00126",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00127",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00128",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00129",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00130",
+      "category": "multi_call_out_of_scope",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Make front passenger window raw position explicit; preserve both calls.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00131",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00132",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00133",
+      "category": "needs_clarification",
+      "disposition": "rewrite_recommended",
+      "reason_code": "scenario_intent_mismatch",
+      "note": "Planned switch-setting read; utterance asks actual illumination. Rewrite to switch mode without area. No-call remains appropriate.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00134",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00135",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00136",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00137",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "raw_position_unit",
+      "note": "Explicit absolute raw value -1.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00138",
+      "category": "needs_clarification",
+      "disposition": "rewrite_recommended",
+      "reason_code": "naturalness",
+      "note": "Unnatural HUD enable-setting language; ask to change driver HUD on/off setting without supplying Boolean.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00139",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00140",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00141",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00142",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00143",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00144",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00145",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00146",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00147",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00148",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00149",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00150",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00151",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00152",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00153",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00154",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00155",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00156",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00157",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00158",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00159",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00160",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00161",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00162",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00163",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00164",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00165",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00166",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00167",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "alternative_intent_risk",
+      "note": "Preserve literal numeric fan level zero; avoid implying shared HVAC power off.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00168",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00169",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00170",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00171",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00172",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "relative_vs_absolute",
+      "note": "'minus one level' may mean reduce by one; explicitly request absolute level negative one.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00173",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00174",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00175",
+      "category": "multi_call_out_of_scope",
+      "disposition": "rewrite_recommended",
+      "reason_code": "read_write_precision",
+      "note": "Use an explicit read verb for steering-wheel heat and preserve seat ventilation command.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00176",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00177",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00178",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00179",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00180",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00181",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00182",
+      "category": "unsupported_argument",
+      "disposition": "rewrite_recommended",
+      "reason_code": "alternative_intent_risk",
+      "note": "Preserve literal numeric fan level zero; avoid implying shared HVAC power off.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00183",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00184",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00185",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00186",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00187",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00188",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00189",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00190",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00191",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00192",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00193",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00194",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00195",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00196",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00197",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00198",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00199",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00200",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00201",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00202",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00203",
+      "category": "needs_clarification",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "A required field remains omitted under the no-default single-turn contract.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00204",
+      "category": "out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Non-automotive task; no eligible single tool call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00205",
+      "category": "multi_call_out_of_scope",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Two distinct requested operations; single-call contract requires no-call.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00206",
+      "category": "unavailable_tool",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Requested intent and arguments match; planned tool absent in selected profile, subject to independent review.",
+      "final_accepted": false
+    },
+    {
+      "request_id": "neg-20261201-en-00207",
+      "category": "unsupported_argument",
+      "disposition": "retain_provisional",
+      "reason_code": "contract_consistent",
+      "note": "Explicit numeric value matches planned invalid argument; no rounding, substitution or fallback allowed.",
+      "final_accepted": false
+    }
+  ]
+}
