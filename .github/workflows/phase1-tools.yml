@@ -29,6 +29,7 @@ jobs:
       - run: node scripts/validate_phase1_training.mjs self-test
       - run: node scripts/validate_phase1_training.mjs verify-raw pilot
       - run: node scripts/verify_english_positive_review.mjs
+      - run: node scripts/english_blind_validation.mjs self-test
       - run: node --check web/app.js
       - run: node web/build.mjs
       - run: python3 scripts/run_phase1_qwen35.py self-test

@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "source_commit": "b5e73b6505d7418011131697fdcde4d1e75f9512",
+  "source_review": "english-positive-review-v1.json",
+  "status": "provisional_revision_candidate",
+  "final_accepted": 0,
+  "summary": {
+    "reviewed_scope": 828,
+    "rewritten": 30,
+    "unchanged": 798
+  },
+  "method": "Apply the reviewed alternatives only, preserve immutable raw responses and fixed labels. Verify against original utterances in CI. No independent acceptance.",
+  "rows": [
+    {
+      "request_id": "train-20261201-000166",
+      "original_utterance": "Could you see if the AC setting for both front seats is on?",
+      "utterance": "Could you see if the A/C compressor setting for both front seats is on?",
+      "reason_code": "compressor_vs_hvac"
+    },
+    {
+      "request_id": "train-20261201-000167",
+      "original_utterance": "Is AC enabled for both front seats?",
+      "utterance": "Both front seats' A/C compressor enabled?",
+      "reason_code": "compressor_vs_hvac"
+    },
+    {
+      "request_id": "train-20261201-000207",
+      "original_utterance": "What's the passenger-side fan level?",
+      "utterance": "What's the front passenger's fan level?",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-000255",
+      "original_utterance": "What's the wheel heater level?",
+      "utterance": "What's the steering wheel heater level?",
+      "reason_code": "tool_precision"
+    },
+    {
+      "request_id": "train-20261201-000264",
+      "original_utterance": "The passenger side feels cooler than expected; what temperature is the sensor measuring there?",
+      "utterance": "The front passenger side feels cooler than expected; what temperature is the sensor measuring in that climate zone?",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-000279",
+      "original_utterance": "Passenger-side target temperature?",
+      "utterance": "Front passenger target temperature?",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-000399",
+      "original_utterance": "Show battery energy in watt-hours.",
+      "utterance": "Battery energy display unit to watt-hours.",
+      "reason_code": "display_unit_vs_read"
+    },
+    {
+      "request_id": "train-20261201-000421",
+      "original_utterance": "Turn off the air conditioning for both front seats.",
+      "utterance": "Switch off the A/C compressor for both front seats.",
+      "reason_code": "compressor_vs_hvac"
+    },
+    {
+      "request_id": "train-20261201-000423",
+      "original_utterance": "AC on for both front seats.",
+      "utterance": "Front seats' A/C compressor on.",
+      "reason_code": "compressor_vs_hvac"
+    },
+    {
+      "request_id": "train-20261201-000527",
+      "original_utterance": "Set passenger temperature to 26 Celsius.",
+      "utterance": "Set front passenger temperature to 26 Celsius.",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-000543",
+      "original_utterance": "Unlock the right rear window controls.",
+      "utterance": "Right rear window child lock, release it.",
+      "reason_code": "tool_precision"
+    },
+    {
+      "request_id": "train-20261201-000551",
+      "original_utterance": "Driver's window position to 50, please.",
+      "utterance": "Driver's window raw position to fifty, please.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "train-20261201-000670",
+      "original_utterance": "Would you see how much time is left on this charge?",
+      "utterance": "Would you check how much longer it will take to finish charging?",
+      "reason_code": "charging_state_vs_time"
+    },
+    {
+      "request_id": "train-20261201-000718",
+      "original_utterance": "Would you check whether the AC setting serving both front seats is enabled?",
+      "utterance": "Would you check whether the A/C compressor is enabled for both front seats?",
+      "reason_code": "compressor_vs_hvac"
+    },
+    {
+      "request_id": "train-20261201-000719",
+      "original_utterance": "Both front zones' AC setting on?",
+      "utterance": "Both front zones' A/C compressor setting on?",
+      "reason_code": "compressor_vs_hvac"
+    },
+    {
+      "request_id": "train-20261201-000726",
+      "original_utterance": "Would you check whether the driver and passenger climate zones are in automatic mode?",
+      "utterance": "Would you check whether the driver and front passenger climate zones are in automatic mode?",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-000815",
+      "original_utterance": "Passenger-side measured air temperature?",
+      "utterance": "Front passenger measured air temperature?",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-000975",
+      "original_utterance": "Both front zones' AC setting off, please.",
+      "utterance": "Both front zones' A/C compressor off, please.",
+      "reason_code": "compressor_vs_hvac"
+    },
+    {
+      "request_id": "train-20261201-001015",
+      "original_utterance": "Passenger climate fan to level three.",
+      "utterance": "Front passenger climate fan to level three.",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-001047",
+      "original_utterance": "Passenger seat heat to level two.",
+      "utterance": "Front passenger seat heat to level two.",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-001102",
+      "original_utterance": "Would you put the driver's window at position sixty-one?",
+      "utterance": "Would you put the driver's window at a raw position of sixty-one?",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "train-20261201-001103",
+      "original_utterance": "Set left rear window position to fifty-seven.",
+      "utterance": "Left rear window raw position to fifty-seven.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "train-20261201-001104",
+      "original_utterance": "I'd like a little fresh air in the back; set the right rear window's position value to twenty-one.",
+      "utterance": "I'd like a little fresh air in the back; set the right rear window's raw position to twenty-one.",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "train-20261201-001214",
+      "original_utterance": "Can you check how the charging session is progressing right now?",
+      "utterance": "Can you check what state the charging session is in right now?",
+      "reason_code": "charging_state_vs_time"
+    },
+    {
+      "request_id": "train-20261201-001271",
+      "original_utterance": "AC enabled for the two front climate zones?",
+      "utterance": "A/C compressor enabled for the two front climate zones?",
+      "reason_code": "compressor_vs_hvac"
+    },
+    {
+      "request_id": "train-20261201-001447",
+      "original_utterance": "New destination Maple Plaza, via Silverleaf Museum then Cedar Library.",
+      "utterance": "Start new trip to Maple Plaza via Silverleaf Museum then Cedar Library.",
+      "reason_code": "destination_intent"
+    },
+    {
+      "request_id": "train-20261201-001455",
+      "original_utterance": "New route to 10, 20 via 30, 40.",
+      "utterance": "New map route to x ten y twenty via x thirty y forty.",
+      "reason_code": "map_pose_precision"
+    },
+    {
+      "request_id": "train-20261201-001576",
+      "original_utterance": "It's getting quite hot in the front; enable maximum air conditioning mode.",
+      "utterance": "It's getting quite hot in the front; enable maximum A/C mode for the front climate system.",
+      "reason_code": "area_precision"
+    },
+    {
+      "request_id": "train-20261201-001654",
+      "original_utterance": "Could you set the left rear window position reading to seventy-two on its zero-to-one-hundred scale?",
+      "utterance": "Could you set the left rear window to a raw position of seventy-two?",
+      "reason_code": "raw_position_unit"
+    },
+    {
+      "request_id": "train-20261201-001656",
+      "original_utterance": "I'd like plenty of outside air on the driver's side; set the driver window's position value to eighty-three.",
+      "utterance": "I'd like plenty of outside air on the driver's side; set the driver's window to a raw position of eighty-three.",
+      "reason_code": "raw_position_unit"
+    }
+  ]
+}

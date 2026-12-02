@@ -287,6 +287,48 @@ function applyEnglishNegativeRevisions(inputs,negative){
  return revised;
 }
 
+
+function applyEnglishPositiveRevisions(inputs,plan){
+ const dir="training/phase1.5/quality/",path=dir+"english-positive-revisions-v1.json";
+ if(!existsSync(resolve(root,path)))return null;
+ const ledger=parse(path),review=parse(dir+"english-positive-review-v1.json");
+ check(ledger.version===1&&ledger.status==="provisional_revision_candidate"&&ledger.final_accepted===0,"unexpected positive revision status");
+ const ids=new Set(plan.rows.filter(r=>r.language==="en").map(r=>r.request_id));
+ check(ids.size===828&&review.rows.length===828&&new Set(review.rows.map(r=>r.request_id)).size===828&&review.rows.every(r=>ids.has(r.request_id)),"positive review coverage");
+ const expected=new Map(review.rows.filter(r=>r.disposition==="rewrite_recommended").map(r=>[r.request_id,r]));
+ check(expected.size===30&&ledger.rows.length===30&&new Set(ledger.rows.map(r=>r.request_id)).size===30,"positive revision count mismatch");
+ const revisions=new Map(ledger.rows.map(r=>[r.request_id,r])),seen=new Set();
+ for(const r of ledger.rows){
+  check(Object.keys(r).sort().join(",")==="original_utterance,reason_code,request_id,utterance","unexpected positive revision fields");
+  check(expected.has(r.request_id)&&r.reason_code===expected.get(r.request_id).reason_code&&r.utterance===expected.get(r.request_id).suggested_utterance,"unreviewed positive revision");
+  parseRawLine(JSON.stringify({request_id:r.request_id,utterance:r.utterance}));
+  check(typeof r.original_utterance==="string"&&normalized(r.original_utterance)!==normalized(r.utterance),"unchanged positive revision");
+ }
+ const revised=inputs.map(b=>({...b,text:parseRaw(b.text).map(r=>{
+  const revision=revisions.get(r.request_id);if(!revision)return JSON.stringify(r);
+  check(r.utterance===revision.original_utterance&&!seen.has(r.request_id),"positive raw provenance mismatch "+r.request_id);
+  seen.add(r.request_id);return JSON.stringify({request_id:r.request_id,utterance:revision.utterance});
+ }).join("\n")+"\n"}));
+ check(seen.size===30,"missing positive revision source");return revised;
+}
+export function englishRevisionCandidate(){
+ const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
+ const plan=makePlan(split,profiles,policy,"pilot"),bank=makePlan(split,profiles,policy,"main"),negative=buildNegatives(plan,bank,policy);
+ const historic=plan.legacy??plan,oldNeg=negative.legacy??negative,inputs=knownInputs();
+ const original=validateResponses(historic,oldNeg,inputs);
+ const neg=applyEnglishNegativeRevisions(inputs,negative);check(neg,"negative revision ledger missing");
+ const pos=applyEnglishPositiveRevisions(neg,plan);check(pos,"positive revision ledger missing");
+ const candidate=validateResponses(historic,oldNeg,pos);
+ check(candidate.joined.length===1899&&candidate.joined.length===original.joined.length,"archive count");
+ check(candidate.joined.every((x,i)=>{const y=original.joined[i];return stable({...x,utterance:y.utterance})===stable(y)}),"revision changed metadata or gold");
+ const changed=candidate.joined.filter((x,i)=>x.utterance!==original.joined[i].utterance);
+ check(changed.length===59&&changed.every(x=>x.language==="en")&&changed.filter(x=>x.category==="positive").length===30,"unexpected revision scope");
+ const english=candidate.joined.filter(x=>x.language==="en"),positive=english.filter(x=>x.category==="positive");
+ check(english.length===1035&&positive.length===828&&english.every(x=>x.tool_calls.length===(x.category==="positive"?1:0)),"English candidate contract");
+ const rows=english.map(r=>({...r,tools:[...plan.ctx.byProfile[r.profile].values()].map(fn=>({type:"function",function:fn}))}));
+ return {rows,summary:{status:"structural_pass_only",archive_rows:1899,english:1035,positive:828,negative:207,rewritten:59,final_accepted:0,semantic_review:"independent_required",holdout_leakage:"not_run"}};
+}
+
 function main(){
  const [cmd,tier="pilot",out]=process.argv.slice(2);
  const {split,profiles}=load(),policy=parse("training/phase1.5/policy.json");
