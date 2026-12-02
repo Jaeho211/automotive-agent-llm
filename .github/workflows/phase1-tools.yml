@@ -51,3 +51,5 @@ jobs:
       - run: python3 scripts/preflight_phase1_tokens.py self-test
       - run: bash -n scripts/slurm/h200-job.sh
       - run: bash scripts/slurm/h200-job.sh --help
+      - run: bash -n scripts/slurm/h200-enroot.sbatch scripts/slurm/enroot-command.rc
+      - run: bash scripts/slurm/h200-enroot.sbatch --help

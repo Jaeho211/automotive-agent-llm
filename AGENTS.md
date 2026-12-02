@@ -73,3 +73,6 @@ Start with docs/h200-handover.md and docs/h200-omp-goal.md. Prepare must pass ac
 
 ## H200 execution target
 Owner confirmed SLURM sbatch + Enroot. Use docs/h200-slurm-enroot.md and scripts/slurm/h200-job.sh inside approved container. No login-node training or driver changes, no guessed partition/account/GPU IDs, no automatic training submission after prepare. Preserve immutable image and source, identical environment and shared private mounts. Separate one-GPU jobs by default; site runtime still unverified.
+
+## Direct Enroot launcher
+Use scripts/slurm/h200-enroot.sbatch (host) and h200-job.sh (container). The site uses enroot create/start/remove, not a required Pyxis plugin. Stage offline pinned HF cache and approved training image. Do not commit site-specific paths/account/email or assume the vLLM serving image supports training. Host launcher verifies image SHA, unique container, one GPU and clean source; runtime validation remains pending.

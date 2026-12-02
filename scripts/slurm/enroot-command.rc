@@ -1,0 +1,3 @@
+#!/bin/sh
+# Host-side Enroot --rc command script. Do not use a serving image ENTRYPOINT.
+exec "$@"

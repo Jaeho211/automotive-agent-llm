@@ -8,7 +8,7 @@ Goal: establish a reproducible single-turn non-thinking Qwen3.5-0.8B baseline an
 
 ## A. Host and environment
 
-**Primary target: SLURM sbatch + Enroot.** Follow [SLURM/Enroot execution](h200-slurm-enroot.md) for image preparation, mounts and batch commands. The shell commands in sections B–D are container-side reference commands, not login-node execution. The standalone venv example below is a fallback only if the site explicitly authorizes it; for Enroot use the same pinned image/overlay and in-container paths across all jobs.
+**Primary target: SLURM sbatch + direct Enroot create/start/remove.** Use scripts/slurm/h200-enroot.sbatch with an approved training image and offline cache. Follow [SLURM/Enroot execution](h200-slurm-enroot.md) for image preparation, mounts and batch commands. The shell commands in sections B–D are container-side reference commands, not login-node execution. The standalone venv example below is a fallback only if the site explicitly authorizes it; for Enroot use the same pinned image/overlay and in-container paths across all jobs.
 
 Use an allocated H200, not someone else's GPU. On SLURM request a GPU through the approved local partition/account and run inside the allocation. Do not hard-code a partition or overwrite scheduler CUDA_VISIBLE_DEVICES. On an exclusively allocated two-GPU workstation, use indices 0/1 only after checking allocation. Keep artifacts in an approved private storage area outside the clone. Provision space for multiple full model/optimizer checkpoints and resume copies. No secrets, company logs, private holdout or weights in public Git.
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Container-side batch entrypoint. Submit using the site's existing SLURM/Enroot launcher.
-# Pyxis example is documented in docs/h200-slurm-enroot.md.
+# Direct Enroot launcher: scripts/slurm/h200-enroot.sbatch.
 set -euo pipefail
 umask 077
 
@@ -35,7 +35,11 @@ export NLTK_DATA="${NLTK_DATA:-$RUN_ROOT/cache/nltk}"
 export TRACKIO_DIR="${TRACKIO_DIR:-$RUN_ROOT/trackio}"
 mkdir -p "$HF_HOME" "$NLTK_DATA" "$TRACKIO_DIR"
 [[ -z $(git status --porcelain --untracked-files=no) ]] || { echo 'Dirty tracked source' >&2; exit 2; }
-printf 'SLURM_JOB_ID=%s stage=%s repo=%s\n' "$SLURM_JOB_ID" "$stage" "$(git rev-parse HEAD)"
+source_sha=$(git rev-parse HEAD)
+if [[ -n "${EXPECTED_REPO_SHA:-}" && "$source_sha" != "$EXPECTED_REPO_SHA" ]]; then
+  echo 'Mounted checkout differs from submission SHA' >&2; exit 2
+fi
+printf 'SLURM_JOB_ID=%s stage=%s repo=%s image=%s\n' "$SLURM_JOB_ID" "$stage" "$source_sha" "${PHASE1_IMAGE_SHA256:-not-recorded}"
 python -m pip check
 python - <<'PY'
 import torch
