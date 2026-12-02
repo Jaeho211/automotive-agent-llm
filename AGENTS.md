@@ -49,3 +49,6 @@ Owner decision: English-only is the formal active plan, not an optional filter. 
 
 ## Phase 1.6 preparation (owner decision 2026-12-02)
 Use TRL + Transformers + PyTorch/Accelerate + HF Datasets, Trackio local-only, YAML experiment configs. See training/phase1.6/README.md. Candidate export does not approve SFT: independent semantic acceptance, leakage audit and English dev baseline review remain mandatory. First training proposal: full text path, frozen vision, BF16, max 16K, explicit assistant/EOS labels, no packing. Keep logs/checkpoints/holdouts outside public repository. No test-driven model selection.
+
+## Phase 1.7 and main-first code workflow (2026-12-02)
+Owner requested main-first implementation for small source changes. Record CPU CI and GPU verification separately; do not block source commits on unavailable GPU. Preserve the candidate/expected-head gate for raw data generation. Use expected-head fast-forward updates, no force push. Local checkpoints are evaluated only against the approved English dev baseline using matching prompts, evaluator hashes and decoding protocol. Provisional dev ordering is not final acceptance. Keep test locked and private artifacts outside the repository.

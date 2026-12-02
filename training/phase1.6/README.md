@@ -21,11 +21,11 @@ Tokenization uses the same non-thinking generation prefix as baseline and checks
 1. Run official BF16 baseline on English dev and review failures.
 2. Independent semantic adjudication for all 1,035 rows, including positives and revised negatives. Explicit per-row acceptance and exact text hashes. Resolve or report deficits; no automatic relabeling.
 3. Private holdout isolation and leakage audit; public pilot is regression/dev only. Freeze the acceptance manifest and dataset hashes.
-4. Validate the draft TRL runner with real tokenizer and CUDA forward/backward smoke; implement checkpoint evaluator and run comparison. Use no external logging backend; Trackio local only.
+4. Validate the draft TRL runner with real tokenizer and CUDA forward/backward smoke; validate the checkpoint evaluator and run comparison. Use no external logging backend; Trackio local only.
 5. Choose checkpoint by dev tool-calling metrics, not test or loss alone. Use IFEval for regression; BFCL and multi-turn scope pending context review.
 6. Run pilot before main-scale expansion. Do not tune on final test.
 
-Current increment: candidate exporter, tokenization contract, proposed YAML and draft TRL runner. No accepted dataset, real tokenizer run, checkpoint evaluation or GPU claim. Dependency lock to be resolved on compatible host. TRL pretokenized dataset with explicit labels and custom collator is the intended integration; verify preservation of labels end to end.
+Current increment: candidate exporter, tokenization contract, proposed YAML and draft TRL runner. No accepted dataset, real tokenizer run, measured checkpoint evaluation or GPU claim. Dependency lock to be resolved on compatible host. TRL pretokenized dataset with explicit labels and custom collator is the intended integration; verify preservation of labels end to end.
 
 ## Draft training runner
 
@@ -44,4 +44,22 @@ CUDA_VISIBLE_DEVICES=0 python scripts/train_phase1_qwen35.py pilot \
 
 Approval is a private manual attestation, not a generated or cryptographically authenticated reviewer identity. Required JSON fields: candidate_manifest_sha256, semantic_review="independent_completed", reviewer (nonempty), holdout_leakage="passed", holdout_audit_sha256, baseline_manifest_sha256, baseline_review="approved_for_pilot", rows (all 1035 objects with id, disposition="accepted", utterance_sha256). Keep the underlying independent review and holdout audit records locally. The runner verifies matching hashes and row coverage; it cannot determine semantic truth or validate an attestation by itself. If any row requires revision, do not fabricate acceptance; revise the candidate and re-audit.
 
-No checkpoint resume or checkpoint evaluator yet. No runtime compatibility claim for the unpinned TRL/Trackio versions; run GPU smoke and freeze a tested dependency set before pilot.
+No checkpoint resume yet; checkpoint evaluator source is available. No runtime compatibility claim for the unpinned TRL/Trackio versions; run GPU smoke and freeze a tested dependency set before pilot.
+
+## Phase 1.7 — paired checkpoint dev evaluation
+
+Use the current runner for both base and trained models, on the same English dev subset, BF16 greedy and 16K cap. The model checkpoint must be from a completed approved pilot training run and match its saved file hashes. A new baseline is required if the evaluation code changed; run it before approving the training run. Epoch checkpoint names are recorded in the training manifest. Example:
+
+```sh
+python scripts/run_phase1_qwen35.py dev --track expanded --out ~/automotive-runs/baseline-v2
+# After approved training, for each recorded checkpoint:
+python scripts/run_phase1_qwen35.py dev --track expanded \
+  --training-run ~/automotive-runs/sft-pilot-v2 --checkpoint final \
+  --out ~/automotive-runs/dev-final-v2
+python scripts/compare_phase1_results.py compare \
+  --baseline ~/automotive-runs/baseline-v2 \
+  --candidate ~/automotive-runs/dev-final-v2 \
+  --out ~/automotive-runs/comparison-v2.json --trackio
+```
+
+Repeat --candidate for epoch checkpoints. Reports contain percentage-point deltas, exact paired improvements/regressions, seen/dev-unseen positive partitions, categories/domains/tools and provisional dev ranking. Ranking priority: macro positive tool exact match, no-call recall, overall exact match, format validity. No automatic claim of acceptance; review regressions and sparse group counts before locking a checkpoint. Conditional argument accuracy can change denominator. Trackio logging is optional and aggregate-only, not a model registry. Baseline and checkpoint evaluation should use the same GPU and software environment for timing comparisons; this comparator does not claim latency equivalence or compare timing. No public test evaluation or tuning. All run paths remain outside the repository. No CUDA validation yet.

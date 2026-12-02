@@ -9,7 +9,7 @@ from pathlib import Path
 import subprocess
 import sys
 from run_phase1_qwen35 import (
-    ROOT, MODEL, REVISION, git, strict_load, sha256, write_json, smoke_row
+    ROOT, MODEL, REVISION, git, strict_load, sha256, write_json, smoke_row, model_files
 )
 from phase1_sft_tokens import encode
 
@@ -52,7 +52,7 @@ def approved_rows(directory, approval_path, baseline_dir):
     require(baseline["status"] == "completed" and baseline["model"] == MODEL and
             baseline["revision"] == REVISION and baseline["language"] == "en" and
             baseline["track"] == "expanded" and baseline["split"] == "dev" and
-            baseline["dtype"] == "bfloat16", "English BF16 baseline required")
+            baseline["dtype"] == "bfloat16" and baseline.get("model_source")=={"kind":"base"}, "English BF16 baseline required")
     require(baseline["artifact_sha256"]["report.json"] == sha256(baseline_dir / "report.json")
             and approval["baseline_manifest_sha256"] == sha256(baseline_dir / "manifest.json")
             and approval["baseline_review"] == "approved_for_pilot",
@@ -216,6 +216,13 @@ def run(args):
         require(math.isfinite(result.training_loss),"nonfinite training loss")
         trainer.save_model(str(out/"final"))
         tokenizer.save_pretrained(out/"final")
+        saved = {"final": model_files(out/"final")}
+        for path in sorted((out/"checkpoints").glob("checkpoint-*")):
+            if path.is_dir() and path.name.split("-")[-1].isdigit():
+                saved[path.name] = model_files(path)
+        require(all(any(k.endswith(".safetensors") for k in files)
+                    for files in saved.values()), "missing saved checkpoint weights")
+        manifest["saved_checkpoint_files_sha256"]=saved
         manifest["status"]="completed"
         manifest["train_metrics"]=result.metrics
         write_json(mp,manifest)

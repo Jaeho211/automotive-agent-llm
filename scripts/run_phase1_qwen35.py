@@ -149,6 +149,34 @@ def self_test():
 def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
 
+def model_files(path):
+    # Only files consumed by from_pretrained; optimizer/RNG state is not inference input.
+    return {str(p.relative_to(path)): sha256(p) for p in sorted(path.rglob("*"))
+            if p.is_file() and p.suffix in (".json", ".jinja", ".safetensors", ".txt", ".model")}
+
+def local_checkpoint(train_dir, name):
+    train_dir = Path(train_dir).resolve()
+    if train_dir == ROOT or ROOT in train_dir.parents:
+        raise ValueError("training run must remain outside repository")
+    m = strict_load((train_dir / "manifest.json").read_text(encoding="utf-8"))
+    if m["status"] != "completed" or m["mode"] != "pilot":
+        raise ValueError("completed approved pilot run required")
+    if m["config"]["model"]["name"] != MODEL or m["config"]["model"]["revision"] != REVISION:
+        raise ValueError("unexpected base model")
+    if name != "final" and not re.fullmatch(r"checkpoint-[0-9]+", name):
+        raise ValueError("invalid checkpoint name")
+    path = (train_dir / ("final" if name == "final" else "checkpoints/" + name)).resolve()
+    if train_dir not in path.parents or not path.is_dir():
+        raise ValueError("invalid checkpoint path")
+    hashes = model_files(path)
+    if not hashes or hashes != m["saved_checkpoint_files_sha256"][name]:
+        raise ValueError("checkpoint files differ from completed training manifest")
+    if not any(k.endswith(".safetensors") for k in hashes):
+        raise ValueError("safetensors weights required")
+    return path, {"kind":"sft", "checkpoint":name,
+                  "training_manifest_sha256":sha256(train_dir / "manifest.json"),
+                  "approved_baseline_manifest_sha256":m["provenance"]["baseline_manifest_sha256"]}
+
 def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False)
                     + "\n", encoding="utf-8")
@@ -189,6 +217,10 @@ def run(args):
     if git("status", "--porcelain", "--untracked-files=no"):
         raise RuntimeError("tracked repository changes; commit the experiment first")
 
+    if args.training_run and (args.mode != "dev" or args.language != "en" or args.revision != REVISION):
+        raise ValueError("checkpoint evaluation is English dev only")
+    if not args.training_run and args.checkpoint != "final":
+        raise ValueError("--checkpoint requires --training-run")
     out = Path(args.out).resolve()
     # Refuse accidental persistence into the source tree.
     if out == ROOT or ROOT in out.parents:
@@ -208,6 +240,12 @@ def run(args):
                 "prompt_contract": "phase1.4 SIP v1; no native tools; no repair",
                 "timing_definition": "synchronized input-on-GPU to first generated token and generate return; includes stream token transfer; excludes tokenization and model load",
                 "seed": 0}
+    manifest["model_source"] = {"kind":"base"}
+    manifest["evaluation_contract_sha256"] = {
+        p:sha256(ROOT / p) for p in (
+            "scripts/run_phase1_qwen35.py", "scripts/evaluate_phase1.mjs",
+            "scripts/phase1_benchmark.mjs", "scripts/phase1_prompt.mjs",
+            "benchmarks/phase1.3/pilot-cases.jsonl")}
     manifest_path = out / "manifest.json"
     write_json(manifest_path, manifest)
     try:
@@ -217,11 +255,14 @@ def run(args):
             [sys.executable, "-m", "pip", "freeze"], text=True), encoding="utf-8")
 
         # Use only the official checkpoint snapshot; no remote code.
-        snapshot = Path(snapshot_download(repo_id=MODEL, revision=args.revision,
-                                          allow_patterns=["*.json", "*.jinja", "*.safetensors",
-                                                          "*.txt", "*.model"])).resolve()
-        if snapshot.name != args.revision:
-            raise RuntimeError("resolved snapshot does not match requested revision")
+        if args.training_run:
+            snapshot, manifest["model_source"] = local_checkpoint(args.training_run, args.checkpoint)
+        else:
+            snapshot = Path(snapshot_download(repo_id=MODEL, revision=args.revision,
+                                              allow_patterns=["*.json", "*.jinja", "*.safetensors",
+                                                              "*.txt", "*.model"])).resolve()
+            if snapshot.name != args.revision:
+                raise RuntimeError("resolved snapshot does not match requested revision")
         manifest["checkpoint_files_sha256"] = {
             str(p.relative_to(snapshot)): sha256(p)
             for p in sorted(snapshot.rglob("*")) if p.is_file()}
@@ -250,7 +291,7 @@ def run(args):
         template = tokenizer.get_chat_template()
         manifest["chat_template_sha256"] = hashlib.sha256(template.encode()).hexdigest()
         (out / "chat_template.jinja").write_text(template, encoding="utf-8")
-        context_limit = int(model.config.text_config.max_position_embeddings)
+        context_limit = min(16384, int(model.config.text_config.max_position_embeddings))
         eos = model.generation_config.eos_token_id
         if eos is None:
             eos = tokenizer.eos_token_id
@@ -405,6 +446,8 @@ def main():
     parser.add_argument("--language", choices=["all", "en", "ko"], default="en")
     parser.add_argument("--revision", default=REVISION)
     parser.add_argument("--device", default="cuda:0")
+    parser.add_argument("--training-run", help="completed private pilot run directory")
+    parser.add_argument("--checkpoint", default="final", help="final or checkpoint-N")
     parser.add_argument("--out", help="new directory outside repository")
     args = parser.parse_args()
     if args.mode == "self-test":
