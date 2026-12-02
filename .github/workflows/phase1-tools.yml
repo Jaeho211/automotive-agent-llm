@@ -55,3 +55,6 @@ jobs:
       - run: bash scripts/slurm/h200-enroot.sbatch --help
       - run: bash -n scripts/slurm/build-training-image.sh
       - run: bash scripts/slurm/build-training-image.sh --help
+      - run: python3 scripts/prefetch_phase1_model.py self-test
+      - run: bash -n scripts/slurm/submit-h200.sh
+      - run: bash scripts/slurm/submit-h200.sh --help

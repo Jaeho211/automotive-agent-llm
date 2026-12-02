@@ -79,3 +79,6 @@ Use scripts/slurm/h200-enroot.sbatch (host) and h200-job.sh (container). The sit
 
 ## Training image build
 Use training/phase1.6/Dockerfile and scripts/slurm/build-training-image.sh on an approved Docker/Enroot build host. Preserve NVIDIA torch/CUDA and pip constraints, record base digests and image checksum, use minimal build context. No model/data/credentials embedded, no GPU job from image builder. Build/Enroot/CUDA validation remains pending until actually executed.
+
+## Model cache prefetch
+Reuse the exact baseline MODEL/REVISION. Download only via approved connected environment, preserve standard HF cache and local hash receipt, verify before sbatch and inside offline GPU jobs. Never substitute a floating model or automatically chain training after preparation. IFEval resources remain separate. See scripts/prefetch_phase1_model.py and scripts/slurm/submit-h200.sh.

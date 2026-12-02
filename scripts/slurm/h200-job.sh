@@ -40,6 +40,7 @@ if [[ -n "${EXPECTED_REPO_SHA:-}" && "$source_sha" != "$EXPECTED_REPO_SHA" ]]; t
   echo 'Mounted checkout differs from submission SHA' >&2; exit 2
 fi
 printf 'SLURM_JOB_ID=%s stage=%s repo=%s image=%s\n' "$SLURM_JOB_ID" "$stage" "$source_sha" "${PHASE1_IMAGE_SHA256:-not-recorded}"
+python scripts/prefetch_phase1_model.py check --hf-home "$HF_HOME"
 python -m pip check
 python - <<'PY'
 import torch

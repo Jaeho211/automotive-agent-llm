@@ -19,6 +19,17 @@ bash scripts/slurm/build-training-image.sh "$IMAGE_OUTPUT_DIR"
 
 Optional overrides: BASE_IMAGE (compatible PyTorch image), NODE_IMAGE (Node 22 amd64 image), IMAGE_TAG. The script pulls both Docker bases, records/resolves their immutable registry digests, builds from a minimal temporary context, checks Python packages/imports and Node, records the Docker image ID and pip freeze, then imports that image with Enroot dockerd://. It never submits a GPU job or overwrites an output directory. On failure, preserve diagnostics and use a new directory after fixing the cause. The resulting directory contains automotive-sft.sqsh, SHA256SUMS, build-info.txt, pip-freeze.txt and runtime-versions.txt. Verify checksums before transfer/use.
 
+## Optional model prefetch during image build
+
+Set HOST_HF_HOME to an approved shared cache directory before invoking the build script. It runs the model prefetch in the freshly built Docker image before Enroot conversion, without needing host Python packages. The cache is outside the image and must be transferred with its full tree, symlinks and receipt if the build host differs from the SLURM host.
+
+```bash
+export HOST_HF_HOME=/path/to/private/hf-cache
+bash scripts/slurm/build-training-image.sh "$IMAGE_OUTPUT_DIR"
+```
+
+Without HOST_HF_HOME the image build does not fetch weights. Use the submission wrapper or the standalone prefetch script instead. IFEval/NLTK remain separate offline prerequisites.
+
 ## Manual equivalent
 
 From the repo root, use a minimal isolated build context. The following tag-based commands are convenient for debugging; prefer the script for digest provenance.

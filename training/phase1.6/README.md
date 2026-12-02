@@ -167,3 +167,7 @@ Use `scripts/slurm/h200-enroot.sbatch` for the confirmed direct Enroot lifecycle
 ## Training image
 
 The [Docker → Enroot guide](../../docs/h200-training-image.md) covers training/phase1.6/Dockerfile and scripts/slurm/build-training-image.sh, immutable base digests, preserved CUDA PyTorch and the offline batch handoff. CPU CI only checks script syntax/help; image build and H200 integration still need execution.
+
+## Automatic model staging
+
+Use `scripts/prefetch_phase1_model.py fetch --hf-home PATH` or `scripts/slurm/submit-h200.sh` to prefetch the pinned base before GPU allocation. The image builder supports optional HOST_HF_HOME for CPU prefetch with the built Docker image. GPU jobs verify a receipt and stay offline. IFEval/NLTK staging remains separate. See SLURM guide.

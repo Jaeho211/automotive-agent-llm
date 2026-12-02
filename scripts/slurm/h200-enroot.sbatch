@@ -80,6 +80,9 @@ enroot start --rw \
     --env "EXPECTED_REPO_SHA=$source_sha" \
     --env RUN_ROOT=/runs \
     --env HF_HOME=/hf-cache \
+    --env HF_HUB_CACHE=/hf-cache/hub \
+    --env HUGGINGFACE_HUB_CACHE=/hf-cache/hub \
+    --env HF_DATASETS_CACHE=/hf-cache/datasets \
     --env HF_HUB_OFFLINE=1 \
     --env TRANSFORMERS_OFFLINE=1 \
     --env HF_DATASETS_OFFLINE=1 \

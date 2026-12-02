@@ -16,6 +16,21 @@ Follow [Docker → Enroot image build](h200-training-image.md). The checked-in D
 
 The current runners use Hugging Face snapshot_download with an immutable model revision, so stage the HF cache, not merely a flat model directory. In an approved connected environment download Qwen/Qwen3.5-0.8B at revision e2ef7817335642e36630277239ea21d48f4e9fb4, including safetensors, tokenizer and configs. Transfer the complete standard cache tree (including hub/models--Qwen--Qwen3.5-0.8B/blobs and snapshots/<revision>, preserving symlinks) to the approved shared storage. Populate lm-eval's IFEval dataset and NLTK resources using the same dependency versions and cache layout before offline runs. If a flat local checkpoint exists, verify its pinned revision provenance and stage it in standard HF cache layout; do not silently substitute unverified weights. The job sets HF_HUB_OFFLINE, TRANSFORMERS_OFFLINE and HF_DATASETS_OFFLINE to 1; missing resources fail instead of downloading. No credentials are needed in offline jobs. Verify actual cache reads in smoke. Trackio and NLTK use shared run paths; check installed Trackio behavior and local-only settings.
 
+## Automated model prefetch and submission
+
+Use scripts/prefetch_phase1_model.py (fetch/check), which imports the exact MODEL and REVISION from the baseline runner. On an approved connected host, fetch obtains the revision-specific file inventory and downloads the matching config/tokenizer/safetensors into the standard HF cache. It validates required files and indexed shards and atomically records file sizes/SHA-256 in a local receipt. Repeated fetch validates/reuses the receipt without accessing the network. A corrupt receipt/cache fails closed; investigate and repair in a new staging cache rather than overwrite it blindly. The receipt is local integrity evidence, not a signed upstream attestation.
+
+The image builder can do the prefetch without host Python dependencies: set HOST_HF_HOME before calling build-training-image.sh; it uses the built Docker image with a writable cache mount. Otherwise use an approved Python environment with huggingface_hub on the connected host. No model/data is embedded in the image.
+
+```bash
+# On approved connected host; optional if builder already prefetched.
+python3 scripts/prefetch_phase1_model.py fetch --hf-home "$HOST_HF_HOME"
+# On submission host (requires ACCOUNT, PARTITION, TRAIN_IMAGE, HOST_RUNS).
+bash scripts/slurm/submit-h200.sh prepare --out /runs/prepared-v1
+```
+
+The submit wrapper resolves source and image hash, creates private run/cache directories, verifies/downloads the model BEFORE sbatch, and submits only the requested stage. If the submission host is offline, stage the complete cache and receipt, set PREFETCH_OFFLINE=1, and run the same wrapper (cache check needs only Python standard library). PREFETCH_PYTHON optionally selects an approved Python executable if a download is needed. No bypass of site network restrictions. The GPU container checks the receipt again before starting and remains offline. IFEval dataset and NLTK resources still require separate staging; this model-only prefetch never downloads evaluation examples.
+
 ## Submit from the login node
 
 Set these shell variables to real approved local values; account, partition and optional mail settings are sbatch arguments, not repository defaults. The script defaults to one GPU, 8 CPU per GPU, 64 GiB RAM and 2 hours as initial illustrative requests; override resources according to measurements and site policy.
@@ -34,7 +49,7 @@ sbatch --account="$ACCOUNT" --partition="$PARTITION" \
   "$REPO/scripts/slurm/h200-enroot.sbatch" prepare --out /runs/prepared-v1
 ```
 
-Use the same exported variables and immutable checkout for each job; do not change the mount locations between preparation and training. Inside the container source is /workspace/automotive-agent-llm, run root is /runs, HF_HOME is /hf-cache. The host launcher checks scheduler GPU assignment, clean source and image hash before creating the container. Actual scheduler execution and container runtime compatibility remain unverified.
+The direct sbatch command assumes a verified model cache receipt already exists. Prefer submit-h200.sh to enforce prefetch before allocating GPU time. Use the same exported variables and immutable checkout for each job; do not change the mount locations between preparation and training. Inside the container source is /workspace/automotive-agent-llm, run root is /runs, HF_HOME is /hf-cache. The host launcher checks scheduler GPU assignment, clean source and image hash before creating the container. Actual scheduler execution and container runtime compatibility remain unverified.
 
 ## Job boundaries and approval
 
