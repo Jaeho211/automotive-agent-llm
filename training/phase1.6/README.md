@@ -21,8 +21,27 @@ Tokenization uses the same non-thinking generation prefix as baseline and checks
 1. Run official BF16 baseline on English dev and review failures.
 2. Independent semantic adjudication for all 1,035 rows, including positives and revised negatives. Explicit per-row acceptance and exact text hashes. Resolve or report deficits; no automatic relabeling.
 3. Private holdout isolation and leakage audit; public pilot is regression/dev only. Freeze the acceptance manifest and dataset hashes.
-4. Implement approved-data serialization, TRL runner with custom collator, frozen vision parameter verification, real tokenizer and CUDA forward/backward smoke, checkpoint evaluator and run comparison. Use no external logging backend; Trackio local only.
+4. Validate the draft TRL runner with real tokenizer and CUDA forward/backward smoke; implement checkpoint evaluator and run comparison. Use no external logging backend; Trackio local only.
 5. Choose checkpoint by dev tool-calling metrics, not test or loss alone. Use IFEval for regression; BFCL and multi-turn scope pending context review.
 6. Run pilot before main-scale expansion. Do not tune on final test.
 
-Current increment: candidate exporter, tokenization contract, proposed YAML. No accepted dataset, real tokenizer run, training runner, checkpoint evaluation or GPU claim. Dependency lock to be resolved on compatible host. TRL pretokenized dataset with explicit labels and custom collator is the intended integration; verify preservation of labels end to end.
+Current increment: candidate exporter, tokenization contract, proposed YAML and draft TRL runner. No accepted dataset, real tokenizer run, checkpoint evaluation or GPU claim. Dependency lock to be resolved on compatible host. TRL pretokenized dataset with explicit labels and custom collator is the intended integration; verify preservation of labels end to end.
+
+## Draft training runner
+
+Install CUDA-compatible PyTorch first, then `pip install -r training/phase1.6/requirements.txt`. This is not a validated lock. The initial reference uses FP32 trainable parameter storage with BF16 autocast, no packing, one visible GPU. Custom collator preserves labels, and Trackio is initialized locally without native integration defaults.
+
+```sh
+python3 scripts/train_phase1_qwen35.py self-test
+CUDA_VISIBLE_DEVICES=0 python scripts/train_phase1_qwen35.py smoke --out ~/automotive-runs/sft-smoke-v1
+# Only AFTER independent review, holdout audit and baseline approval:
+CUDA_VISIBLE_DEVICES=0 python scripts/train_phase1_qwen35.py pilot \
+  --candidate ~/automotive-runs/pilot-candidate-v1 \
+  --baseline ~/automotive-runs/baseline-v1 \
+  --approval ~/automotive-runs/approval.json \
+  --out ~/automotive-runs/sft-pilot-v1
+```
+
+Approval is a private manual attestation, not a generated or cryptographically authenticated reviewer identity. Required JSON fields: candidate_manifest_sha256, semantic_review="independent_completed", reviewer (nonempty), holdout_leakage="passed", holdout_audit_sha256, baseline_manifest_sha256, baseline_review="approved_for_pilot", rows (all 1035 objects with id, disposition="accepted", utterance_sha256). Keep the underlying independent review and holdout audit records locally. The runner verifies matching hashes and row coverage; it cannot determine semantic truth or validate an attestation by itself. If any row requires revision, do not fabricate acceptance; revise the candidate and re-audit.
+
+No checkpoint resume or checkpoint evaluator yet. No runtime compatibility claim for the unpinned TRL/Trackio versions; run GPU smoke and freeze a tested dependency set before pilot.

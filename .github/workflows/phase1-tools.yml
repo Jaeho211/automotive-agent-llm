@@ -8,7 +8,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,3 +31,6 @@ jobs:
       - run: node --check web/app.js
       - run: node web/build.mjs
       - run: python3 scripts/run_phase1_qwen35.py self-test
+      - run: node scripts/export_phase1_sft_candidate.mjs self-test
+      - run: python3 scripts/phase1_sft_tokens.py self-test
+      - run: python3 scripts/train_phase1_qwen35.py self-test

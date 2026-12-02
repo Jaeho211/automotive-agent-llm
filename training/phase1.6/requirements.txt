@@ -1,0 +1,9 @@
+# Initial compatibility candidate, not a verified lock. Install CUDA PyTorch first.
+transformers==5.20.2
+trl
+datasets
+accelerate
+trackio
+PyYAML
+huggingface_hub
+safetensors
