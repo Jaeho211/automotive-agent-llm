@@ -85,3 +85,6 @@ Reuse the exact baseline MODEL/REVISION. Download only via approved connected en
 
 ## Private dashboard
 Use scripts/slurm/start-dashboard.sh and docs/h200-trackio-dashboard.md, same shared Trackio directory and validated package version. CPU-only approved host, loopback by default, explicit remote bind approval, no public share/sync/MCP or external logging. Verify actual VAST locking/live refresh before concurrent experiments. Do not publish private dashboard URLs or logs.
+
+## Site environment configuration
+Use docs/h200-environment.md and scripts/slurm/env.local.example.sh. Copy the example outside the public checkout, edit site values, source per SSH session, and re-source after image build to load the checksum from SHA256SUMS. No private paths, account values or credentials in commits. Keep cache and runs separate from source; do not override scheduler GPU visibility.

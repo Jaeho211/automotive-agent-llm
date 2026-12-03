@@ -8,6 +8,10 @@ The site uses a host sbatch script with enroot create -n, enroot start --rw, and
 
 The existing vLLM serving image is not a verified training environment. Select an approved PyTorch/CUDA training .sqsh including Node 22, Git, Python, Transformers, TRL, Trackio, lm-eval and the other requirements. Build/validate it through the site's approved process, capture its SHA-256, and do not pip install in individual jobs. The launcher checks the image digest each time. A shared immutable clean checkout (including .git) is mounted read-only; runs and HF cache are separate writable shared mounts. Supply site-specific account, partition, QOS, mail settings and paths locally; never commit internal infrastructure details or personal addresses.
 
+## Configure the local environment first
+
+Follow [H200 environment setup](h200-environment.md). Copy scripts/slurm/env.local.example.sh outside the checkout, edit the four site settings and source the private file in each SSH session. It sets paths for the image builder, submit wrapper and dashboard consistently.
+
 ## Build the training image
 
 Follow [Docker → Enroot image build](h200-training-image.md). The checked-in Dockerfile and build-training-image.sh create the training .sqsh and provenance from an approved Docker base. Use the resulting image and digest in the existing batch launcher.

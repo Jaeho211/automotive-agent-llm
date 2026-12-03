@@ -2,6 +2,8 @@
 
 Training logs numeric metrics once per optimizer step to the local project automotive-agent-llm (TRACKIO_DIR=/runs/trackio inside the training container, HOST_RUNS/trackio on VAST). The checkpoint comparator logs aggregate automotive dev metrics, and IFEval comparison can log its aggregate metrics. Trackio is independent of SLURM and the public GitHub Pages research overview; do not publish private metrics, run paths or access URLs there.
 
+First [source the private H200 environment file](h200-environment.md) in this SSH session to load HOST_RUNS, TRAIN_IMAGE and the expected image checksum. Use the same run directory as training.
+
 ## Start on a permitted CPU host
 
 Use a site-approved dashboard host with access to the same private shared run directory. Only use a login node if long-running CPU/web services are permitted. Start in a foreground SSH terminal or an approved tmux session; Ctrl-C stops the dashboard, not training. No GPU allocation is required.

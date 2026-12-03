@@ -2,6 +2,8 @@
 
 Use an approved Linux image-build host with Docker daemon access, registry access (NGC and Docker Hub or approved mirrors), sufficient storage, and Enroot installed. Do not install Docker or change drivers on the SLURM login/compute host. This recipe builds a CPU-import-checked training image, not a verified H200 runtime. No model, dataset, company credentials, source tree or private artifacts are copied into the image.
 
+Before starting, [configure and source the private environment file](h200-environment.md). It exports IMAGE_OUTPUT_DIR and HOST_HF_HOME so the build and model prefetch use the intended shared directories. Re-source after build to load the recorded image checksum.
+
 ## Default base
 
 The initial candidate is nvcr.io/nvidia/pytorch:25.11-py3 (CUDA 13.0.2, NVIDIA PyTorch 2.10 development build). Check the actual H200 driver against [NVIDIA release notes](https://docs.nvidia.com/deeplearning/frameworks/pytorch-release-notes/rel-25-11.html) before choosing this base; a compatible approved older/newer base can be set via BASE_IMAGE. Node 22 is copied from node:22-bookworm-slim (no npm needed); Git is used from the base or installed if missing. The Dockerfile preserves NVIDIA pip constraints and pins the existing torch-family versions during pip installation. If resolution fails, diagnose the conflict and choose a compatible base/dependency lock; do not blindly remove NVIDIA constraints or replace CUDA PyTorch. The existing requirements are a candidate, not yet a tested lock.
